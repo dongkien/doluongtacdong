@@ -1,0 +1,6 @@
+bang_thong  DiD_trong_bang_thong  ATT_that_trong_bang_thong  ty_le_mau
+       2.0                 2.763                      2.761      0.828
+      0.95                 2.434                      2.436      0.483
+       0.5                 2.243                      2.241      0.267
+      0.25                 2.121                      2.123      0.136
+       0.1                 2.033                      2.050      0.055

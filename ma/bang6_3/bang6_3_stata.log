@@ -1,0 +1,556 @@
+. use mpdta.dta, clear
+(Written by R.              )
+
+. xtset countyreal year
+
+Panel variable: countyreal (strongly balanced)
+ Time variable: year, 2003 to 2007
+         Delta: 1 unit
+
+. gen D = (first_treat > 0 & year >= first_treat)
+
+. tab first_treat year
+
+first.trea |                          year
+         t |      2003       2004       2005       2006       2007 |     Total
+-----------+-------------------------------------------------------+----------
+         0 |       309        309        309        309        309 |     1,545 
+      2004 |        20         20         20         20         20 |       100 
+      2006 |        40         40         40         40         40 |       200 
+      2007 |       131        131        131        131        131 |       655 
+-----------+-------------------------------------------------------+----------
+     Total |       500        500        500        500        500 |     2,500 
+
+. di _n "=== TWFE ==="
+
+=== TWFE ===
+
+. reghdfe lemp D, absorb(countyreal year) vce(cluster countyreal)
+(MWFE estimator converged in 2 iterations)
+
+HDFE Linear regression                            Number of obs   =      2,500
+Absorbing 2 HDFE groups                           F(   1,    499) =       7.59
+Statistics robust to heteroskedasticity           Prob > F        =     0.0061
+                                                  R-squared       =     0.9932
+                                                  Adj R-squared   =     0.9915
+                                                  Within R-sq.    =     0.0042
+Number of clusters (countyreal) =        500      Root MSE        =     0.1391
+
+                           (Std. err. adjusted for 500 clusters in countyreal)
+------------------------------------------------------------------------------
+             |               Robust
+        lemp | Coefficient  std. err.      t    P>|t|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+           D |  -.0365489   .0132652    -2.76   0.006    -.0626114   -.0104865
+       _cons |   5.776771   .0015441  3741.28   0.000     5.773737    5.779804
+------------------------------------------------------------------------------
+
+Absorbed degrees of freedom:
+-----------------------------------------------------+
+ Absorbed FE | Categories  - Redundant  = Num. Coefs |
+-------------+---------------------------------------|
+  countyreal |       500         500           0    *|
+        year |         5           1           4     |
+-----------------------------------------------------+
+* = FE nested within cluster; treated as redundant for DoF computation
+
+. di "TWFE b = " %7.4f _b[D] "  se = " %6.4f _se[D]
+TWFE b = -0.0365  se = 0.0133
+
+. 
+. * Phân rã Goodman-Bacon
+. bacondecomp lemp D, ddetail
+Computing decomposition across 4 timing groups
+including a never-treated group
+------------------------------------------------------------------------------
+        lemp | Coefficient  Std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+           D |  -.0365489   .0126465    -2.89   0.004    -.0613356   -.0117623
+------------------------------------------------------------------------------
+
+Bacon Decomposition
+
++---------------------------------------------------+
+|                      |         Beta   TotalWeight |
+|----------------------+----------------------------|
+|         Early_v_Late | -.0456079058   .0052931759 |
+|         Late_v_Early |  .0542869009   .0105863517 |
+|         Early_v_Late | -.0910554007   .0260027271 |
+|         Late_v_Early | -.0196048059   .0260027271 |
+|         Early_v_Late |   .018480381   .0520054542 |
+|         Late_v_Early |  .0105754538   .0173351506 |
+|       Never_v_timing | -.0407396963   .8627744133 |
++---------------------------------------------------+
+
+. matrix list e(sumdd)
+
+e(sumdd)[7,2]
+                     Beta  TotalWeight
+Early_v_Late   -.04560791    .00529318
+Late_v_Early     .0542869    .01058635
+Early_v_Late    -.0910554    .02600273
+Late_v_Early   -.01960481    .02600273
+Early_v_Late    .01848038    .05200545
+Late_v_Early    .01057545    .01733515
+Never_v_ti~g    -.0407397    .86277441
+
+. 
+. * Callaway và Sant'Anna (2021).
+. * LƯU Ý (4/12/2026): csdid bản mới (2.0.3, 30/10/2026) MẶC ĐỊNH dùng nhóm chư
+> a tới lượt
+. * (not-yet-treated) làm đối chứng. Luôn ghi rõ never hoặc notyet.
+. * (a) Nhóm chưa tới lượt làm đối chứng (để so sánh, bài tập 4)
+. csdid lemp, ivar(countyreal) time(year) gvar(first_treat) method(reg) notyet 
+> rseed(20261202)
+
+Group-time average treatment effects
+Std. errors: multiplier bootstrap, 1000 reps, rseed(20261202); 95% simultaneous
+>  bands
+
+     group        time  event_time         att          se   n_treat_t 
+-----------------------------------------------------------------------
+      2004        2003          -1           0           .          20 
+      2004        2004           0   -.0193724    .0226955          20 
+      2004        2005           1   -.0783191    .0328276          20 
+      2004        2006           2    -.136274    .0377685          20 
+      2004        2007           3    -.100811    .0346871          20 
+      2006        2003          -3    .0045018    .0321784          40 
+      2006        2004          -2   .00193925    .0184601          40 
+      2006        2005          -1           0           .          40 
+      2006        2006           0   .00466088    .0166264          40 
+      2006        2007           1   -.0412245    .0210367          40 
+      2007        2003          -4   .00330636    .0255909         131 
+      2007        2004          -3     .033813    .0232229         131 
+      2007        2005          -2    .0310871    .0169982         131 
+      2007        2006          -1           0           .         131 
+      2007        2007           0   -.0260544    .0168612         131 
+
+ n_treat_~e  n_contro~t  n_contro~e 
+-----------------------------------
+         20         480         480 
+         20         480         480 
+         20         480         480 
+         20         440         440 
+         20         309         309 
+         40         440         440 
+         40         440         440 
+         40         440         440 
+         40         440         440 
+         40         309         309 
+        131         309         309 
+        131         309         309 
+        131         309         309 
+        131         309         309 
+        131         309         309 
+P-value for pre-test of parallel trends assumption:  0.16813
+
+. estat simple
+
+Aggregated treatment effects
+Std. errors: multiplier bootstrap, 1000 reps, rseed(20261202); 95% pointwise ba
+> nds
+
+       egt         att          se  overall_~t  overall_se 
+----------------------------------------------------------
+         .   -.0397636    .0116101   -.0397636    .0116101 
+
+. * (b) Nhóm chưa bao giờ can thiệp làm đối chứng: ước lượng chính trên slide
+. csdid lemp, ivar(countyreal) time(year) gvar(first_treat) method(reg) never r
+> seed(20261202)
+csdid legacy compatibility: never is accepted as a request for the never-treate
+> d comparison group, which is no longer the default
+
+Group-time average treatment effects
+Std. errors: multiplier bootstrap, 1000 reps, rseed(20261202); 95% simultaneous
+>  bands
+
+     group        time  event_time         att          se   n_treat_t 
+-----------------------------------------------------------------------
+      2004        2003          -1           0           .          20 
+      2004        2004           0   -.0105032    .0236654          20 
+      2004        2005           1   -.0704232    .0326649          20 
+      2004        2006           2    -.137259    .0376797          20 
+      2004        2007           3    -.100811    .0346871          20 
+      2006        2003          -3  -.00376929    .0325985          40 
+      2006        2004          -2   .00275082    .0189626          40 
+      2006        2005          -1           0           .          40 
+      2006        2006           0  -.00459461    .0176984          40 
+      2006        2007           1   -.0412245    .0210367          40 
+      2007        2003          -4   .00330636    .0255909         131 
+      2007        2004          -3     .033813    .0232229         131 
+      2007        2005          -2    .0310871    .0169982         131 
+      2007        2006          -1           0           .         131 
+      2007        2007           0   -.0260544    .0168612         131 
+
+ n_treat_~e  n_contro~t  n_contro~e 
+-----------------------------------
+         20         309         309 
+         20         309         309 
+         20         309         309 
+         20         309         309 
+         20         309         309 
+         40         309         309 
+         40         309         309 
+         40         309         309 
+         40         309         309 
+         40         309         309 
+        131         309         309 
+        131         309         309 
+        131         309         309 
+        131         309         309 
+        131         309         309 
+P-value for pre-test of parallel trends assumption:  0.16812
+
+. estat simple
+
+Aggregated treatment effects
+Std. errors: multiplier bootstrap, 1000 reps, rseed(20261202); 95% pointwise ba
+> nds
+
+       egt         att          se  overall_~t  overall_se 
+----------------------------------------------------------
+         .   -.0399513    .0118096   -.0399513    .0118096 
+
+. di "CS simple b = " %7.4f r(table)[1,1] "  se = " %6.4f r(table)[2,1]
+CS simple b = -0.0400  se = 0.0118
+
+. estat group
+
+Aggregated treatment effects
+Std. errors: multiplier bootstrap, 1000 reps, rseed(20261202); 95% simultaneous
+>  bands
+
+       egt         att          se  overall_~t  overall_se 
+----------------------------------------------------------
+      2004   -.0797491    .0285863   -.0310183     .013316 
+      2006   -.0229095    .0167882   -.0310183     .013316 
+      2007   -.0260544     .016117   -.0310183     .013316 
+
+. estat event
+
+Aggregated treatment effects
+Std. errors: multiplier bootstrap, 1000 reps, rseed(20261202); 95% simultaneous
+>  bands
+
+          |         b         se          z     pvalue         ll         ul 
+----------+-----------------------------------------------------------------
+      Tm4 |  .0033064   .0266331   .1241449   .9012006  -.0630484   .0696611 
+      Tm3 |  .0250218   .0186838   1.339227   .1804969  -.0215278   .0715714 
+      Tm2 |  .0244587    .013575   1.801752   .0715844  -.0093625     .05828 
+      Tm1 |         0          .          .          .          .          . 
+      Tp0 | -.0199318   .0122431  -1.628002   .1035245  -.0504348   .0105712 
+      Tp1 | -.0509574   .0175054   -2.91095   .0036033  -.0945711  -.0073436 
+      Tp2 | -.1372587    .040905  -3.355547   .0007921  -.2391713  -.0353462 
+      Tp3 | -.1008114   .0351718  -2.866253   .0041536    -.18844  -.0131828 
+ Post_avg | -.0772398    .021491  -3.594062   .0003256  -.1193613  -.0351183 
+Post_avg is the overall summary effect: its interval is pointwise, while the ev
+> ent-time effects use the simultaneous band.
+
+. matrix ev = r(table)
+
+. * Lưu nghiên cứu sự kiện để vẽ
+. preserve
+
+.     clear
+
+.     local k = colsof(ev)
+
+.     set obs `k'
+Number of observations (_N) was 0, now 9.
+
+.     gen str12 ten = ""
+(9 missing values generated)
+
+.     gen b = .
+(9 missing values generated)
+
+.     gen se = .
+(9 missing values generated)
+
+.     local names : colnames ev
+
+.     forvalues j = 1/`k' {
+  2.         local nm : word `j' of `names'
+  3.         replace ten = "`nm'" in `j'
+  4.         replace b  = ev[1,`j'] in `j'
+  5.         replace se = ev[2,`j'] in `j'
+  6.     }
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(0 real changes made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+
+.     export delimited using "../cs_event.csv", replace
+file ../cs_event.csv saved
+
+. restore
+
+. 
+. * Borusyak, Jaravel và Spiess (2024): ước lượng quy nạp
+. gen Ei = first_treat if first_treat > 0
+(1,545 missing values generated)
+
+. did_imputation lemp countyreal year Ei, autosample
+
+                                                         Number of obs = 2,500
+------------------------------------------------------------------------------
+        lemp | Coefficient  Std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+         tau |    -.04771   .0132225    -3.61   0.000    -.0736256   -.0217944
+------------------------------------------------------------------------------
+
+. di "BJS b = " %7.4f _b[tau] "  se = " %6.4f _se[tau]
+BJS b = -0.0477  se = 0.0132
+
+. did_imputation lemp countyreal year Ei, horizons(0/3) pretrends(3) autosample
+WARNING: suppressing the following coefficients from estimation because of insu
+> fficient effective sample size: tau2 tau3. To report them nevertheless, set t
+> he minn option to a smaller number or 0, but keep in mind that the estimates 
+> may be unreliable and their SE may be downward biased.
+
+                                                         Number of obs = 2,500
+------------------------------------------------------------------------------
+        lemp | Coefficient  Std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+        tau0 |   -.031067   .0135772    -2.29   0.022     -.057678   -.0044561
+        tau1 |   -.052235   .0188124    -2.78   0.005    -.0891067   -.0153633
+        tau2 |          0  (omitted)
+        tau3 |          0  (omitted)
+        pre1 |   .0013954   .0231925     0.06   0.952    -.0440611    .0468518
+        pre2 |   .0230776   .0193068     1.20   0.232    -.0147631    .0609183
+        pre3 |   .0252364   .0147808     1.71   0.088    -.0037335    .0542062
+------------------------------------------------------------------------------
+
+. 
+. * Nghiên cứu sự kiện TWFE truyền thống (mốc -1), để so với CS
+. gen rel = year - first_treat if first_treat > 0
+(1,545 missing values generated)
+
+. forvalues k = 4(-1)2 {
+  2.     gen lead`k' = (rel == -`k')
+  3. }
+
+. forvalues k = 0/3 {
+  2.     gen lag`k' = (rel == `k')
+  3. }
+
+. reghdfe lemp lead4 lead3 lead2 lag0 lag1 lag2 lag3, absorb(countyreal year) v
+> ce(cluster countyreal)
+(MWFE estimator converged in 2 iterations)
+
+HDFE Linear regression                            Number of obs   =      2,500
+Absorbing 2 HDFE groups                           F(   7,    499) =       3.60
+Statistics robust to heteroskedasticity           Prob > F        =     0.0009
+                                                  R-squared       =     0.9933
+                                                  Adj R-squared   =     0.9915
+                                                  Within R-sq.    =     0.0103
+Number of clusters (countyreal) =        500      Root MSE        =     0.1388
+
+                           (Std. err. adjusted for 500 clusters in countyreal)
+------------------------------------------------------------------------------
+             |               Robust
+        lemp | Coefficient  std. err.      t    P>|t|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+       lead4 |   .0035493   .0228286     0.16   0.877    -.0413027    .0484013
+       lead3 |   .0246235   .0176794     1.39   0.164    -.0101117    .0593587
+       lead2 |   .0233548   .0134367     1.74   0.083    -.0030447    .0497543
+        lag0 |  -.0181439   .0109822    -1.65   0.099     -.039721    .0034332
+        lag1 |  -.0434724   .0175769    -2.47   0.014    -.0780063   -.0089384
+        lag2 |  -.1317949   .0288374    -4.57   0.000    -.1884526   -.0751372
+        lag3 |  -.0922468   .0323362    -2.85   0.005    -.1557787   -.0287149
+       _cons |    5.77327   .0032167  1794.79   0.000     5.766951     5.77959
+------------------------------------------------------------------------------
+
+Absorbed degrees of freedom:
+-----------------------------------------------------+
+ Absorbed FE | Categories  - Redundant  = Num. Coefs |
+-------------+---------------------------------------|
+  countyreal |       500         500           0    *|
+        year |         5           1           4     |
+-----------------------------------------------------+
+* = FE nested within cluster; treated as redundant for DoF computation
+
+. preserve
+
+.     clear
+
+.     set obs 7
+Number of observations (_N) was 0, now 7.
+
+.     gen str6 ten = ""
+(7 missing values generated)
+
+.     gen b = .
+(7 missing values generated)
+
+.     gen se = .
+(7 missing values generated)
+
+.     local j = 0
+
+.     foreach v in lead4 lead3 lead2 lag0 lag1 lag2 lag3 {
+  2.         local ++j
+  3.         replace ten = "`v'" in `j'
+  4.         replace b = _b[`v'] in `j'
+  5.         replace se = _se[`v'] in `j'
+  6.     }
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+(1 real change made)
+
+.     export delimited using "../twfe_event.csv", replace
+file ../twfe_event.csv saved
+
+. restore
+
+. 
+. * Chỉ giữ các hạt CÓ tăng lương tối thiểu (bỏ nhóm chưa bao giờ can thiệp):
+. * TWFE buộc phải dùng nhóm đã can thiệp làm đối chứng
+. preserve
+
+.     drop if first_treat == 0
+(1,545 observations deleted)
+
+.     reghdfe lemp D, absorb(countyreal year) vce(cluster countyreal)
+(MWFE estimator converged in 2 iterations)
+
+HDFE Linear regression                            Number of obs   =        955
+Absorbing 2 HDFE groups                           F(   1,    190) =       0.48
+Statistics robust to heteroskedasticity           Prob > F        =     0.4887
+                                                  R-squared       =     0.9944
+                                                  Adj R-squared   =     0.9929
+                                                  Within R-sq.    =     0.0004
+Number of clusters (countyreal) =        191      Root MSE        =     0.1255
+
+                           (Std. err. adjusted for 191 clusters in countyreal)
+------------------------------------------------------------------------------
+             |               Robust
+        lemp | Coefficient  std. err.      t    P>|t|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+           D |  -.0102005   .0147051    -0.69   0.489    -.0392068    .0188058
+       _cons |   6.005713   .0044808  1340.31   0.000     5.996874    6.014551
+------------------------------------------------------------------------------
+
+Absorbed degrees of freedom:
+-----------------------------------------------------+
+ Absorbed FE | Categories  - Redundant  = Num. Coefs |
+-------------+---------------------------------------|
+  countyreal |       191         191           0    *|
+        year |         5           1           4     |
+-----------------------------------------------------+
+* = FE nested within cluster; treated as redundant for DoF computation
+
+.     di "CHI_NHOM_CT TWFE b = " %7.4f _b[D] "  se = " %6.4f _se[D]
+CHI_NHOM_CT TWFE b = -0.0102  se = 0.0147
+
+.     bacondecomp lemp D, ddetail
+Computing decomposition across 3 timing groups
+------------------------------------------------------------------------------
+        lemp | Coefficient  Std. err.      z    P>|z|     [95% conf. interval]
+-------------+----------------------------------------------------------------
+           D |  -.0102005   .0190499    -0.54   0.592    -.0475376    .0271366
+------------------------------------------------------------------------------
+
+Bacon Decomposition
+
++---------------------------------------------------+
+|                      |         Beta   TotalWeight |
+|----------------------+----------------------------|
+|         Early_v_Late | -.0456079058   .0563777345 |
+|         Late_v_Early |  .0542869009   .1127554689 |
+|         Early_v_Late | -.0180315462   .8308667966 |
++---------------------------------------------------+
+
+.     * LƯU Ý (3/12/2026): ở mẫu này bản in của bacondecomp thiếu thành phần; t
+> ính theo công thức Goodman-Bacon (2021)
+.     * (kiểm bằng gói R bacondecomp), so sánh lấy nhóm đã can thiệp làm đối ch
+> ứng chiếm 39% trọng số, không phải 11%.
+.     csdid lemp, ivar(countyreal) time(year) gvar(first_treat) method(reg) not
+> yet rseed(20261202)
+
+Group-time average treatment effects
+Std. errors: multiplier bootstrap, 1000 reps, rseed(20261202); 95% simultaneous
+>  bands
+
+     group        time  event_time         att          se   n_treat_t 
+-----------------------------------------------------------------------
+      2004        2003          -1           0           .          20 
+      2004        2004           0    -.035399    .0241054          20 
+      2004        2005           1   -.0925872    .0360454          20 
+      2004        2006           2    -.133952    .0404081          20 
+      2006        2003          -3    .0240115    .0331627          40 
+      2006        2004          -2   .00002493    .0227346          40 
+      2006        2005          -1           0           .          40 
+      2006        2006           0    .0264925     .019669          40 
+
+ n_treat_~e  n_contro~t  n_contro~e 
+-----------------------------------
+         20         171         171 
+         20         171         171 
+         20         171         171 
+         20         131         131 
+         40         131         131 
+         40         131         131 
+         40         131         131 
+         40         131         131 
+P-value for pre-test of parallel trends assumption:  0.60722
+
+.     estat simple
+
+Aggregated treatment effects
+Std. errors: multiplier bootstrap, 1000 reps, rseed(20261202); 95% pointwise ba
+> nds
+
+       egt         att          se  overall_~t  overall_se 
+----------------------------------------------------------
+         .   -.0417907    .0215285   -.0417907    .0215285 
+
+.     di "CHI_NHOM_CT CS notyet b = " %7.4f r(table)[1,1] "  se = " %6.4f r(tab
+> le)[2,1]
+CHI_NHOM_CT CS notyet b = -0.0418  se = 0.0215
+
+. restore
+
+. 
+. *============================================================================

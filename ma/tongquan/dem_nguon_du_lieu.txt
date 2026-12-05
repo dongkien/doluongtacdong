@@ -1,0 +1,29 @@
+So ung vien co tom tat: 95
+VHLSS/VLSS: 9
+VARHS: 2
+Dieu tra/tong dieu tra doanh nghiep, SME: 4
+Dieu tra lao dong viec lam: 4
+Tong dieu tra dan so: 1
+PAPI/PCI: 1
+Doanh nghiep niem yet, bao cao tai chinh: 3
+Khao sat rieng cua tac gia: 8
+Khong neu nguon nao trong cac nhom tren: 64
+Ung vien DiD/PSM co tom tat: 64 | co nhac phep kiem tra gia dinh: 7
+   ('2018', 'Tenurial security and agricultural investment: Evidence from')
+   ('2020', 'Impacts of enterprise zones on local households in Vietnam')
+   ('2021', 'What the localized lockdown policy tells: “It does not work ')
+   ('2024', 'Environmental Regulations, Corporate Social Responsibility, ')
+   ('2025', 'The impact of fiscal decentralization in the 2015 State Budg')
+   ('2025', 'The Impact of Climate Policy on Vietnamese Firms’ Environmen')
+   ('2025', 'Evaluating the effectiveness of tax policies in reducing the')
+Tom tat nhac toi nghien cuu su kien (event study): 2
+   ('2020', 'Impacts of enterprise zones on local households in Vietnam')
+   ('2021', 'What the localized lockdown policy tells: “It does not work ')
+Tom tat nhac toi trien khai so le hoac uoc luong DiD moi: 2
+   ('2025', 'The impact of privatization on gender composition: evidence ')
+   ('2022', 'Do subnational performance assessments lead to improved gove')
+Tom tat khop tu khoa ho so hanh chinh hoac tong dieu tra: 4
+   ('2019', 'FIRM TAKE-UP OF A CORPORATE INCOME TAX CUT')
+   ('2020', 'Impacts of enterprise zones on local households in Vietnam')
+   ('2025', 'The evolution of birth-order-specific son preference and compulsory pr')
+   ('2025', 'Early marriage and employment in Vietnam')

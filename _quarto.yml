@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - ma.qmd
+    - danhsach41.qmd
+    - thu-tra-loi.qmd
+  resources:
+    - "ma/**"
+    - "dulieu/**"
+lang: vi
+website:
+  title: "Đo lường tác động của chính sách, chương trình và dự án"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Giới thiệu
+      - href: ma.qmd
+        text: Mã và dữ liệu
+      - href: danhsach41.qmd
+        text: 41 nghiên cứu về Việt Nam
+      - href: thu-tra-loi.qmd
+        text: Thư trả lời của nhóm tác giả
+  page-footer:
+    center: "Đào Ngọc Tiến và Đỗ Ngọc Kiên (đồng chủ biên), 2026"
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-title: "Trên trang này"
+    mainfont: "Georgia, serif"
+    fontsize: 1.05em

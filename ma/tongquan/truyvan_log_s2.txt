@@ -1,0 +1,14 @@
+Ngay truy van (UTC): 2026-12-03T10:39:48.071918+00:00
+https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22randomized+controlled+trial%22+%7C+%22randomised+controlled+trial%22+%7C+%22field+experiment%22+%7C+%22randomized+experiment%22+%7C+%22randomized+evaluation%22%29+%2B+%28Vietnam+%7C+Vietnamese+%7C+%22Viet+Nam%22%29&year=2000-2025&fieldsOfStudy=Economics%2CBusiness%2CPolitical+Science%2CSociology%2CEducation&fields=title%2Cyear%2Cvenue%2CexternalIds%2CpublicationTypes%2Cs2FieldsOfStudy%2CcitationCount%2Cauthors%2Cabstract
+  -> RCT: tong 239, da tai 239
+https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22difference-in-differences%22+%7C+%22difference-in-difference%22+%7C+%22difference+in+differences%22+%7C+%22double+difference%22%29+%2B+%28Vietnam+%7C+Vietnamese+%7C+%22Viet+Nam%22%29&year=2000-2025&fieldsOfStudy=Economics%2CBusiness%2CPolitical+Science%2CSociology%2CEducation&fields=title%2Cyear%2Cvenue%2CexternalIds%2CpublicationTypes%2Cs2FieldsOfStudy%2CcitationCount%2Cauthors%2Cabstract
+  -> DiD: tong 176, da tai 176
+https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%22regression+discontinuity%22+%2B+%28Vietnam+%7C+Vietnamese+%7C+%22Viet+Nam%22%29&year=2000-2025&fieldsOfStudy=Economics%2CBusiness%2CPolitical+Science%2CSociology%2CEducation&fields=title%2Cyear%2Cvenue%2CexternalIds%2CpublicationTypes%2Cs2FieldsOfStudy%2CcitationCount%2Cauthors%2Cabstract
+  -> RDD: tong 21, da tai 21
+https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%22propensity+score+matching%22+%2B+%28Vietnam+%7C+Vietnamese+%7C+%22Viet+Nam%22%29&year=2000-2025&fieldsOfStudy=Economics%2CBusiness%2CPolitical+Science%2CSociology%2CEducation&fields=title%2Cyear%2Cvenue%2CexternalIds%2CpublicationTypes%2Cs2FieldsOfStudy%2CcitationCount%2Cauthors%2Cabstract
+  -> PSM: tong 190, da tai 190
+https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%22synthetic+control%22+%2B+%28Vietnam+%7C+Vietnamese+%7C+%22Viet+Nam%22%29&year=2000-2025&fieldsOfStudy=Economics%2CBusiness%2CPolitical+Science%2CSociology%2CEducation&fields=title%2Cyear%2Cvenue%2CexternalIds%2CpublicationTypes%2Cs2FieldsOfStudy%2CcitationCount%2Cauthors%2Cabstract
+  -> SCM: tong 9, da tai 9
+https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%28%22instrumental+variable%22+%7C+%22instrumental+variables%22%29+%2B+%28Vietnam+%7C+Vietnamese+%7C+%22Viet+Nam%22%29&year=2000-2025&fieldsOfStudy=Economics%2CBusiness%2CPolitical+Science%2CSociology%2CEducation&fields=title%2Cyear%2Cvenue%2CexternalIds%2CpublicationTypes%2Cs2FieldsOfStudy%2CcitationCount%2Cauthors%2Cabstract
+  -> IV: tong 259, da tai 259
+So ban ghi duy nhat: 831

@@ -1,0 +1,14 @@
+
+===== Toàn bộ mẫu ( 500 hạt ) =====
+TWFE: -0.0365 ( 0.0133 )
+Tỷ trọng so sánh lấy nhóm đã can thiệp làm đối chứng (Later vs Always/Earlier Treated): 5 %
+Callaway-Sant'Anna, gộp các ô sau can thiệp: -0.0398 ( 0.0116 )
+Callaway-Sant'Anna, chỉ 4 ô chung: -0.0449 
+Callaway-Sant'Anna theo đợt 2004/2006/2007 : -0.0837 / -0.0183 / -0.0261 
+Borusyak và cộng sự (ước lượng điểm): -0.0477  (sai số chuẩn 0,0132 theo did_imputation của Stata, xem nhật ký)
+
+===== Bỏ các hạt chưa bao giờ tăng lương ( 191 hạt ) =====
+TWFE: -0.0102 ( 0.0147 )
+Tỷ trọng so sánh lấy nhóm đã can thiệp làm đối chứng (Later vs Always/Earlier Treated): 39 %
+Callaway-Sant'Anna, gộp các ô sau can thiệp: -0.0418 ( 0.0215 )
+Callaway-Sant'Anna, chỉ 4 ô chung: -0.0418 

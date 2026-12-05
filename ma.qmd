@@ -1,0 +1,75 @@
+---
+title: "Mã và dữ liệu"
+subtitle: "Để người đọc chạy lại các con số trong sách"
+---
+
+Trang này đăng mã tính toán của những con số mà nhóm tác giả tự tính trong sách. Các con số dẫn từ nghiên cứu đã công bố không có ở đây, vì người đọc có thể kiểm tra trực tiếp ở nguồn. Phần chú thích trong mã đôi khi nhắc tới "báo cáo nội dung" hay "mục 5" của báo cáo: đó là đánh số của các báo cáo nghiên cứu mà sau này được biên tập thành sách, nên khi đọc cần quy về số chương, số bảng của sách như ghi dưới đây.
+
+Toàn bộ thư mục có thể tải về từ [kho mã trên GitHub](https://github.com/dongkien/doluongtacdong).
+
+## Cài đặt
+
+Mã Python cần Python 3.10 trở lên cùng các gói `numpy`, `pandas`, `scipy`, `statsmodels`, `scikit-learn`, `rdrobust` và `matplotlib`. Với công cụ `uv`, có thể chạy thẳng mà không cần cài trước, chẳng hạn:
+
+```
+uv run --with numpy --with pandas --with scipy --with statsmodels --with scikit-learn --with rdrobust python mophong_nd05.py
+```
+
+Mã R cần các gói `did`, `fixest` và `bacondecomp`. Mã Stata cần các gói `reghdfe`, `ftools`, `csdid`, `drdid`, `bacondecomp` và `did_imputation`, cài bằng lệnh `ssc install`.
+
+## Mô phỏng so sánh phương pháp (Bảng 6.8 và Hình 6.4)
+
+Thư mục [`ma/mophong`](https://github.com/dongkien/doluongtacdong/tree/main/ma/mophong). Mô phỏng sinh 2.000 hộ có tác động thật đã biết, rồi so sánh năm cách ước lượng (so sánh thô, ghép cặp điểm xu hướng, khác biệt kép, kết hợp hai cách ấy, hồi quy gián đoạn) qua sáu kịch bản vi phạm giả định, mỗi kịch bản 1.000 lần lặp.
+
+| Tệp | Nội dung |
+|:--|:--|
+| `mophong_nd05.py` | Mã mô phỏng chính; `python mophong_nd05.py 1000` chạy 1.000 lần lặp mỗi kịch bản (vài phút trên máy tính thông thường) |
+| `ketqua_tomtat.csv`, `ketqua_bang.md` | Kết quả tóm tắt dùng cho Bảng 6.8 |
+| `ketqua_tunglan.csv.gz` | Kết quả từng lần lặp, dùng vẽ Hình 6.4 |
+| `ketqua_rdd_phu.csv` | Kết quả phụ của hồi quy gián đoạn |
+| `tao_bang.py` | Tạo bảng tóm tắt từ `ketqua_tomtat.csv` |
+| `kiem_bang_thong.py`, `kiem_can_bang.py` | Hai phép kiểm phụ nêu ở mục 6.5 (thu hẹp băng thông ở kịch bản K4b, cân bằng biến sau khi ghép) |
+| `chay_1000.log` | Nhật ký của lần chạy dùng trong sách |
+
+## Bảng 6.3 và Hình 6.3
+
+Thư mục [`ma/bang6_3`](https://github.com/dongkien/doluongtacdong/tree/main/ma/bang6_3). Bảng 6.3 so sánh hồi quy hiệu ứng cố định hai chiều với các ước lượng mới trên bộ dữ liệu `mpdta` của Callaway và Sant'Anna (2021). Các hệ số và sai số chuẩn trong sách được tính bằng Stata, riêng dòng ước lượng theo đợt được tính bằng R; tệp R dưới đây tính lại toàn bộ bảng và cho cùng kết quả.
+
+| Tệp | Nội dung |
+|:--|:--|
+| `bang6_3.do`, `bang6_3_stata.log` | Do-file Stata và nhật ký chạy dùng cho sách |
+| `bang6_3.R`, `bang6_3_R.log` | Tính lại toàn bộ Bảng 6.3 bằng R |
+| `kiem_bacon.R`, `kiem_bacon.py`, `kiem_bacon.do` và các tệp kết quả | Tỷ trọng của các so sánh lấy nhóm đã can thiệp làm đối chứng (dòng đầu Bảng 6.3), tính theo công thức của Goodman-Bacon (2021) bằng ba phần mềm |
+| `h6_3_nghiencuusukien_tinh.R`, `h6_3_nghiencuusukien.csv` | Số liệu của Hình 6.3 (nghiên cứu sự kiện) |
+| `mpdta.dta` | Bộ dữ liệu `mpdta` đi kèm gói `did` của R, lưu ở dạng Stata |
+
+## Cỡ mẫu và ví dụ minh họa
+
+Thư mục [`ma/comau`](https://github.com/dongkien/doluongtacdong/tree/main/ma/comau).
+
+| Tệp | Nội dung |
+|:--|:--|
+| `vidu_10ho.py` | Ví dụ 10 hộ ở mục 1.2.5: các tham số tác động và phân phối của 210 cách bốc thăm (Hình 1.2) |
+| `tinh_mde.py` | Tác động nhỏ nhất phát hiện được theo số cụm và tương quan nội cụm (Bảng 5.2, Hình 5.1) |
+| `tinh_minh_hoa.py` | Tác động nhỏ nhất phát hiện được theo phương án thiết kế (Bảng 8.3) và giá trị kỳ vọng của một đánh giá so với chi phí (mục 8.1.1) |
+| `tinh_ap_thu.py` | Cỡ mẫu và tác động nhỏ nhất phát hiện được trong hai trường hợp vận dụng ở mục 8.2 |
+| `sachfig.py` | Khuôn hình dùng chung khi vẽ |
+
+## Tổng quan nghiên cứu về Việt Nam (Chương 4)
+
+Thư mục [`ma/tongquan`](https://github.com/dongkien/doluongtacdong/tree/main/ma/tongquan). Mã và dữ liệu của phép đếm thư mục trên OpenAlex, của việc tải và sàng lọc bản ghi từ Semantic Scholar, cùng hai phép kiểm độ nhạy.
+
+| Tệp | Nội dung |
+|:--|:--|
+| `dem_openalex.py`, `dem_theo_nam.csv` | Đếm công trình theo năm và theo nhóm phương pháp trên OpenAlex (Bảng 4.1, Hình 4.1, 4.2) |
+| `tai_banghi_s2.py`, `banghi_s2.csv`, `raw/` | Tải bản ghi từ Semantic Scholar và dữ liệu thô đã tải ngày 03/12/2026 |
+| `sangloc.py`, `sangloc_ketqua.csv` | Mã loại và quyết định sàng lọc của từng bản ghi, nguồn của các số đếm ở mục 4.1.5 và Hình 4.3, 4.4 |
+| `kiem_do_nhay.py`, `kiem_E5_mau50.py` | Phép thử độ nhạy với 20 nghiên cứu tiêu biểu và phép đọc lại 50 bản ghi bị loại tự động |
+| `dem_nguon_du_lieu.py` | Đếm nguồn dữ liệu được nêu trong tóm tắt |
+| `truyvan_log_*.txt` | Nhật ký các truy vấn |
+
+Danh sách 41 nghiên cứu được tổng hợp có ở [trang riêng](danhsach41.qmd) và ở tệp [`dulieu/danhsach41.csv`](dulieu/danhsach41.csv).
+
+## Ghi chú
+
+Kết quả từ các cơ sở dữ liệu thư mục thay đổi theo thời gian, nên chạy lại các truy vấn hôm nay sẽ cho số khác đôi chút so với sách; dữ liệu thô đã tải được lưu lại để người đọc kiểm tra đúng những gì nhóm tác giả đã dùng. Mô phỏng dùng giá trị khởi tạo ngẫu nhiên cố định nên chạy lại sẽ cho đúng các con số trong sách, trừ khi phiên bản của các gói thay đổi cách tính.

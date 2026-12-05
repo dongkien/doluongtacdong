@@ -1,0 +1,85 @@
+# Kết quả kiểm phân rã Goodman-Bacon cho Bảng 3 (3/12/2026)
+# Cách 1: python3 kiem_bacon.py
+
+=== Toàn bộ 500 hạt: 500 hạt, các đợt [2004, 2006, 2007], có nhóm chưa bao giờ can thiệp: True
+                               so_sanh                       loai      w    beta
+Đợt 2004 so với chưa bao giờ can thiệp                       sạch 0.0818 -0.0797
+Đợt 2006 so với chưa bao giờ can thiệp                       sạch 0.2453 -0.0226
+Đợt 2007 so với chưa bao giờ can thiệp                       sạch 0.5357 -0.0431
+Đợt 2004 so với đợt 2006 chưa tới lượt                       sạch 0.0053 -0.0456
+ Đợt 2006 so với đợt 2004 đã can thiệp đã can thiệp làm đối chứng 0.0106  0.0543
+Đợt 2004 so với đợt 2007 chưa tới lượt                       sạch 0.0260 -0.0911
+ Đợt 2007 so với đợt 2004 đã can thiệp đã can thiệp làm đối chứng 0.0260 -0.0196
+Đợt 2006 so với đợt 2007 chưa tới lượt                       sạch 0.0520  0.0185
+ Đợt 2007 so với đợt 2006 đã can thiệp đã can thiệp làm đối chứng 0.0173  0.0106
+Tổng có trọng số các 2x2 = -0.03655;  TWFE (FWL) = -0.03655
+Tỷ trọng so sánh lấy đợt đã can thiệp làm đối chứng = 0.0539
+
+=== Bỏ 309 hạt chưa bao giờ tăng lương: 191 hạt, các đợt [2004, 2006, 2007], có nhóm chưa bao giờ can thiệp: False
+                               so_sanh                       loai      w    beta
+Đợt 2004 so với đợt 2006 chưa tới lượt                       sạch 0.0386 -0.0456
+ Đợt 2006 so với đợt 2004 đã can thiệp đã can thiệp làm đối chứng 0.0771  0.0543
+Đợt 2004 so với đợt 2007 chưa tới lượt                       sạch 0.1895 -0.0911
+ Đợt 2007 so với đợt 2004 đã can thiệp đã can thiệp làm đối chứng 0.1895 -0.0196
+Đợt 2006 so với đợt 2007 chưa tới lượt                       sạch 0.3790  0.0185
+ Đợt 2007 so với đợt 2006 đã can thiệp đã can thiệp làm đối chứng 0.1263  0.0106
+Tổng có trọng số các 2x2 = -0.01020;  TWFE (FWL) = -0.01020
+Tỷ trọng so sánh lấy đợt đã can thiệp làm đối chứng = 0.3930
+
+# Cách 2: Rscript kiem_bacon.R
+
+=== Toàn bộ 500 hạt 
+   treated untreated estimate   weight                     type
+2     2006      2007  0.01848 0.052005 Earlier vs Later Treated
+4     2004      2007 -0.09106 0.026003 Earlier vs Later Treated
+5     2007      2006  0.01058 0.017335 Later vs Earlier Treated
+8     2004      2006 -0.04561 0.005293 Earlier vs Later Treated
+9     2007     99999 -0.04311 0.535656     Treated vs Untreated
+10    2006     99999 -0.02257 0.245339     Treated vs Untreated
+12    2004     99999 -0.07975 0.081780     Treated vs Untreated
+13    2007      2004 -0.01960 0.026003 Later vs Earlier Treated
+14    2006      2004  0.05429 0.010586 Later vs Earlier Treated
+Tổng có trọng số = -0.03655
+TWFE (fixest)     = -0.03655
+Tỷ trọng 'Later vs Earlier Treated' = 0.0539
+
+=== Bỏ 309 hạt chưa bao giờ tăng lương 
+  treated untreated estimate  weight                     type
+2    2006      2007  0.01848 0.37898 Earlier vs Later Treated
+3    2004      2007 -0.09106 0.18949 Earlier vs Later Treated
+4    2007      2006  0.01058 0.12633 Later vs Earlier Treated
+6    2004      2006 -0.04561 0.03857 Earlier vs Later Treated
+7    2007      2004 -0.01960 0.18949 Later vs Earlier Treated
+8    2006      2004  0.05429 0.07715 Later vs Earlier Treated
+Tổng có trọng số = -0.01020
+TWFE (fixest)     = -0.01020
+Tỷ trọng 'Later vs Earlier Treated' = 0.3930
+
+# Cách 3: Stata bacondecomp (kiem_bacon.do, nhật ký đầy đủ ở kiem_bacon.log)
+Computing decomposition across 4 timing groups
+|         Early_v_Late | -.0456079058   .0052931759 |
+|         Late_v_Early |  .0542869009   .0105863517 |
+|         Early_v_Late | -.0910554007   .0260027271 |
+|         Late_v_Early | -.0196048059   .0260027271 |
+|         Early_v_Late |   .018480381   .0520054542 |
+|         Late_v_Early |  .0105754538   .0173351506 |
+|       Never_v_timing | -.0407396963   .8627744133 |
+. mata: A = st_matrix("A"); printf("Toan bo: tong co trong so = %9.5f\n", sum(A
+Toan bo: tong co trong so =  -0.03655
+Computing decomposition across 3 timing groups
+|         Early_v_Late | -.0456079058   .0563777345 |
+|         Late_v_Early |  .0542869009   .1127554689 |
+|         Early_v_Late | -.0180315462   .8308667966 |
+. mata: B = st_matrix("B"); printf("Mau con: tong co trong so = %9.5f\n", sum(B
+Mau con: tong co trong so =  -0.01143
+
+# Kết luận: cách 1 và 2 cho cùng 6 thành phần, tổng khớp TWFE (−0,03655; −0,01020).
+# Tỷ trọng so sánh lấy đợt đã can thiệp làm đối chứng: 5,4% (500 hạt) và 39,3% (191 hạt).
+# Ở mẫu 191 hạt, bản in Stata chỉ có 3 dòng, tổng −0,01143 ≠ −0,01020: bản in thiếu thành phần;
+# con số 11% cũ của báo cáo là dòng Late_v_Early 0,1128 trong bản in ấy.
+
+# Callaway và Sant'Anna (R, gói did, đối chứng chưa tới lượt, gộp kiểu simple = trọng số theo số hạt):
+=== CS 500 hạt: mọi ô sau can thiệp = -0.0398; 4 ô chung = -0.0449
+=== CS 191 hạt: mọi ô sau can thiệp = -0.0418; 4 ô chung = -0.0418
+# Khớp nhật ký Stata estat simple: −0,0398 (500 hạt), −0,0418 (191 hạt). Trên cùng 4 ô: −0,045 so với −0,042.
+# Lưu ý: 'simple' của csdid là trung bình có trọng số theo số hạt, không phải trung bình cộng giản đơn các ô.

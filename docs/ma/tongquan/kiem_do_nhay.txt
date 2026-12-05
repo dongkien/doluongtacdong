@@ -1,0 +1,65 @@
+(1) 41 nghien cuu tong hop o Muc 4
+  Trần Minh Hoàng 2025       TC       GIU  DiD
+  Baccini et al. 2019        KHONG CO      
+  Bulte & Lensink 2019       TC       GIU  RCT
+  Bulte et al. 2017          TC       GIU  RCT
+  Cuong 2008                 KHONG CO      
+  Cuong 2017                 TC       GIU  DiD+PSM
+  Cuong et al. 2015          KHONG CO      
+  Dang Do & NaRanong 2019    TC       GIU  PSM
+  Dang et al. 2022a          TC       GIU  PSM
+  Dang et al. 2022b          WP       GIU  RDD
+  Do & Iyer 2008             WP       GIU  DiD
+  Fukase 2013                KHONG CO      
+  Higuchi et al. 2015        TC       GIU  RCT
+  Phuong Huu & Bui 2024      TC       GIU  DiD
+  Khiem et al. 2020          TC       GIU  DiD+PSM
+  Kim et al. 2018            TC       GIU  IV+RCT
+  Le et al. 2025             KHONG CO      
+  Le & Tran 2024             TC       GIU  RDD
+  Le & Pham 2025             TC       GIU  DiD
+  Malesky et al. 2014        TC       GIU  DiD
+  Malesky et al. 2023        KHONG CO      
+  Malesky & Taussig 2019     TC       GIU  RCT
+  Malesky et al. 2022        TC       GIU  RCT
+  Malesky et al. 2012        TC       GIU  RCT
+  McCaig 2011                KHONG CO      
+  McCaig & Pavcnik 2018      KHONG CO      
+  Mu & van de Walle 2011     TC       E4   DiD
+  Nguyen 2013                TC       GIU  DiD+PSM
+  Nguyen & Phung 2024        TC       GIU  RCT
+  Nguyen & Wang 2013         TC       GIU  DiD
+  Nguyen et al. 2021         TC       GIU  PSM
+  Palmer et al. 2015         TC       GIU  RDD
+  Pham 2019                  TC       GIU  DiD
+  Pham et al. 2023           TC       GIU  PSM
+  Sun 2024                   TC       GIU  SCM
+  Todd et al. 2021           TC       GIU  RCT
+  Vu et al. 2020             TC       GIU  RCT
+  Vu & Yamada 2023           TC       GIU  DiD
+  Wagstaff 2010              WP       GIU  PSM
+  Wagstaff & Pradhan 2005    TC       GIU  DiD+PSM
+  Wagstaff et al. 2016       TC       GIU  RCT
+  Tong 41: co ban dan trong ban ghi 30; chi co ban lam viec 3; bo sung tu ngoai 8
+(2) Phep thu do nhay tren 20 nghien cuu moc
+  McCaig 2011                KHONG CO
+  McCaig & Pavcnik 2018      KHONG CO
+  Baccini et al. 2019        KHONG CO
+  Fukase 2013                KHONG CO
+  Malesky et al. 2012        TC
+  Malesky et al. 2014        TC
+  Malesky & Taussig 2019     TC
+  Malesky et al. 2023        KHONG CO
+  Todd et al. 2021           TC
+  Wagstaff 2010              WP
+  Wagstaff et al. 2016       TC
+  Palmer et al. 2015         TC
+  Do & Iyer 2008             WP
+  Mu & van de Walle 2011     TC
+  Bulte et al. 2017          TC
+  Higuchi et al. 2015        TC
+  Nguyen & Phung 2024        TC
+  Dang et al. 2022b          WP
+  Cuong 2008                 KHONG CO
+  Cuong et al. 2015          KHONG CO
+  Tong 20: bat duoc ban tap chi 10; chi bat duoc ban lam viec 3; bo sot 7
