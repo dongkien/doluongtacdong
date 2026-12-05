@@ -1,8 +1,8 @@
-"""Ví dụ tính số của Báo cáo nội dung 4 (minh họa của nhóm nghiên cứu).
-Tính tác động nhỏ nhất phát hiện được (MDE) cho thử nghiệm theo cụm và vẽ Hình 1.
+"""Tính tác động nhỏ nhất phát hiện được (MDE) cho thử nghiệm theo cụm: Bảng 5.2, Hình 5.1 và các con số ở mục 5.2.2, 5.2.5 của sách.
 Công thức: MDE = (z_{1-a/2} + z_{1-k}) * sigma * sqrt(Deff / (N * p * (1-p))),
            Deff = 1 + (m - 1) * rho, N = J * m.
-Chạy: python3 tinh_mde.py  (in bảng số ra màn hình, ghi figures/mde_socum.png)
+Chạy: python3 tinh_mde.py  (in bảng số ra màn hình, ghi mde_socum.png cạnh tệp này).
+Phần E cần scipy (phân vị t); các phần khác chỉ cần thư viện chuẩn và matplotlib.
 """
 from math import sqrt, ceil
 from statistics import NormalDist
@@ -54,7 +54,20 @@ print("\nD. Sức mạnh khi kiểm định K giả thuyết độc lập ở m�
 for K in (5, 10, 20):
     print(f"  K={K}: {vn((1 - 0.95 ** K) * 100, 0)}%")
 
-# Hình 1
+print("\nE. Phân vị t khi số cụm ít (mục 5.2.2 và 5.2.5): thay 1,96 + 0,84 bằng t_{0,975} + t_{0,80} với J - 2 bậc tự do")
+from scipy.stats import t as student_t
+def Zt(J):
+    df = J - 2
+    return student_t.ppf(0.975, df) + student_t.ppf(0.80, df)
+z40 = Zt(40)
+print("  40 xã (38 bậc tự do): hệ số =", vn(z40), "thay cho", vn(Z), "| tăng", vn((z40 / Z - 1) * 100, 1) + "%",
+      "| MDE bốc thăm xã, rho=0,10:", vn(mde(40, 25, 0.10)), "->", vn(mde(40, 25, 0.10) * z40 / Z))
+z34 = Zt(34)
+print("  34 tỉnh, 500 quan sát mỗi tỉnh (32 bậc tự do): hệ số =", vn(z34),
+      "| MDE rho=0,05:", vn(mde(34, 500, 0.05) * z34 / Z), "| rho=0,10:", vn(mde(34, 500, 0.10) * z34 / Z),
+      "| 2.000 quan sát mỗi tỉnh, rho=0,10:", vn(mde(34, 2000, 0.10) * z34 / Z))
+
+# Hình 5.1
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 11})
 fig, ax = plt.subplots(figsize=(16 / 2.54, 9.5 / 2.54))
 Js = list(range(10, 201, 2))

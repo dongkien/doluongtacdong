@@ -17,7 +17,7 @@ uv run --with numpy --with pandas --with scipy --with statsmodels --with scikit-
 
 Mã R cần các gói `did`, `fixest` và `bacondecomp`. Mã Stata cần các gói `reghdfe`, `ftools`, `csdid`, `drdid`, `bacondecomp` và `did_imputation`, cài bằng lệnh `ssc install`.
 
-## Mô phỏng so sánh phương pháp (Bảng 6.8 và Hình 6.4)
+## Mô phỏng so sánh phương pháp (Bảng 6.8, Hình 6.4 và Hình 6.5)
 
 Thư mục [`ma/mophong`](https://github.com/dongkien/doluongtacdong/tree/main/ma/mophong). Mô phỏng sinh 2.000 hộ có tác động thật đã biết, rồi so sánh năm cách ước lượng (so sánh thô, ghép cặp điểm xu hướng, khác biệt kép, kết hợp hai cách ấy, hồi quy gián đoạn) qua sáu kịch bản vi phạm giả định, mỗi kịch bản 1.000 lần lặp.
 
@@ -26,6 +26,9 @@ Thư mục [`ma/mophong`](https://github.com/dongkien/doluongtacdong/tree/main/m
 | `mophong_nd05.py` | Mã mô phỏng chính; `python mophong_nd05.py 1000` chạy 1.000 lần lặp mỗi kịch bản (vài phút trên máy tính thông thường) |
 | `ketqua_tomtat.csv`, `ketqua_bang.md` | Kết quả tóm tắt dùng cho Bảng 6.8 |
 | `ketqua_tunglan.csv.gz` | Kết quả từng lần lặp, dùng vẽ Hình 6.4 |
+| `h6_4_mophong.py` | Vẽ Hình 6.4 từ `ketqua_tunglan.csv.gz` |
+| `h6_5_rddmophong.py` | Sinh lại lần lặp đầu của K1 và K4a, vẽ Hình 6.5 và in các con số ghi dưới hình (ước lượng 2,07 và 2,80; giá trị p của kiểm định mật độ 0,59 và 0,0006) |
+| `sachfig.py` | Khuôn hình dùng chung khi vẽ |
 | `ketqua_rdd_phu.csv` | Kết quả phụ của hồi quy gián đoạn |
 | `tao_bang.py` | Tạo bảng tóm tắt từ `ketqua_tomtat.csv` |
 | `kiem_bang_thong.py`, `kiem_can_bang.py` | Hai phép kiểm phụ nêu ở mục 6.5 (thu hẹp băng thông ở kịch bản K4b, cân bằng biến sau khi ghép) |
@@ -50,7 +53,7 @@ Thư mục [`ma/comau`](https://github.com/dongkien/doluongtacdong/tree/main/ma/
 | Tệp | Nội dung |
 |:--|:--|
 | `vidu_10ho.py` | Ví dụ 10 hộ ở mục 1.2.5: các tham số tác động và phân phối của 210 cách bốc thăm (Hình 1.2) |
-| `tinh_mde.py` | Tác động nhỏ nhất phát hiện được theo số cụm và tương quan nội cụm (Bảng 5.2, Hình 5.1) |
+| `tinh_mde.py` | Tác động nhỏ nhất phát hiện được theo số cụm và tương quan nội cụm (Bảng 5.2, Hình 5.1), kể cả khi dùng phân vị $t$ cho 40 xã và 34 tỉnh (mục 5.2.2, 5.2.5) |
 | `tinh_minh_hoa.py` | Tác động nhỏ nhất phát hiện được theo phương án thiết kế (Bảng 8.3) và giá trị kỳ vọng của một đánh giá so với chi phí (mục 8.1.1) |
 | `tinh_ap_thu.py` | Cỡ mẫu và tác động nhỏ nhất phát hiện được trong hai trường hợp vận dụng ở mục 8.2 |
 | `sachfig.py` | Khuôn hình dùng chung khi vẽ |
@@ -63,7 +66,7 @@ Thư mục [`ma/tongquan`](https://github.com/dongkien/doluongtacdong/tree/main/
 |:--|:--|
 | `dem_openalex.py`, `dem_theo_nam.csv` | Đếm công trình theo năm và theo nhóm phương pháp trên OpenAlex (Bảng 4.1, Hình 4.1, 4.2) |
 | `tai_banghi_s2.py`, `banghi_s2.csv`, `raw/` | Tải bản ghi từ Semantic Scholar và dữ liệu thô đã tải ngày 03/12/2026 |
-| `sangloc.py`, `sangloc_ketqua.csv` | Mã loại và quyết định sàng lọc của từng bản ghi, nguồn của các số đếm ở mục 4.1.5 và Hình 4.3, 4.4 |
+| `sangloc.py`, `sangloc_ketqua.csv` | Mã loại và quyết định sàng lọc của từng bản ghi, nguồn của các số đếm ở mục 4.1.5 và Hình 4.3, 4.4. Mỗi nghiên cứu chỉ được đếm một lần: chẳng hạn bản làm việc năm 2007 của Mu và van de Walle (bản ghi số 4) được giữ, còn bản đăng tạp chí năm 2011 của cùng nghiên cứu (bản ghi số 15) mang mã E4 là bản trùng; danh sách 41 nghiên cứu dẫn bản đăng tạp chí |
 | `kiem_do_nhay.py`, `kiem_E5_mau50.py` | Phép thử độ nhạy với 20 nghiên cứu tiêu biểu và phép đọc lại 50 bản ghi bị loại tự động |
 | `dem_nguon_du_lieu.py` | Đếm nguồn dữ liệu được nêu trong tóm tắt |
 | `truyvan_log_*.txt` | Nhật ký các truy vấn |
@@ -72,4 +75,6 @@ Danh sách 41 nghiên cứu được tổng hợp có ở [trang riêng](danhsac
 
 ## Ghi chú
 
-Kết quả từ các cơ sở dữ liệu thư mục thay đổi theo thời gian, nên chạy lại các truy vấn hôm nay sẽ cho số khác đôi chút so với sách; dữ liệu thô đã tải được lưu lại để người đọc kiểm tra đúng những gì nhóm tác giả đã dùng. Mô phỏng dùng giá trị khởi tạo ngẫu nhiên cố định nên chạy lại sẽ cho đúng các con số trong sách, trừ khi phiên bản của các gói thay đổi cách tính.
+Kết quả từ các cơ sở dữ liệu thư mục thay đổi theo thời gian, nên chạy lại các truy vấn hôm nay sẽ cho số khác đôi chút so với sách; dữ liệu thô đã tải được lưu lại để người đọc kiểm tra đúng những gì nhóm tác giả đã dùng. Mô phỏng dùng giá trị khởi tạo ngẫu nhiên cố định nên chạy lại sẽ cho đúng các con số trong sách, trừ khi phiên bản của các gói thay đổi cách tính. Ngày 05/12/2026, nhóm tác giả chạy lại `tinh_mde.py`, `h6_4_mophong.py` và `h6_5_rddmophong.py` với Python 3.14.4, numpy 2.3.5, pandas 3.0.3, scipy 1.17.1 và matplotlib 3.10.9: các con số trùng với sách, hai hình trùng từng điểm ảnh với hình in.
+
+Kho mã được gắn nhãn phiên bản `ban-in-20261205` ứng với bản in của sách. Nếu sau này mã được sửa, người đọc có thể tải đúng phiên bản ấy từ mục Tags của kho trên GitHub.

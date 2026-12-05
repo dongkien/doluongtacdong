@@ -10,7 +10,7 @@ K = list(csv.DictReader(open('sangloc_ketqua.csv', encoding='utf-8')))
 doi = {(r['doi'] or '').lower(): r for r in K if r['doi']}
 # 41 nghiên cứu tổng hợp: (nhãn, DOI bản tạp chí hoặc bản dẫn trong danh mục, DOI bản làm việc nếu biết)
 TH = [
- ('Trần Minh Hoàng 2025', '10.59276/jelb.2025.11.3051', ''), ('Baccini et al. 2019', '10.1016/j.jinteco.2019.02.004', ''),
+ ('Trần Hoàng Minh 2025', '10.59276/jelb.2025.11.3051', ''), ('Baccini et al. 2019', '10.1016/j.jinteco.2019.02.004', ''),
  ('Bulte & Lensink 2019', '10.1016/j.euroecorev.2019.03.003', ''), ('Bulte et al. 2017', '10.1287/mnsc.2016.2472', ''),
  ('Cuong 2008', '10.1111/j.1746-1049.2008.00061.x', ''), ('Cuong 2017', '10.1002/jid.2920', ''),
  ('Cuong et al. 2015', '10.1016/j.qref.2014.09.010', ''), ('Dang Do & NaRanong 2019', '10.3390/su11154165', ''),

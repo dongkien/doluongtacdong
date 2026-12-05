@@ -1,5 +1,5 @@
 (1) 41 nghien cuu tong hop o Muc 4
-  Trần Minh Hoàng 2025       TC       GIU  DiD
+  Trần Hoàng Minh 2025       TC       GIU  DiD
   Baccini et al. 2019        KHONG CO      
   Bulte & Lensink 2019       TC       GIU  RCT
   Bulte et al. 2017          TC       GIU  RCT

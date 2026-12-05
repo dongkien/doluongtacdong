@@ -71,6 +71,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -104,6 +133,10 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">41 nghiên cứu về Việt Nam</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./bai-tap.html"> 
+<span class="menu-text">Bài tập</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./thu-tra-loi.html"> 
 <span class="menu-text">Thư trả lời của nhóm tác giả</span></a>
   </li>  
@@ -124,7 +157,7 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#cài-đặt" id="toc-cài-đặt" class="nav-link active" data-scroll-target="#cài-đặt">Cài đặt</a></li>
-  <li><a href="#mô-phỏng-so-sánh-phương-pháp-bảng-6.8-và-hình-6.4" id="toc-mô-phỏng-so-sánh-phương-pháp-bảng-6.8-và-hình-6.4" class="nav-link" data-scroll-target="#mô-phỏng-so-sánh-phương-pháp-bảng-6.8-và-hình-6.4">Mô phỏng so sánh phương pháp (Bảng 6.8 và Hình 6.4)</a></li>
+  <li><a href="#mô-phỏng-so-sánh-phương-pháp-bảng-6.8-hình-6.4-và-hình-6.5" id="toc-mô-phỏng-so-sánh-phương-pháp-bảng-6.8-hình-6.4-và-hình-6.5" class="nav-link" data-scroll-target="#mô-phỏng-so-sánh-phương-pháp-bảng-6.8-hình-6.4-và-hình-6.5">Mô phỏng so sánh phương pháp (Bảng 6.8, Hình 6.4 và Hình 6.5)</a></li>
   <li><a href="#bảng-6.3-và-hình-6.3" id="toc-bảng-6.3-và-hình-6.3" class="nav-link" data-scroll-target="#bảng-6.3-và-hình-6.3">Bảng 6.3 và Hình 6.3</a></li>
   <li><a href="#cỡ-mẫu-và-ví-dụ-minh-họa" id="toc-cỡ-mẫu-và-ví-dụ-minh-họa" class="nav-link" data-scroll-target="#cỡ-mẫu-và-ví-dụ-minh-họa">Cỡ mẫu và ví dụ minh họa</a></li>
   <li><a href="#tổng-quan-nghiên-cứu-về-việt-nam-chương-4" id="toc-tổng-quan-nghiên-cứu-về-việt-nam-chương-4" class="nav-link" data-scroll-target="#tổng-quan-nghiên-cứu-về-việt-nam-chương-4">Tổng quan nghiên cứu về Việt Nam (Chương 4)</a></li>
@@ -163,8 +196,8 @@ ul.task-list li input[type="checkbox"] {
 <pre><code>uv run --with numpy --with pandas --with scipy --with statsmodels --with scikit-learn --with rdrobust python mophong_nd05.py</code></pre>
 <p>Mã R cần các gói <code>did</code>, <code>fixest</code> và <code>bacondecomp</code>. Mã Stata cần các gói <code>reghdfe</code>, <code>ftools</code>, <code>csdid</code>, <code>drdid</code>, <code>bacondecomp</code> và <code>did_imputation</code>, cài bằng lệnh <code>ssc install</code>.</p>
 </section>
-<section id="mô-phỏng-so-sánh-phương-pháp-bảng-6.8-và-hình-6.4" class="level2">
-<h2 class="anchored" data-anchor-id="mô-phỏng-so-sánh-phương-pháp-bảng-6.8-và-hình-6.4">Mô phỏng so sánh phương pháp (Bảng 6.8 và Hình 6.4)</h2>
+<section id="mô-phỏng-so-sánh-phương-pháp-bảng-6.8-hình-6.4-và-hình-6.5" class="level2">
+<h2 class="anchored" data-anchor-id="mô-phỏng-so-sánh-phương-pháp-bảng-6.8-hình-6.4-và-hình-6.5">Mô phỏng so sánh phương pháp (Bảng 6.8, Hình 6.4 và Hình 6.5)</h2>
 <p>Thư mục <a href="https://github.com/dongkien/doluongtacdong/tree/main/ma/mophong"><code>ma/mophong</code></a>. Mô phỏng sinh 2.000 hộ có tác động thật đã biết, rồi so sánh năm cách ước lượng (so sánh thô, ghép cặp điểm xu hướng, khác biệt kép, kết hợp hai cách ấy, hồi quy gián đoạn) qua sáu kịch bản vi phạm giả định, mỗi kịch bản 1.000 lần lặp.</p>
 <table class="caption-top table">
 <colgroup>
@@ -191,18 +224,30 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: left;">Kết quả từng lần lặp, dùng vẽ Hình 6.4</td>
 </tr>
 <tr class="even">
+<td style="text-align: left;"><code>h6_4_mophong.py</code></td>
+<td style="text-align: left;">Vẽ Hình 6.4 từ <code>ketqua_tunglan.csv.gz</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><code>h6_5_rddmophong.py</code></td>
+<td style="text-align: left;">Sinh lại lần lặp đầu của K1 và K4a, vẽ Hình 6.5 và in các con số ghi dưới hình (ước lượng 2,07 và 2,80; giá trị p của kiểm định mật độ 0,59 và 0,0006)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><code>sachfig.py</code></td>
+<td style="text-align: left;">Khuôn hình dùng chung khi vẽ</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;"><code>ketqua_rdd_phu.csv</code></td>
 <td style="text-align: left;">Kết quả phụ của hồi quy gián đoạn</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><code>tao_bang.py</code></td>
 <td style="text-align: left;">Tạo bảng tóm tắt từ <code>ketqua_tomtat.csv</code></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><code>kiem_bang_thong.py</code>, <code>kiem_can_bang.py</code></td>
 <td style="text-align: left;">Hai phép kiểm phụ nêu ở mục 6.5 (thu hẹp băng thông ở kịch bản K4b, cân bằng biến sau khi ghép)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><code>chay_1000.log</code></td>
 <td style="text-align: left;">Nhật ký của lần chạy dùng trong sách</td>
 </tr>
@@ -268,7 +313,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td style="text-align: left;"><code>tinh_mde.py</code></td>
-<td style="text-align: left;">Tác động nhỏ nhất phát hiện được theo số cụm và tương quan nội cụm (Bảng 5.2, Hình 5.1)</td>
+<td style="text-align: left;">Tác động nhỏ nhất phát hiện được theo số cụm và tương quan nội cụm (Bảng 5.2, Hình 5.1), kể cả khi dùng phân vị <span class="math inline">\(t\)</span> cho 40 xã và 34 tỉnh (mục 5.2.2, 5.2.5)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><code>tinh_minh_hoa.py</code></td>
@@ -310,7 +355,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><code>sangloc.py</code>, <code>sangloc_ketqua.csv</code></td>
-<td style="text-align: left;">Mã loại và quyết định sàng lọc của từng bản ghi, nguồn của các số đếm ở mục 4.1.5 và Hình 4.3, 4.4</td>
+<td style="text-align: left;">Mã loại và quyết định sàng lọc của từng bản ghi, nguồn của các số đếm ở mục 4.1.5 và Hình 4.3, 4.4. Mỗi nghiên cứu chỉ được đếm một lần: chẳng hạn bản làm việc năm 2007 của Mu và van de Walle (bản ghi số 4) được giữ, còn bản đăng tạp chí năm 2011 của cùng nghiên cứu (bản ghi số 15) mang mã E4 là bản trùng; danh sách 41 nghiên cứu dẫn bản đăng tạp chí</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><code>kiem_do_nhay.py</code>, <code>kiem_E5_mau50.py</code></td>
@@ -330,7 +375,8 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="ghi-chú" class="level2">
 <h2 class="anchored" data-anchor-id="ghi-chú">Ghi chú</h2>
-<p>Kết quả từ các cơ sở dữ liệu thư mục thay đổi theo thời gian, nên chạy lại các truy vấn hôm nay sẽ cho số khác đôi chút so với sách; dữ liệu thô đã tải được lưu lại để người đọc kiểm tra đúng những gì nhóm tác giả đã dùng. Mô phỏng dùng giá trị khởi tạo ngẫu nhiên cố định nên chạy lại sẽ cho đúng các con số trong sách, trừ khi phiên bản của các gói thay đổi cách tính.</p>
+<p>Kết quả từ các cơ sở dữ liệu thư mục thay đổi theo thời gian, nên chạy lại các truy vấn hôm nay sẽ cho số khác đôi chút so với sách; dữ liệu thô đã tải được lưu lại để người đọc kiểm tra đúng những gì nhóm tác giả đã dùng. Mô phỏng dùng giá trị khởi tạo ngẫu nhiên cố định nên chạy lại sẽ cho đúng các con số trong sách, trừ khi phiên bản của các gói thay đổi cách tính. Ngày 05/12/2026, nhóm tác giả chạy lại <code>tinh_mde.py</code>, <code>h6_4_mophong.py</code> và <code>h6_5_rddmophong.py</code> với Python 3.14.4, numpy 2.3.5, pandas 3.0.3, scipy 1.17.1 và matplotlib 3.10.9: các con số trùng với sách, hai hình trùng từng điểm ảnh với hình in.</p>
+<p>Kho mã được gắn nhãn phiên bản <code>ban-in-20261205</code> ứng với bản in của sách. Nếu sau này mã được sửa, người đọc có thể tải đúng phiên bản ấy từ mục Tags của kho trên GitHub.</p>
 
 
 </section>

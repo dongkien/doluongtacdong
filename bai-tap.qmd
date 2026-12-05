@@ -1,0 +1,64 @@
+---
+title: "Bài tập"
+subtitle: "Dựng trên mã của sách, dùng cho học phần đánh giá chính sách"
+---
+
+Sách không có bài tập cuối chương, vì đây là sách chuyên khảo chứ không phải giáo trình. Trang này bù vào chỗ ấy cho giảng viên dùng sách ở bậc thạc sĩ. Mỗi bài sửa một chỗ trong mã đã đăng ở trang [Mã và dữ liệu](ma.qmd) rồi hỏi người học giải thích con số mới, nên người học vừa luyện tính vừa phải quay lại lập luận của chương tương ứng. Đáp số để đối chiếu nằm ở cuối trang; những bài phụ thuộc vào lựa chọn của người học thì chỉ có gợi ý.
+
+## Chương 1. Ví dụ 10 hộ
+
+Tệp dùng: [`ma/comau/vidu_10ho.py`](ma/comau/vidu_10ho.py).
+
+**Bài 1.1.** Trong ví dụ ở mục 1.2.5, 4 hộ khá nhất tự đăng ký học nghề. Hãy đổi cột `D` để 4 hộ nghèo nhất (hộ 1 đến 4) tham gia, rồi tính lại so sánh thô, tác động trung bình trên nhóm tham gia (ATT) và thiên lệch lựa chọn. So sánh thô đổi dấu thế nào so với ví dụ trong sách? Vì sao một chương trình nhắm vào người nghèo lại dễ bị đánh giá thấp nếu chỉ so người tham gia với người không tham gia?
+
+**Bài 1.2.** Mã đã liệt kê đủ 210 cách bốc thăm 4 trong 10 hộ. Hãy tính tỷ lệ cách bốc thăm cho ước lượng lệch khỏi tác động trung bình thật (2,7) quá 2 đơn vị, rồi viết hai câu giải thích cho một cán bộ không học thống kê vì sao bốc thăm "đúng trung bình" mà một lần bốc vẫn có thể sai nhiều.
+
+**Bài 1.3.** Ở kịch bản thư mời ngẫu nhiên, đổi loại của hộ 5 từ C (tuân thủ) sang N (không bao giờ tham gia). Tính lại tác động của việc được mời (ITT), tỷ lệ tuân thủ và tác động trên nhóm tuân thủ (LATE). Con số nào thay đổi, con số nào vẫn là tác động trên cùng một nhóm người?
+
+## Chương 5. Cỡ mẫu của thử nghiệm theo cụm
+
+Tệp dùng: [`ma/comau/tinh_mde.py`](ma/comau/tinh_mde.py). Phần E của tệp dùng phân vị $t$ như khuyến nghị ở mục 5.2.2.
+
+**Bài 5.1.** Tính lại một dòng mới cho Bảng 5.2: bốc thăm 60 xã, mỗi xã 25 doanh nghiệp, tương quan nội cụm 0,15. Tính tác động nhỏ nhất phát hiện được (MDE) với hệ số 2,80 và với phân vị $t$. Thiết kế này có tốt hơn thiết kế 40 xã với tương quan nội cụm 0,10 không?
+
+**Bài 5.2.** Một chương trình chỉ thuyết phục được 60% doanh nghiệp được mời tham gia, còn ở nhóm không được mời không doanh nghiệp nào tham gia. Với tương quan nội cụm 0,10 và 25 doanh nghiệp mỗi xã, cần bao nhiêu xã để MDE trên doanh nghiệp tham gia bằng 0,25 độ lệch chuẩn? So với khả năng của một tỉnh bình quân khoảng 98 xã, con số ấy nói gì về cách chọn phạm vi thử nghiệm?
+
+**Bài 5.3.** Với thiết kế bốc thăm 34 tỉnh ở mục 5.2.5, tính MDE khi mỗi tỉnh có 500, 2.000 và 10.000 quan sát, tương quan nội tỉnh 0,10. Giải thích bằng công thức ở mục 5.2.2 vì sao thêm quan sát gần như không giúp gì.
+
+## Chương 6. Mô phỏng so sánh phương pháp
+
+Tệp dùng: thư mục [`ma/mophong`](https://github.com/dongkien/doluongtacdong/tree/main/ma/mophong). Chạy đủ 1.000 lần lặp mất vài phút; khi thử nghiệm có thể chạy 200 lần lặp (`python mophong_nd05.py 200`).
+
+**Bài 6.1.** Từ `ketqua_tunglan.csv.gz`, tính lại thiên lệch, RMSE và tỷ lệ phủ của năm cách ước lượng ở kịch bản K2, rồi đối chiếu với Bảng 6.8. Vì sao ghép cặp kết hợp khác biệt kép xử lý được K2 còn ghép cặp đơn thuần thì không, dù các biến quan sát được đã cân bằng sau khi ghép?
+
+**Bài 6.2.** Trong hàm `sinh_du_lieu` của `mophong_nd05.py`, hộ ở sát trên ngưỡng khai lại điểm với xác suất 0,7. Hạ xác suất ấy xuống 0,3 rồi 0,1 ở kịch bản K4a và ghi lại hai con số: thiên lệch của hồi quy gián đoạn và tỷ lệ lần lặp mà kiểm định mật độ bác bỏ ở mức 5%. Thao túng nhẹ tới mức nào thì kiểm định mật độ không còn phát hiện được, trong khi ước lượng vẫn lệch? Đối chiếu với câu "Không chẩn đoán nào..." ở mục 6.5.3.
+
+**Bài 6.3.** Vẽ lại Hình 6.5 bằng [`h6_5_rddmophong.py`](ma/mophong/h6_5_rddmophong.py) với một lần lặp khác (đổi chỉ số lần lặp được vẽ). Trên đồ thị tần suất, người đọc có nhận ra thao túng bằng mắt ở mọi lần lặp không?
+
+## Chương 8. Giá trị của một đánh giá
+
+Tệp dùng: [`ma/comau/tinh_minh_hoa.py`](ma/comau/tinh_minh_hoa.py), phần (2).
+
+**Bài 8.1.** Giữ mọi giả định của mục 8.1.1 nhưng hạ lực kiểm định từ 80% xuống 50%. Tính lại khoản lợi kỳ vọng của việc đánh giá. Kết quả nói gì về việc phải lấy lực kiểm định từ chính thiết kế dự kiến (Bảng 5.2) thay vì lấy mức 80% mặc định?
+
+**Bài 8.2.** Giữ lực kiểm định 80% nhưng hạ khả năng chương trình vô ích từ 20% xuống 5%. Đánh giá còn đáng làm không? Ai nên ấn định con số này trong một quy trình ngân sách? Vì sao không nên để cơ quan đề xuất chương trình tự ước?
+
+**Bài 8.3.** Kéo thời gian chạy thử từ 2 năm lên 3 năm và tính lại phần lợi ích bị lùi lại. Từ kết quả, giải thích vì sao khung ở Chương 8 ưu tiên mở rộng theo đợt và đo tác động trong lúc mở rộng (Hình 8.4).
+
+## Đáp số để đối chiếu
+
+| Bài | Đáp số |
+|:--|:--|
+| 1.1 | So sánh thô −1,33; ATT 1,5; thiên lệch lựa chọn −2,83. So sánh thô âm dù chương trình có tác động dương, vì hộ tham gia vốn nghèo hơn hẳn. |
+| 1.2 | 46 trong 210 cách bốc thăm, khoảng 22%. |
+| 1.3 | ITT giảm từ 1,2 xuống 1,0; tỷ lệ tuân thủ giảm từ 40% xuống 30%; LATE tăng từ 3,0 lên khoảng 3,33. LATE vẫn là tác động trung bình trên những hộ thuộc loại C, nhưng nhóm ấy nay thiếu hộ 5 (tác động 2), nên con số đổi theo thành phần của nhóm chứ không phải vì chương trình đổi. |
+| 5.1 | MDE khoảng 0,31 với hệ số 2,80 và 0,32 với phân vị $t$ (58 bậc tự do); gần bằng thiết kế 40 xã, $\rho = 0{,}10$ (0,33 và 0,34), vì tương quan nội cụm cao hơn ăn mất phần lợi của 20 xã thêm. |
+| 5.2 | 190 xã, tức gần gấp đôi số xã của một tỉnh bình quân. |
+| 5.3 | Khoảng 0,32 với 500 quan sát và 0,31 với 2.000 hay 10.000 quan sát mỗi tỉnh. |
+| 6.1 | Đối chiếu trực tiếp với dòng K2 của Bảng 6.8. |
+| 6.2, 6.3 | Tùy lựa chọn của người học. |
+| 8.1 | 950 − 0,8 × 0,5 × 2.000 = 150 tỷ đồng, chỉ còn khoảng 1/4 so với 630 tỷ đồng. |
+| 8.2 | 0,05 × 0,95 × 5.000 − 0,95 × 0,2 × 2.000 = 237,5 − 380 = −142,5 tỷ đồng: theo quy tắc "không thấy tác động thì dừng", đánh giá thành lỗ kỳ vọng. |
+| 8.3 | 0,8 × 0,8 × 2.000 × 3/5 = 768 tỷ đồng, vượt cả khoản lợi 630 tỷ đồng nếu coi phần bị lùi là mất hẳn. |
+
+Các bài trên do nhóm tác giả soạn để minh họa; con số trong đề bài là giả định, không phải ước lượng cho một chương trình cụ thể.

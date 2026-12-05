@@ -21,6 +21,8 @@ INC = """0 DD;1 HT;2 DN;4 HT;6 GN;7 YT;11 YT;12 TM;19 GN;22 HT;26 YT;27 HT;28 QT
 inc = {int(a.split()[0]): a.split()[1] for a in INC.split(";")}
 E1 = "3 9 14 17 24 31 36 44 78 81 88 108 115 124 125 127 230 383 407 408 413 414 434 468 478 556 557 559 564 566 575 579 586 587 597 611 612 616 617 619 622 623 651 667 668 686 733 738 740 742 743 751 755 763 767 777 778 782 790 792 797"
 E2 = "74 75 110 169 170 171 424 425 427 431 469 485 500 503 509 558 560 567 572 583 598 599 601 602 618 620 630 634 637 645 646 647 648 649 657 658 660 661 662 664 670 676 679 680 681 682 683 684 685 690 693 694 695 697 699 700 701 702 703 704 706 707 708 713 718 720 721 722 723 724 726 727 728 729 734 736 737 739 741 744 746 747 750 752 754 757 760 761 764 765 766 773"
+# Ghi chú E4: bản ghi 15 là bản đăng tạp chí năm 2011 của Mu và van de Walle, cùng nghiên cứu với bản làm việc năm 2007
+# ở bản ghi 4 (được giữ). Đếm theo nghiên cứu nên bản 15 mang mã trùng; danh sách 41 nghiên cứu dẫn bản đăng tạp chí.
 E4 = "10 15 16 21 25 37 82 104 135 136 138 172 409 412 459 460 565 574 576 580 592 595 605 608 613 624 639 641 642 655 656 669 673 687 689 709 711 712 730 780 783 784 786 789 800"
 e1, e2, e4 = (set(map(int, s.split())) for s in (E1, E2, E4))
 kw = re.compile(r"polic|program|reform|insurance|law|agreement|subsid|credit|pension|transfer|tax|minimum wage|land|titl|decentral|trade|fta|wto|scheme|project|interven|regulat|liberal", re.I)
