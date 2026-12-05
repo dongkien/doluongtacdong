@@ -76,7 +76,7 @@ Mau con: tong co trong so =  -0.01143
 # Kết luận: cách 1 và 2 cho cùng 6 thành phần, tổng khớp TWFE (−0,03655; −0,01020).
 # Tỷ trọng so sánh lấy đợt đã can thiệp làm đối chứng: 5,4% (500 hạt) và 39,3% (191 hạt).
 # Ở mẫu 191 hạt, bản in Stata chỉ có 3 dòng, tổng −0,01143 ≠ −0,01020: bản in thiếu thành phần;
-# con số 11% cũ của báo cáo là dòng Late_v_Early 0,1128 trong bản in ấy.
+# cần cộng đủ 6 thành phần như cách 1 và 2.
 
 # Callaway và Sant'Anna (R, gói did, đối chứng chưa tới lượt, gộp kiểu simple = trọng số theo số hạt):
 === CS 500 hạt: mọi ô sau can thiệp = -0.0398; 4 ô chung = -0.0449

@@ -1,4 +1,4 @@
-# Kiểm độc lập phép phân rã Goodman-Bacon cho Bảng 3 (mục 2.3.2), Báo cáo nội dung 5.
+# Kiểm độc lập phép phân rã Goodman-Bacon cho dòng đầu Bảng 6.3 (mục 6.2.3) của sách.
 # Cách 2: gói R bacondecomp (Flack & Jee) và fixest cho hệ số TWFE. Lập 3/12/2026.
 # Chạy: Rscript kiem_bacon.R
 suppressPackageStartupMessages({library(haven); library(bacondecomp); library(fixest)})

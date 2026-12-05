@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""Phép thử "đưa về cùng tổng thể" ở tiểu mục 5.4.2 (phiếu chấm góc B, lỗi 6). Lập 3/12/2026.
+"""Phép thử "đưa về cùng tổng thể" ở mục 6.5.4 của sách.
 Kịch bản K4b (tác động tăng theo khoảng cách tới ngưỡng): ước lượng DiD chỉ trên các hộ có
-|S - ngưỡng| <= h, với h co dần, so với ATT thật trong cùng băng thông và với tác động tại ngưỡng (2,00).
+|S - ngưỡng| <= h, với h co dần, so với ATT thật trong cùng cửa sổ và với tác động tại ngưỡng (2,00).
 Dùng hàm sinh dữ liệu của mophong_nd05.py; 500 lần lặp, hạt giống 20261204. Chạy: python3 kiem_bang_thong.py
 """
 import numpy as np

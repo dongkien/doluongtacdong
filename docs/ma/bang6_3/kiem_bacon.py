@@ -1,7 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Kiểm độc lập phép phân rã Goodman-Bacon cho Bảng 3 (mục 2.3.2) của Báo cáo nội dung 5.
-
-Lập ngày 3/12/2026 khi sửa báo cáo theo phiếu chấm hội đồng (góc B, lỗi 1).
+"""Kiểm độc lập phép phân rã Goodman-Bacon cho dòng đầu Bảng 6.3 (mục 6.2.3) của sách.
 
 Cách 1 (file này): tính tay theo Định lý 1 của Goodman-Bacon (2021, Journal of
 Econometrics 225(2), 254-277) cho bảng cân bằng:
@@ -17,7 +15,7 @@ Econometrics 225(2), 254-277) cho bảng cân bằng:
 Cách 2: R, gói bacondecomp (kiem_bacon.R). Cách 3: Stata bacondecomp (nhật ký bài giảng
 và kiem_bacon.do). Kết quả ba cách ghi ở kiem_bacon_ketqua.txt.
 
-Dữ liệu: mpdta.dta (Callaway & Sant'Anna, 2021), bản lưu ở thư mục bài giảng QLY802.
+Dữ liệu: mpdta.dta (Callaway & Sant'Anna, 2021), tệp cùng thư mục.
 Chạy: python3 kiem_bacon.py
 """
 import itertools

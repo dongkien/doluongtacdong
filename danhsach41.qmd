@@ -69,7 +69,7 @@ Mỗi mục dưới đây ghi lại đúng những gì sách viết về nghiên
 **Nguyen (2008)**
 
 - Chính sách được đánh giá: Tín dụng của Ngân hàng Chính sách xã hội (NHCSXH)
-- Thiết kế: Biến công cụ (tỷ lệ hộ nghèo của xã, khoảng cách tới ngân hàng gần nhất); kết hợp hiệu ứng cố định với biến công cụ trên dữ liệu bảng
+- Thiết kế: Biến công cụ trên VHLSS 2004, rồi kết hợp biến công cụ với hiệu ứng cố định trên dữ liệu bảng; theo bản làm việc năm 2007 (PMMA 2007-29), hai biến công cụ là tỷ lệ hộ nghèo của xã và khoảng cách tới ngân hàng gần nhất
 - Dữ liệu: VHLSS 2004; các hộ được khảo sát ở cả hai vòng VHLSS 2002 và 2004
 - Kết quả chính: Chương trình chưa nhắm trúng người nghèo, nhưng vốn vay đã giúp các hộ được vay giảm nghèo so với trường hợp không vay.
 - Tài liệu: Nguyen, C. V. (2008). Is a governmental micro-credit program for the poor really pro-poor? Evidence from Vietnam. *The Developing Economies, 46*(2), 151-187. https://doi.org/10.1111/j.1746-1049.2008.00061.x [Tạp chí in tên tác giả là Cuong, N. V.]
@@ -84,7 +84,7 @@ Mỗi mục dưới đây ghi lại đúng những gì sách viết về nghiên
 **Nguyen và cộng sự (2015)**
 
 - Chính sách được đánh giá: Chương trình 135 giai đoạn 2006-2010 (giai đoạn II)
-- Thiết kế: So sánh hộ ở xã thụ hưởng với hộ ở xã đối chứng
+- Thiết kế: So sánh hộ ở xã thụ hưởng với hộ ở xã không thụ hưởng
 - Kết quả chính: Hộ dân tộc thiểu số ở xã thụ hưởng có tài sản sản xuất, năng suất lúa và thu nhập tăng, tỷ lệ nghèo giảm nhanh hơn.
 - Tài liệu: Nguyen, C. V., Phung, T. D., & Westbrook, D. (2015). Do the poorest ethnic minorities benefit from a large-scale poverty reduction program? Evidence from Vietnam. *The Quarterly Review of Economics and Finance, 56*, 3-14. https://doi.org/10.1016/j.qref.2014.09.010 [Tạp chí in tên tác giả là Cuong, N. V., Tung, P. D. và Westbrook, D.]
 
@@ -194,7 +194,7 @@ Mỗi mục dưới đây ghi lại đúng những gì sách viết về nghiên
 **Baccini và cộng sự (2019)**
 
 - Chính sách được đánh giá: Gia nhập Tổ chức Thương mại Thế giới (WTO) năm 2007
-- Thiết kế: Khác biệt kép theo mức cắt giảm thuế của từng ngành, tư nhân với nhà nước
+- Thiết kế: Khác biệt kép theo mức cắt thuế của ngành, tư nhân với nhà nước
 - Dữ liệu: Dữ liệu doanh nghiệp
 - Kết quả chính: Sau gia nhập WTO, năng suất của doanh nghiệp tư nhân tăng đáng kể, còn doanh nghiệp nhà nước thì không.
 - Tài liệu: Baccini, L., Impullitti, G., & Malesky, E. J. (2019). Globalization and state capitalism: Assessing Vietnam's accession to the WTO. *Journal of International Economics, 119*, 75-92. https://doi.org/10.1016/j.jinteco.2019.02.004
