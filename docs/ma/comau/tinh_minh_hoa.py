@@ -1,6 +1,6 @@
 """Số liệu minh họa của nhóm nghiên cứu cho Báo cáo nội dung 3.
 (1) Tác động tối thiểu phát hiện được (MDE) theo cỡ mẫu, kiểu phân bổ và dữ liệu nền.
-(2) Giá trị kỳ vọng của một đánh giá so với chi phí của nó.
+(2) Giá trị kỳ vọng của một đánh giá so với chi phí của nó (mục 8.1.1).
 Chạy: python3 tinh_minh_hoa.py  -> in bảng, lưu figures/mde.png
 """
 from math import sqrt
@@ -45,12 +45,18 @@ ax.tick_params(labelsize=10); ax.grid(alpha=0.3); ax.set_ylim(0, 0.6)
 ax.legend(fontsize=10, frameon=False)
 fig.tight_layout(); fig.savefig(__file__.replace("tinh_minh_hoa.py", "mde.png")); plt.close(fig)
 
-# (2) Giá trị kỳ vọng của đánh giá (tỷ đồng), ví dụ giả định
-B = 1000.0      # chi mỗi năm khi mở rộng toàn quốc
-T = 5           # số năm vận hành sau quyết định mở rộng
-c = 15.0        # chi phí đánh giá
-for q in (0.1, 0.2, 0.3):          # xác suất tiên nghiệm can thiệp không có tác động
-    for s in (0.8,):               # xác suất đánh giá phát hiện đúng (lực)
-        tranh = q * s * B * T      # khoản chi vô ích tránh được, kỳ vọng
-        print(f"q={q}: chi tránh được kỳ vọng = {tranh:.0f} tỷ; gấp {tranh/c:.0f} lần chi phí đánh giá {c:.0f} tỷ")
-print(f"Ngưỡng hòa vốn: q* = {c/(0.8*B*T):.4f}")
+# (2) Giá trị kỳ vọng của đánh giá (tỷ đồng), ví dụ giả định của mục 8.1.1
+q = 0.2          # xác suất tiên nghiệm chương trình không có tác động
+alpha = 0.05     # mức ý nghĩa
+power = 0.80     # lực kiểm định
+CHI = 5000.0     # tổng chi 5 năm nếu mở rộng (1.000 tỷ mỗi năm)
+LOI = 2000.0     # lợi ích ròng của chương trình nếu có tác động
+c = 15.0         # chi phí đánh giá
+tranh = q * (1 - alpha) * CHI          # chi vô ích tránh được ở nhánh không có tác động
+mat = (1 - q) * (1 - power) * LOI      # lợi ích mất ở nhánh có tác động mà bị dừng oan
+gross = tranh - mat
+print(f"Chi tránh được kỳ vọng = {tranh:.0f} tỷ; lợi mất kỳ vọng = {mat:.0f} tỷ")
+print(f"Lợi kỳ vọng gộp = {gross:.0f} tỷ, gấp {gross/c:.0f} lần chi phí {c:.0f} tỷ; lợi ròng = {gross-c:.0f} tỷ")
+print(f"Lợi ích ròng của chương trình vượt khoảng {tranh/((1-q)*(1-power)):,.0f} tỷ".replace(",", ".") + f" thì quy tắc 'không thấy tác động thì dừng' gây thiệt nhiều hơn lợi")
+cho = (1 - q) * power * LOI * 2 / 5    # chi phí chờ 2 năm, lợi ích chia đều 5 năm
+print(f"Phần lợi ích bị lùi lại khi chờ 2 năm = {cho:.0f} tỷ ({cho/gross:.0%} khoản lợi gộp)")
