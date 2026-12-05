@@ -3,7 +3,7 @@ title: "Bài tập"
 subtitle: "Dựng trên mã của sách, dùng cho học phần đánh giá chính sách"
 ---
 
-Sách không có bài tập cuối chương, vì đây là sách chuyên khảo chứ không phải giáo trình. Trang này bù vào chỗ ấy cho giảng viên dùng sách ở bậc thạc sĩ. Mỗi bài sửa một chỗ trong mã đã đăng ở trang [Mã và dữ liệu](ma.qmd) rồi hỏi người học giải thích con số mới, nên người học vừa luyện tính vừa phải quay lại lập luận của chương tương ứng. Đáp số để đối chiếu nằm ở cuối trang; những bài phụ thuộc vào lựa chọn của người học thì chỉ có gợi ý.
+Sách không có bài tập cuối chương, vì đây là sách chuyên khảo chứ không phải giáo trình. Trang này bù vào chỗ ấy cho giảng viên dùng sách ở bậc thạc sĩ. Mỗi bài sửa một chỗ trong mã đã đăng ở trang [Mã và dữ liệu](ma.qmd) rồi hỏi người học giải thích con số mới, nên người học vừa luyện tính vừa phải quay lại lập luận của chương tương ứng. Đáp số để đối chiếu nằm ở cuối trang; riêng Bài 6.3 tùy lựa chọn của người học nên không có đáp số.
 
 ## Chương 1. Ví dụ 10 hộ
 
@@ -31,15 +31,15 @@ Tệp dùng: thư mục [`ma/mophong`](https://github.com/dongkien/doluongtacdon
 
 **Bài 6.1.** Từ `ketqua_tunglan.csv.gz`, tính lại thiên lệch, RMSE và tỷ lệ phủ của năm cách ước lượng ở kịch bản K2, rồi đối chiếu với Bảng 6.8. Vì sao ghép cặp kết hợp khác biệt kép xử lý được K2 còn ghép cặp đơn thuần thì không, dù các biến quan sát được đã cân bằng sau khi ghép?
 
-**Bài 6.2.** Trong hàm `sinh_du_lieu` của `mophong_nd05.py`, hộ ở sát trên ngưỡng khai lại điểm với xác suất 0,7. Hạ xác suất ấy xuống 0,3 rồi 0,1 ở kịch bản K4a và ghi lại hai con số: thiên lệch của hồi quy gián đoạn và tỷ lệ lần lặp mà kiểm định mật độ bác bỏ ở mức 5%. Thao túng nhẹ tới mức nào thì kiểm định mật độ không còn phát hiện được, trong khi ước lượng vẫn lệch? Đối chiếu với câu "Không chẩn đoán nào..." ở mục 6.5.3.
+**Bài 6.2.** Trong hàm `sinh_du_lieu` của `mophong_nd05.py`, hộ ở sát trên ngưỡng khai lại điểm với xác suất 0,7. Hạ xác suất ấy xuống 0,3 rồi 0,1 ở kịch bản K4a và ghi lại hai con số: thiên lệch của hồi quy gián đoạn và tỷ lệ lần lặp mà kiểm định mật độ bác bỏ ở mức 5%. Thao túng nhẹ tới mức nào thì kiểm định mật độ không còn phát hiện được, trong khi ước lượng vẫn lệch? Đối chiếu với hai câu "RDD hỏng nhưng dữ liệu để lộ chỗ hỏng" và "thao túng tinh vi hơn có thể lọt qua kiểm định mật độ" ở mục 6.5.3.
 
-**Bài 6.3.** Vẽ lại Hình 6.5 bằng [`h6_5_rddmophong.py`](ma/mophong/h6_5_rddmophong.py) với một lần lặp khác (đổi chỉ số lần lặp được vẽ). Trên đồ thị tần suất, người đọc có nhận ra thao túng bằng mắt ở mọi lần lặp không?
+**Bài 6.3.** Vẽ lại Hình 6.5 bằng [`h6_5_rddmophong.py`](ma/mophong/h6_5_rddmophong.py) với một lần lặp khác (đổi biến `LAN` ở đầu tệp). Trên đồ thị tần suất, người đọc có nhận ra thao túng bằng mắt ở mọi lần lặp không?
 
 ## Chương 8. Giá trị của một đánh giá
 
 Tệp dùng: [`ma/comau/tinh_minh_hoa.py`](ma/comau/tinh_minh_hoa.py), phần (2).
 
-**Bài 8.1.** Giữ mọi giả định của mục 8.1.1 nhưng hạ lực kiểm định từ 80% xuống 50%. Tính lại khoản lợi kỳ vọng của việc đánh giá. Kết quả nói gì về việc phải lấy lực kiểm định từ chính thiết kế dự kiến (Bảng 5.2) thay vì lấy mức 80% mặc định?
+**Bài 8.1.** Giữ mọi giả định của mục 8.1.1 nhưng hạ lực kiểm định từ 80% xuống 50%. Tính lại khoản lợi kỳ vọng của việc đánh giá. Kết quả nói gì về việc phải tính lực kiểm định từ chính thiết kế dự kiến (cỡ mẫu, tương quan nội cụm, tác động kỳ vọng theo cách ở mục 5.2.2) thay vì lấy mức 80% mặc định?
 
 **Bài 8.2.** Giữ lực kiểm định 80% nhưng hạ khả năng chương trình vô ích từ 20% xuống 5%. Đánh giá còn đáng làm không? Ai nên ấn định con số này trong một quy trình ngân sách? Vì sao không nên để cơ quan đề xuất chương trình tự ước?
 
@@ -52,11 +52,12 @@ Tệp dùng: [`ma/comau/tinh_minh_hoa.py`](ma/comau/tinh_minh_hoa.py), phần (2
 | 1.1 | So sánh thô −1,33; ATT 1,5; thiên lệch lựa chọn −2,83. So sánh thô âm dù chương trình có tác động dương, vì hộ tham gia vốn nghèo hơn hẳn. |
 | 1.2 | 46 trong 210 cách bốc thăm, khoảng 22%. |
 | 1.3 | ITT giảm từ 1,2 xuống 1,0; tỷ lệ tuân thủ giảm từ 40% xuống 30%; LATE tăng từ 3,0 lên khoảng 3,33. LATE vẫn là tác động trung bình trên những hộ thuộc loại C, nhưng nhóm ấy nay thiếu hộ 5 (tác động 2), nên con số đổi theo thành phần của nhóm chứ không phải vì chương trình đổi. |
-| 5.1 | MDE khoảng 0,31 với hệ số 2,80 và 0,32 với phân vị $t$ (58 bậc tự do); gần bằng thiết kế 40 xã, $\rho = 0{,}10$ (0,33 và 0,34), vì tương quan nội cụm cao hơn ăn mất phần lợi của 20 xã thêm. |
-| 5.2 | 190 xã, tức gần gấp đôi số xã của một tỉnh bình quân. |
-| 5.3 | Khoảng 0,32 với 500 quan sát và 0,31 với 2.000 hay 10.000 quan sát mỗi tỉnh. |
+| 5.1 | MDE khoảng 0,31 với hệ số 2,80 và 0,32 với phân vị $t$ (58 bậc tự do), tức chỉ tốt hơn một chút so với thiết kế 40 xã, $\rho = 0{,}10$ (0,33 và 0,34). Nếu tương quan nội cụm vẫn là 0,10 thì 60 xã cho MDE 0,27, nên phần lớn lợi ích của 20 xã thêm đã bị tương quan nội cụm cao hơn lấy mất. |
+| 5.2 | 190 xã với hệ số 2,80 (192 xã với phân vị $t$), tức gần gấp đôi số xã của một tỉnh bình quân. |
+| 5.3 | Với phân vị $t$ (32 bậc tự do): khoảng 0,32 với 500 quan sát và 0,31 với 2.000 hay 10.000 quan sát mỗi tỉnh; với hệ số 2,80: 0,31 và 0,30. Khi số quan sát mỗi tỉnh tăng mãi, MDE chỉ giảm tới khoảng 0,30, vì phần do tương quan nội tỉnh $\rho$ trong công thức không giảm khi thêm quan sát. |
 | 6.1 | Đối chiếu trực tiếp với dòng K2 của Bảng 6.8. |
-| 6.2, 6.3 | Tùy lựa chọn của người học. |
+| 6.2 | Xác suất 0,3: RDD lệch 0,37, tỷ lệ phủ 66,6%, kiểm định mật độ bác bỏ ở 46,3% số lần lặp. Xác suất 0,1: RDD lệch 0,12, tỷ lệ phủ 91,5%, kiểm định mật độ bác bỏ ở 7,6% số lần lặp, gần mức 4% tới 7% của các kịch bản không có thao túng. Ở mức thao túng ấy, ước lượng vẫn lệch khoảng 6% tác động thật trong khi kiểm định mật độ gần như không phát hiện được gì. |
+| 6.3 | Tùy lần lặp người học chọn. |
 | 8.1 | 950 − 0,8 × 0,5 × 2.000 = 150 tỷ đồng, chỉ còn khoảng 1/4 so với 630 tỷ đồng. |
 | 8.2 | 0,05 × 0,95 × 5.000 − 0,95 × 0,2 × 2.000 = 237,5 − 380 = −142,5 tỷ đồng: theo quy tắc "không thấy tác động thì dừng", đánh giá thành lỗ kỳ vọng. |
 | 8.3 | 0,8 × 0,8 × 2.000 × 3/5 = 768 tỷ đồng, vượt cả khoản lợi 630 tỷ đồng nếu coi phần bị lùi là mất hẳn. |

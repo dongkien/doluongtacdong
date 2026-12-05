@@ -50,7 +50,7 @@ for mm in (10, 25, 50):
     print(f"  m={mm:<3}     ", "   ".join(f"{so_cum(0.20, mm, r):>4}" for r in (0.05, 0.10, 0.20)))
 print("  m=25, rho=0,10, R2=0,5:", so_cum(0.20, 25, 0.10, r2=0.5), "| tuân thủ 50%:", so_cum(0.20, 25, 0.10, c=0.5))
 
-print("\nD. Sức mạnh khi kiểm định K giả thuyết độc lập ở mức 5% (xác suất có ít nhất một kết quả dương tính giả)")
+print("\nD. Dương tính giả khi kiểm định K giả thuyết độc lập ở mức 5% (xác suất có ít nhất một kết quả dương tính giả)")
 for K in (5, 10, 20):
     print(f"  K={K}: {vn((1 - 0.95 ** K) * 100, 0)}%")
 

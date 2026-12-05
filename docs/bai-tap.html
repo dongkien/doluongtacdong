@@ -187,7 +187,7 @@ window.Quarto = {
 </header>
 
 
-<p>Sách không có bài tập cuối chương, vì đây là sách chuyên khảo chứ không phải giáo trình. Trang này bù vào chỗ ấy cho giảng viên dùng sách ở bậc thạc sĩ. Mỗi bài sửa một chỗ trong mã đã đăng ở trang <a href="./ma.html">Mã và dữ liệu</a> rồi hỏi người học giải thích con số mới, nên người học vừa luyện tính vừa phải quay lại lập luận của chương tương ứng. Đáp số để đối chiếu nằm ở cuối trang; những bài phụ thuộc vào lựa chọn của người học thì chỉ có gợi ý.</p>
+<p>Sách không có bài tập cuối chương, vì đây là sách chuyên khảo chứ không phải giáo trình. Trang này bù vào chỗ ấy cho giảng viên dùng sách ở bậc thạc sĩ. Mỗi bài sửa một chỗ trong mã đã đăng ở trang <a href="./ma.html">Mã và dữ liệu</a> rồi hỏi người học giải thích con số mới, nên người học vừa luyện tính vừa phải quay lại lập luận của chương tương ứng. Đáp số để đối chiếu nằm ở cuối trang; riêng Bài 6.3 tùy lựa chọn của người học nên không có đáp số.</p>
 <section id="chương-1.-ví-dụ-10-hộ" class="level2">
 <h2 class="anchored" data-anchor-id="chương-1.-ví-dụ-10-hộ">Chương 1. Ví dụ 10 hộ</h2>
 <p>Tệp dùng: <a href="ma/comau/vidu_10ho.py"><code>ma/comau/vidu_10ho.py</code></a>.</p>
@@ -206,13 +206,13 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="chương-6.-mô-phỏng-so-sánh-phương-pháp">Chương 6. Mô phỏng so sánh phương pháp</h2>
 <p>Tệp dùng: thư mục <a href="https://github.com/dongkien/doluongtacdong/tree/main/ma/mophong"><code>ma/mophong</code></a>. Chạy đủ 1.000 lần lặp mất vài phút; khi thử nghiệm có thể chạy 200 lần lặp (<code>python mophong_nd05.py 200</code>).</p>
 <p><strong>Bài 6.1.</strong> Từ <code>ketqua_tunglan.csv.gz</code>, tính lại thiên lệch, RMSE và tỷ lệ phủ của năm cách ước lượng ở kịch bản K2, rồi đối chiếu với Bảng 6.8. Vì sao ghép cặp kết hợp khác biệt kép xử lý được K2 còn ghép cặp đơn thuần thì không, dù các biến quan sát được đã cân bằng sau khi ghép?</p>
-<p><strong>Bài 6.2.</strong> Trong hàm <code>sinh_du_lieu</code> của <code>mophong_nd05.py</code>, hộ ở sát trên ngưỡng khai lại điểm với xác suất 0,7. Hạ xác suất ấy xuống 0,3 rồi 0,1 ở kịch bản K4a và ghi lại hai con số: thiên lệch của hồi quy gián đoạn và tỷ lệ lần lặp mà kiểm định mật độ bác bỏ ở mức 5%. Thao túng nhẹ tới mức nào thì kiểm định mật độ không còn phát hiện được, trong khi ước lượng vẫn lệch? Đối chiếu với câu “Không chẩn đoán nào…” ở mục 6.5.3.</p>
-<p><strong>Bài 6.3.</strong> Vẽ lại Hình 6.5 bằng <a href="ma/mophong/h6_5_rddmophong.py"><code>h6_5_rddmophong.py</code></a> với một lần lặp khác (đổi chỉ số lần lặp được vẽ). Trên đồ thị tần suất, người đọc có nhận ra thao túng bằng mắt ở mọi lần lặp không?</p>
+<p><strong>Bài 6.2.</strong> Trong hàm <code>sinh_du_lieu</code> của <code>mophong_nd05.py</code>, hộ ở sát trên ngưỡng khai lại điểm với xác suất 0,7. Hạ xác suất ấy xuống 0,3 rồi 0,1 ở kịch bản K4a và ghi lại hai con số: thiên lệch của hồi quy gián đoạn và tỷ lệ lần lặp mà kiểm định mật độ bác bỏ ở mức 5%. Thao túng nhẹ tới mức nào thì kiểm định mật độ không còn phát hiện được, trong khi ước lượng vẫn lệch? Đối chiếu với hai câu “RDD hỏng nhưng dữ liệu để lộ chỗ hỏng” và “thao túng tinh vi hơn có thể lọt qua kiểm định mật độ” ở mục 6.5.3.</p>
+<p><strong>Bài 6.3.</strong> Vẽ lại Hình 6.5 bằng <a href="ma/mophong/h6_5_rddmophong.py"><code>h6_5_rddmophong.py</code></a> với một lần lặp khác (đổi biến <code>LAN</code> ở đầu tệp). Trên đồ thị tần suất, người đọc có nhận ra thao túng bằng mắt ở mọi lần lặp không?</p>
 </section>
 <section id="chương-8.-giá-trị-của-một-đánh-giá" class="level2">
 <h2 class="anchored" data-anchor-id="chương-8.-giá-trị-của-một-đánh-giá">Chương 8. Giá trị của một đánh giá</h2>
 <p>Tệp dùng: <a href="ma/comau/tinh_minh_hoa.py"><code>ma/comau/tinh_minh_hoa.py</code></a>, phần (2).</p>
-<p><strong>Bài 8.1.</strong> Giữ mọi giả định của mục 8.1.1 nhưng hạ lực kiểm định từ 80% xuống 50%. Tính lại khoản lợi kỳ vọng của việc đánh giá. Kết quả nói gì về việc phải lấy lực kiểm định từ chính thiết kế dự kiến (Bảng 5.2) thay vì lấy mức 80% mặc định?</p>
+<p><strong>Bài 8.1.</strong> Giữ mọi giả định của mục 8.1.1 nhưng hạ lực kiểm định từ 80% xuống 50%. Tính lại khoản lợi kỳ vọng của việc đánh giá. Kết quả nói gì về việc phải tính lực kiểm định từ chính thiết kế dự kiến (cỡ mẫu, tương quan nội cụm, tác động kỳ vọng theo cách ở mục 5.2.2) thay vì lấy mức 80% mặc định?</p>
 <p><strong>Bài 8.2.</strong> Giữ lực kiểm định 80% nhưng hạ khả năng chương trình vô ích từ 20% xuống 5%. Đánh giá còn đáng làm không? Ai nên ấn định con số này trong một quy trình ngân sách? Vì sao không nên để cơ quan đề xuất chương trình tự ước?</p>
 <p><strong>Bài 8.3.</strong> Kéo thời gian chạy thử từ 2 năm lên 3 năm và tính lại phần lợi ích bị lùi lại. Từ kết quả, giải thích vì sao khung ở Chương 8 ưu tiên mở rộng theo đợt và đo tác động trong lúc mở rộng (Hình 8.4).</p>
 </section>
@@ -244,33 +244,37 @@ window.Quarto = {
 </tr>
 <tr class="even">
 <td style="text-align: left;">5.1</td>
-<td style="text-align: left;">MDE khoảng 0,31 với hệ số 2,80 và 0,32 với phân vị <span class="math inline">\(t\)</span> (58 bậc tự do); gần bằng thiết kế 40 xã, <span class="math inline">\(\rho = 0{,}10\)</span> (0,33 và 0,34), vì tương quan nội cụm cao hơn ăn mất phần lợi của 20 xã thêm.</td>
+<td style="text-align: left;">MDE khoảng 0,31 với hệ số 2,80 và 0,32 với phân vị <span class="math inline">\(t\)</span> (58 bậc tự do), tức chỉ tốt hơn một chút so với thiết kế 40 xã, <span class="math inline">\(\rho = 0{,}10\)</span> (0,33 và 0,34). Nếu tương quan nội cụm vẫn là 0,10 thì 60 xã cho MDE 0,27, nên phần lớn lợi ích của 20 xã thêm đã bị tương quan nội cụm cao hơn lấy mất.</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">5.2</td>
-<td style="text-align: left;">190 xã, tức gần gấp đôi số xã của một tỉnh bình quân.</td>
+<td style="text-align: left;">190 xã với hệ số 2,80 (192 xã với phân vị <span class="math inline">\(t\)</span>), tức gần gấp đôi số xã của một tỉnh bình quân.</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">5.3</td>
-<td style="text-align: left;">Khoảng 0,32 với 500 quan sát và 0,31 với 2.000 hay 10.000 quan sát mỗi tỉnh.</td>
+<td style="text-align: left;">Với phân vị <span class="math inline">\(t\)</span> (32 bậc tự do): khoảng 0,32 với 500 quan sát và 0,31 với 2.000 hay 10.000 quan sát mỗi tỉnh; với hệ số 2,80: 0,31 và 0,30. Khi số quan sát mỗi tỉnh tăng mãi, MDE chỉ giảm tới khoảng 0,30, vì phần do tương quan nội tỉnh <span class="math inline">\(\rho\)</span> trong công thức không giảm khi thêm quan sát.</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">6.1</td>
 <td style="text-align: left;">Đối chiếu trực tiếp với dòng K2 của Bảng 6.8.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">6.2, 6.3</td>
-<td style="text-align: left;">Tùy lựa chọn của người học.</td>
+<td style="text-align: left;">6.2</td>
+<td style="text-align: left;">Xác suất 0,3: RDD lệch 0,37, tỷ lệ phủ 66,6%, kiểm định mật độ bác bỏ ở 46,3% số lần lặp. Xác suất 0,1: RDD lệch 0,12, tỷ lệ phủ 91,5%, kiểm định mật độ bác bỏ ở 7,6% số lần lặp, gần mức 4% tới 7% của các kịch bản không có thao túng. Ở mức thao túng ấy, ước lượng vẫn lệch khoảng 6% tác động thật trong khi kiểm định mật độ gần như không phát hiện được gì.</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;">6.3</td>
+<td style="text-align: left;">Tùy lần lặp người học chọn.</td>
+</tr>
+<tr class="even">
 <td style="text-align: left;">8.1</td>
 <td style="text-align: left;">950 − 0,8 × 0,5 × 2.000 = 150 tỷ đồng, chỉ còn khoảng 1/4 so với 630 tỷ đồng.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">8.2</td>
 <td style="text-align: left;">0,05 × 0,95 × 5.000 − 0,95 × 0,2 × 2.000 = 237,5 − 380 = −142,5 tỷ đồng: theo quy tắc “không thấy tác động thì dừng”, đánh giá thành lỗ kỳ vọng.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;">8.3</td>
 <td style="text-align: left;">0,8 × 0,8 × 2.000 × 3/5 = 768 tỷ đồng, vượt cả khoản lợi 630 tỷ đồng nếu coi phần bị lùi là mất hẳn.</td>
 </tr>

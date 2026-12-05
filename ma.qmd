@@ -31,7 +31,7 @@ Thư mục [`ma/mophong`](https://github.com/dongkien/doluongtacdong/tree/main/m
 | `sachfig.py` | Khuôn hình dùng chung khi vẽ |
 | `ketqua_rdd_phu.csv` | Kết quả phụ của hồi quy gián đoạn |
 | `tao_bang.py` | Tạo bảng tóm tắt từ `ketqua_tomtat.csv` |
-| `kiem_bang_thong.py`, `kiem_can_bang.py` | Hai phép kiểm phụ nêu ở mục 6.5 (thu hẹp băng thông ở kịch bản K4b, cân bằng biến sau khi ghép) |
+| `kiem_bang_thong.py`, `kiem_can_bang.py` | Hai phép kiểm phụ nêu ở mục 6.5 (thu hẹp độ rộng cửa sổ ở kịch bản K4b, cân bằng biến sau khi ghép) |
 | `chay_1000.log` | Nhật ký của lần chạy dùng trong sách |
 
 ## Bảng 6.3 và Hình 6.3
