@@ -137,6 +137,10 @@ window.Quarto = {
 <span class="menu-text">Bài tập</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./cau-hoi-on-tap.html"> 
+<span class="menu-text">Câu hỏi ôn tập</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./thu-tra-loi.html"> 
 <span class="menu-text">Thư trả lời của nhóm tác giả</span></a>
   </li>  
@@ -198,7 +202,7 @@ window.Quarto = {
 </section>
 <section id="mô-phỏng-so-sánh-phương-pháp-bảng-6.8-hình-6.4-và-hình-6.5" class="level2">
 <h2 class="anchored" data-anchor-id="mô-phỏng-so-sánh-phương-pháp-bảng-6.8-hình-6.4-và-hình-6.5">Mô phỏng so sánh phương pháp (Bảng 6.8, Hình 6.4 và Hình 6.5)</h2>
-<p>Thư mục <a href="https://github.com/dongkien/doluongtacdong/tree/main/ma/mophong"><code>ma/mophong</code></a>. Mô phỏng sinh 2.000 hộ có tác động thật đã biết, rồi so sánh năm cách ước lượng (so sánh thô, ghép cặp điểm xu hướng, khác biệt kép, kết hợp hai cách ấy, hồi quy gián đoạn) qua sáu kịch bản vi phạm giả định, mỗi kịch bản 1.000 lần lặp.</p>
+<p>Thư mục <a href="https://github.com/dongkien/doluongtacdong/tree/main/ma/mophong"><code>ma/mophong</code></a>. Mô phỏng sinh 2.000 hộ có tác động thật đã biết, rồi so sánh năm cách ước lượng (so sánh thô, ghép cặp điểm xu hướng, khác biệt kép, kết hợp hai cách ấy, hồi quy gián đoạn) qua sáu kịch bản vi phạm giả định, mỗi kịch bản 5.000 lần lặp.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -213,7 +217,7 @@ window.Quarto = {
 <tbody>
 <tr class="odd">
 <td style="text-align: left;"><code>mophong_nd05.py</code></td>
-<td style="text-align: left;">Mã mô phỏng chính; <code>python mophong_nd05.py 1000</code> chạy 1.000 lần lặp mỗi kịch bản (vài phút trên máy tính thông thường)</td>
+<td style="text-align: left;">Mã mô phỏng chính; <code>python mophong_nd05.py</code> chạy 5.000 lần lặp mỗi kịch bản như trong sách (khoảng 4 phút trên máy 16 luồng, lâu hơn trên máy tính thông thường)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><code>ketqua_tomtat.csv</code>, <code>ketqua_bang.md</code></td>
@@ -248,7 +252,7 @@ window.Quarto = {
 <td style="text-align: left;">Hai phép kiểm phụ nêu ở mục 6.5 (thu hẹp độ rộng cửa sổ ở kịch bản K4b, cân bằng biến sau khi ghép)</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><code>chay_1000.log</code></td>
+<td style="text-align: left;"><code>chay_5000.log</code></td>
 <td style="text-align: left;">Nhật ký của lần chạy dùng trong sách</td>
 </tr>
 </tbody>

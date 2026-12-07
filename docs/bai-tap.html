@@ -137,6 +137,10 @@ window.Quarto = {
 <span class="menu-text">Bài tập</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./cau-hoi-on-tap.html"> 
+<span class="menu-text">Câu hỏi ôn tập</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./thu-tra-loi.html"> 
 <span class="menu-text">Thư trả lời của nhóm tác giả</span></a>
   </li>  
@@ -211,7 +215,7 @@ window.Quarto = {
 </section>
 <section id="chương-6.-mô-phỏng-so-sánh-phương-pháp" class="level2">
 <h2 class="anchored" data-anchor-id="chương-6.-mô-phỏng-so-sánh-phương-pháp">Chương 6. Mô phỏng so sánh phương pháp</h2>
-<p>Tệp dùng: thư mục <a href="https://github.com/dongkien/doluongtacdong/tree/main/ma/mophong"><code>ma/mophong</code></a>. Chạy đủ 1.000 lần lặp mất vài phút; khi thử nghiệm có thể chạy 200 lần lặp (<code>python mophong_nd05.py 200</code>).</p>
+<p>Tệp dùng: thư mục <a href="https://github.com/dongkien/doluongtacdong/tree/main/ma/mophong"><code>ma/mophong</code></a>. Chạy đủ 5.000 lần lặp như trong sách mất từ vài phút tới vài chục phút tùy máy; khi thử nghiệm có thể chạy 200 lần lặp (<code>python mophong_nd05.py 200</code>).</p>
 <p><strong>Bài 6.1.</strong> Từ <code>ketqua_tunglan.csv.gz</code>, tính lại thiên lệch, RMSE và tỷ lệ phủ của năm cách ước lượng ở kịch bản K2, rồi đối chiếu với Bảng 6.8. Vì sao ghép cặp kết hợp khác biệt kép xử lý được K2 còn ghép cặp đơn thuần thì không, dù các biến quan sát được đã cân bằng sau khi ghép?</p>
 <p><strong>Bài 6.2.</strong> Trong hàm <code>sinh_du_lieu</code> của <code>mophong_nd05.py</code>, hộ ở sát trên ngưỡng khai lại điểm với xác suất 0,7. Hạ xác suất ấy xuống 0,3 rồi 0,1 ở kịch bản K4a và ghi lại hai con số: thiên lệch của hồi quy gián đoạn và tỷ lệ lần lặp mà kiểm định mật độ bác bỏ ở mức 5%. Thao túng nhẹ tới mức nào thì kiểm định mật độ không còn phát hiện được, trong khi ước lượng vẫn lệch? Đối chiếu với hai câu “RDD hỏng nhưng dữ liệu để lộ chỗ hỏng” và “thao túng tinh vi hơn có thể lọt qua kiểm định mật độ” ở mục 6.5.3.</p>
 <p><strong>Bài 6.3.</strong> Vẽ lại Hình 6.5 bằng <a href="ma/mophong/h6_5_rddmophong.py"><code>h6_5_rddmophong.py</code></a> với một lần lặp khác (đổi biến <code>LAN</code> ở đầu tệp). Trên đồ thị tần suất, người đọc có nhận ra thao túng bằng mắt ở mọi lần lặp không?</p>
@@ -272,7 +276,7 @@ window.Quarto = {
 </tr>
 <tr class="even">
 <td style="text-align: left;">6.2</td>
-<td style="text-align: left;">Xác suất 0,3: RDD lệch 0,37, tỷ lệ phủ 66,6%, kiểm định mật độ bác bỏ ở 46,3% số lần lặp. Xác suất 0,1: RDD lệch 0,12, tỷ lệ phủ 91,5%, kiểm định mật độ bác bỏ ở 7,6% số lần lặp, gần mức 4% tới 7% của các kịch bản không có thao túng. Ở mức thao túng ấy, ước lượng vẫn lệch khoảng 6% tác động thật trong khi kiểm định mật độ gần như không phát hiện được gì.</td>
+<td style="text-align: left;">Với 5.000 lần lặp như trong sách: xác suất 0,3 cho RDD lệch 0,36, tỷ lệ phủ 66,9%, kiểm định mật độ bác bỏ ở 47,3% số lần lặp. Xác suất 0,1 cho RDD lệch 0,12, tỷ lệ phủ 91,7%, kiểm định mật độ bác bỏ ở 6,7% số lần lặp, chỉ nhỉnh hơn mức 4% tới 5% của các kịch bản không có thao túng. Ở mức thao túng ấy, ước lượng vẫn lệch khoảng 6% tác động thật trong khi kiểm định mật độ gần như không phát hiện được gì.</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">6.3</td>

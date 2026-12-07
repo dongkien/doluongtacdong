@@ -7,6 +7,7 @@ project:
     - danhsach41.qmd
     - thu-tra-loi.qmd
     - bai-tap.qmd
+    - cau-hoi-on-tap.qmd
   resources:
     - "ma/**"
     - "dulieu/**"
@@ -23,6 +24,8 @@ website:
         text: 41 nghiên cứu về Việt Nam
       - href: bai-tap.qmd
         text: Bài tập
+      - href: cau-hoi-on-tap.qmd
+        text: Câu hỏi ôn tập
       - href: thu-tra-loi.qmd
         text: Thư trả lời của nhóm tác giả
   page-footer:

@@ -4,7 +4,7 @@ So sánh bốn cách ước lượng trên CÙNG một quá trình sinh dữ li�
 so sánh thô, ghép cặp điểm xu hướng (PSM), khác biệt kép (DiD), hồi quy gián đoạn (RDD),
 kèm ghép cặp kết hợp khác biệt kép (PSM-DiD) để tham khảo.
 
-Chạy:  python mophong_nd05.py [so_lan_lap]   (mặc định 1000 lần lặp mỗi kịch bản)
+Chạy:  python mophong_nd05.py [so_lan_lap]   (mặc định 5000 lần lặp mỗi kịch bản; sách dùng 5000)
 Cần:   numpy, scipy, pandas, statsmodels, rdrobust (bản Python của Calonico, Cattaneo, Titiunik)
 Kết quả: ketqua_tomtat.csv, ketqua_tunglan.csv.gz, ketqua_bang.md trong cùng thư mục.
 """
@@ -120,7 +120,7 @@ def mot_lan(args):
     return out
 
 def main():
-    R = int(sys.argv[1]) if len(sys.argv) > 1 else 1000
+    R = int(sys.argv[1]) if len(sys.argv) > 1 else 5000
     t0 = time.time()
     ss = np.random.SeedSequence(SEED)
     con = ss.spawn(len(KICHBAN) * R)

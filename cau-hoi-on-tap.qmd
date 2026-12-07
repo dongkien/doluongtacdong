@@ -1,0 +1,118 @@
+---
+title: "Câu hỏi ôn tập"
+subtitle: "Câu hỏi khái niệm và vận dụng cho tám chương của sách"
+---
+
+Sách là chuyên khảo nên không in câu hỏi cuối chương, vì vậy trang này gom các câu hỏi ôn tập cho người đọc muốn tự kiểm tra mức hiểu của mình và cho giảng viên dùng sách ở học phần đánh giá chính sách. Khác với trang [Bài tập](bai-tap.qmd), nơi người học chạy mã rồi giải thích con số mới, các câu ở đây hỏi về khái niệm và cách vận dụng vào tình huống chính sách, nên trả lời được bằng lập luận mà không cần chạy mã. Mỗi câu ghi kèm mục của sách chứa lời đáp; trang không in đáp án, người đọc đối chiếu câu trả lời của mình với mục ấy. Các tình huống mở đầu bằng "giả sử" là tình huống dựng ra để luyện vận dụng, không mô tả một chương trình có thật.
+
+## Chương 1. Câu hỏi nhân quả trong đánh giá chính sách
+
+**Câu 1.1.** Một tỉnh dùng số liệu rà soát hộ nghèo để xây mô hình chấm điểm, nhằm xác định những hộ có nguy cơ tái nghèo cao nhất trong năm tới. Mô hình ấy trả lời loại câu hỏi nào trong ba loại câu hỏi mô tả, dự báo và nhân quả? Vì sao một biến dự báo tốt nguy cơ tái nghèo chưa chắc là thứ mà chính sách tác động vào để làm nguy cơ ấy giảm? Muốn biết có nên cấp tín dụng ưu đãi cho các hộ ấy hay không thì tỉnh phải trả lời loại câu hỏi nào? (mục 1.1.4)
+
+**Câu 1.2.** Holland gọi việc không bao giờ quan sát được cùng lúc hai kết quả tiềm năng $Y_i(1)$ và $Y_i(0)$ của một đơn vị là vấn đề căn bản của suy luận nhân quả. Vì sao vấn đề này không giải quyết được bằng cách tăng cỡ mẫu hay đo chính xác hơn? Giải pháp thống kê mà Holland nêu cho phép ước lượng đại lượng nào, đổi lại người phân tích phải chấp nhận không biết điều gì về tác động trên từng đơn vị? (mục 1.2.2)
+
+**Câu 1.3.** Giả sử một huyện mở lớp đào tạo nghề ở nhiều xã, trong đó lớp ở xã này học đủ buổi với giảng viên giỏi, lớp ở xã kia chỉ học qua loa vài buổi. Học viên sau khóa học lại cạnh tranh việc làm với những người không được học trên cùng thị trường lao động địa phương. Mỗi đặc điểm trên vi phạm phần nào của giả định không lan tỏa và can thiệp như nhau (SUTVA)? Vì sao phần giành chỗ làm khiến phép so sánh người học với người không học trong cùng một thị trường đánh giá quá cao lợi ích ròng của chương trình? (mục 1.2.3)
+
+**Câu 1.4.** Trong ví dụ 10 hộ có thư mời kèm hỗ trợ chi phí đi lại được gửi ngẫu nhiên, tác động của ý định can thiệp (ITT) bằng 1,2 triệu đồng, còn tác động trung bình cục bộ (LATE) bằng 3,0 triệu đồng. Vì sao hai con số chênh nhau nhiều như vậy? Con số nào hợp với người phải quyết định có nên gửi thư mời hay không? Vì sao LATE không trùng với tác động trung bình (ATE) bằng 2,7 triệu đồng? (mục 1.2.5)
+
+**Câu 1.5.** Giả sử một chương trình hỗ trợ sinh kế chọn đúng những hộ vừa bị thiệt hại nặng do bão lũ. Sau 1 năm, báo cáo tổng kết thấy thu nhập bình quân của các hộ ấy tăng rõ so với năm bị thiên tai và kết luận chương trình có hiệu quả. Phép so sánh trước và sau này ngầm giả định điều gì về kịch bản phản thực (*counterfactual*)? Hãy chỉ ra hai lý do khiến kết luận ấy có thể phóng đại tác động, trong đó có hiện tượng hồi quy về trung bình. (mục 1.3.2)
+
+**Câu 1.6.** Vì sao ba điều kiện của một nhóm so sánh hợp lệ không kiểm tra trực tiếp được bằng dữ liệu? Căn cứ để tin các điều kiện ấy phải tìm ở đâu? Với một chính sách được thí điểm ở một số địa phương rồi mới mở rộng, người đánh giá có thể nghĩ đến thiết kế nào và phải lập luận được điều gì về cách chọn nơi thí điểm? Với một chương trình xét đối tượng theo điểm rà soát hộ nghèo có ngưỡng cố định thì sao? (mục 1.3.3 và 1.3.4)
+
+## Chương 2. Từ tương quan đến thiết kế: lược sử và tranh luận
+
+**Câu 2.1.** Câu hỏi nhận dạng khác câu hỏi ước lượng ở chỗ nào? Dùng ví dụ 10 hộ, hãy giải thích vì sao nhân bản 10 hộ ấy thành 10.000 hộ thì chênh lệch thô 7 triệu đồng vẫn sai. Từ đó, vì sao thứ tự "nhận dạng trước, ước lượng sau" không đảo được? (mục 2.3.1)
+
+**Câu 2.2.** Suy luận dựa trên thiết kế (*design-based inference*) và suy luận dựa trên mô hình (*model-based inference*) đặt căn cứ của kết luận nhân quả vào hai chỗ khác nhau. Đó là hai chỗ nào? Vì sao giả định của một thiết kế, chẳng hạn "hộ có điểm ngay trên và ngay dưới ngưỡng không khác nhau có hệ thống", dễ được người đọc đánh giá hơn giả định về dạng hàm và phân phối của một mô hình? (mục 2.3.2)
+
+**Câu 2.3.** Giả sử một cơ quan cấp tỉnh đánh giá tác động của chương trình hỗ trợ doanh nghiệp nhỏ và vừa lên năng suất, nhưng chỉ khảo sát những doanh nghiệp còn hoạt động ở cuối kỳ. Dùng đồ thị nhân quả (*directed acyclic graph*), hãy giải thích vì sao cách chọn mẫu này là kiểm soát một biến va chạm (*collider*) và vì sao tác động bị đánh giá thấp. Cơ quan ấy còn định đưa mức cải thiện cách quản lý của doanh nghiệp sau chương trình vào hồi quy làm biến kiểm soát. Vì sao làm vậy thì hệ số ước lượng không còn là tổng tác động? (mục 2.3.4)
+
+**Câu 2.4.** Một thử nghiệm đối chứng ngẫu nhiên ở 20 xã cho kết quả "không có ý nghĩa thống kê". Theo khung bốn loại hiệu lực của Shadish và cộng sự, kết quả ấy cho thấy loại hiệu lực nào có thể đang bị đe dọa? Vì sao không được đọc nó thành "can thiệp không có tác dụng"? Bốc thăm bảo vệ được loại hiệu lực nào, không bảo vệ được những loại nào? Vì sao hao hụt mẫu là ngoại lệ ngay cả với loại hiệu lực mà bốc thăm bảo vệ được? (mục 2.3.5)
+
+**Câu 2.5.** Heckman phân biệt ba bài toán đánh giá. Hãy nêu ba bài toán ấy và cho biết cách tiếp cận dựa trên thiết kế mạnh ở bài toán nào. Vì sao hai biến công cụ cùng hợp lệ cho cùng một can thiệp có thể cho ra hai LATE khác nhau? Imbens đáp lại phê phán này bằng lập luận gì? (mục 2.4.2 và 2.4.4)
+
+**Câu 2.6.** Giả sử một bộ chuẩn bị thí điểm một chính sách mới và dự kiến chọn những tỉnh chủ động xin làm thí điểm. Dựa vào phát hiện của Allcott về thiên lệch lựa chọn địa bàn (*site selection bias*), hãy giải thích vì sao kết quả tổng kết thí điểm có thể cao hơn tác động khi chính sách áp dụng toàn quốc. Sách đề xuất chọn địa bàn thí điểm theo cách nào để tăng giá trị thông tin của thí điểm mà không tốn thêm bao nhiêu? (mục 2.4.3 và 2.4.7)
+
+## Chương 3. Bằng chứng quốc tế theo lĩnh vực chính sách
+
+**Câu 3.1.** Indonesia nhân đôi lương cơ bản cho giáo viên đạt chứng chỉ nghề nghiệp, với khoản chi hơn 5% ngân sách nhà nước mỗi năm. Theo thử nghiệm của de Ree và cộng sự, chính sách đã làm thay đổi những kết quả nào và không làm thay đổi những kết quả nào? Nếu ở Việt Nam cần đánh giá một chính sách tăng phụ cấp cho giáo viên, bài học này gợi ý người đánh giá phải chọn chỉ báo kết quả ra sao? (mục 3.1)
+
+**Câu 3.2.** Trong thử nghiệm bảo hiểm y tế ở Oregon, trúng thăm chỉ làm tỷ lệ có Medicaid tăng khoảng 26 điểm phần trăm. Vì sao so sánh người trúng thăm với người trượt thăm chỉ cho tác động của việc trúng thăm? Người nghiên cứu làm phép chia nào để có tác động của chính việc có bảo hiểm, phép chia ấy đúng với hai điều kiện gì? Con số thu được là tác động trên nhóm người nào? (mục 3.2)
+
+**Câu 3.3.** Sau 4 năm, thu nhập của người nhận tiền trong Chương trình Cơ hội cho Thanh niên ở Uganda cao hơn nhóm đối chứng 38%, nhưng sau 9 năm thì khoảng cách ấy gần như không còn. Cơ chế nào giải thích sự mờ dần này? Nếu một chương trình hỗ trợ sinh kế ở Việt Nam chỉ được đánh giá một lần sau 2 năm, kết luận về hiệu quả chi phí có thể sai ở đâu? Kế hoạch đánh giá nên định trước những gì? (mục 3.3 và 3.8)
+
+**Câu 3.4.** Vì sao các thử nghiệm đào tạo kinh doanh cho cơ sở nhỏ thường đo được tác động lên cách quản lý nhưng ít khi phát hiện được tác động lên doanh thu hay lợi nhuận? Khi số nghiên cứu đã đủ để gộp, McKenzie ước tính đào tạo làm lợi nhuận và doanh thu tăng bao nhiêu? Bài học ấy có ý nghĩa gì với việc chọn cỡ mẫu cho một đánh giá chương trình hỗ trợ doanh nghiệp nhỏ và vừa ở Việt Nam? (mục 3.4)
+
+**Câu 3.5.** Giả sử một nhóm nghiên cứu muốn đánh giá tác động của việc cắt giảm thuế quan theo một hiệp định thương mại tự do lên việc làm ở các tỉnh Việt Nam, bằng cách so sánh tỉnh có cơ cấu ngành chịu cắt thuế mạnh với tỉnh chịu cắt thuế nhẹ. Thiết kế này ước lượng được tác động tương đối giữa các tỉnh nhưng không ước lượng được tác động lên cả nền kinh tế. Vì sao? Nghiên cứu của Dix-Carneiro và Kovak về Brazil gợi ý gì về thời gian theo dõi cần có? (mục 3.5)
+
+**Câu 3.6.** Khi sắp các nghiên cứu của Chương 3 theo cấp ra quyết định của can thiệp, sách thấy thiết kế đánh giá phụ thuộc vào cấp ấy nhiều hơn vào lĩnh vực. Hãy giải thích nhận xét này. Giả sử có hai can thiệp ở Việt Nam, một là cấp học bổng cho từng học sinh nghèo ở một số trường, hai là thay đổi mức ưu đãi đầu tư cho cả một vùng. Mỗi can thiệp hợp với loại thiết kế nào và có thể dựa vào loại dữ liệu nào? (mục 3.8)
+
+## Chương 4. Nghiên cứu đánh giá tác động về Việt Nam
+
+**Câu 4.1.** Khuôn mẫu chủ đạo trong các nghiên cứu về Việt Nam là kết hợp ghép cặp điểm xu hướng với khác biệt kép trên hai vòng Khảo sát mức sống dân cư (VHLSS). Vì sao khuôn mẫu này hợp với điều kiện Việt Nam? Nó có hai giới hạn nào? Đưa thêm các vòng VHLSS trước đó vào phân tích giúp được gì và chỉ dùng được khi nào? (mục 4.3.1)
+
+**Câu 4.2.** Sách không tìm thấy trường hợp nào ở Việt Nam mà người hưởng một chính sách quốc gia được chọn bằng bốc thăm trước khi chính sách được áp dụng rộng. Hãy nêu bốn lý do mà sách đưa ra. Hai ngoại lệ, thí điểm không tổ chức Hội đồng nhân dân cấp huyện và khảo sát PAPI, cho thấy điều gì? (mục 4.3.3)
+
+**Câu 4.3.** Chính sách ở Việt Nam có nhiều ngưỡng, như chuẩn nghèo, quy mô doanh nghiệp hay điểm chuẩn tuyển sinh, nhưng thiết kế hồi quy gián đoạn vẫn hiếm trong các nghiên cứu về Việt Nam. Vì sao? Riêng với chuẩn nghèo, ba vấn đề nào khiến thiết kế này khó dùng? (mục 4.4.2)
+
+**Câu 4.4.** Giả sử một báo cáo dùng ghép cặp điểm xu hướng trên số liệu khảo sát chỉ đo sau can thiệp, ghép theo các đặc điểm nhân khẩu của hộ, rồi khẳng định phương pháp đã xử lý được thiên lệch lựa chọn (*selection bias*). Khẳng định ấy sai ở đâu? Ngoài ngộ nhận này, các bài dùng ghép cặp thường mắc thêm ba lỗi kỹ thuật nào? (mục 4.4.3)
+
+**Câu 4.5.** Giả sử một sở chuẩn bị triển khai một chương trình hỗ trợ theo nhiều đợt và xét đối tượng theo điểm chấm. Sở nên ghi lại và lưu trữ những gì ngay từ khâu thiết kế để về sau dùng được hồi quy gián đoạn hoặc khác biệt kép, thay vì phải dựa vào ghép cặp trên dữ liệu cắt ngang? Với một đánh giá làm về sau trên dữ liệu có sẵn, chẳng hạn một công trình của nghiên cứu sinh, biện pháp nào giúp hạn chế việc chọn phương án mô hình tùy ý? (mục 4.4.4)
+
+**Câu 4.6.** Xét theo chuẩn mực về kiểm tra giả định và minh bạch nghiên cứu, mảng nghiên cứu về Việt Nam có ba điểm yếu nào? Vì sao thiếu đánh giá lặp khiến người làm chính sách khó biết một kết quả vững tới đâu? Trường hợp chính sách bảo hiểm y tế cho trẻ dưới 6 tuổi minh họa cách làm nào nên được nhân rộng? (mục 4.5.2)
+
+## Chương 5. Thử nghiệm đối chứng ngẫu nhiên: yêu cầu thiết kế và điều kiện ở Việt Nam
+
+**Câu 5.1.** Vì sao đơn vị bốc thăm không nhất thiết trùng với đơn vị đo kết quả? Hãy dùng thử nghiệm chia lớp theo trình độ ở Kenya để nêu hai lý do buộc người nghiên cứu phải bốc thăm theo trường. Với một chương trình hỗ trợ doanh nghiệp thực hiện qua các sở, ngành của tỉnh, vì sao bốc thăm ở cấp tỉnh, khi cả nước còn 34 đơn vị cấp tỉnh, chỉ phát hiện được những tác động khá lớn, còn bốc thăm ở cấp xã là lựa chọn hợp hơn? (mục 5.1.1)
+
+**Câu 5.2.** Phân biệt ba biến thể thiết kế: bốc thăm khi số người đăng ký vượt số suất, triển khai theo đợt và khuyến khích ngẫu nhiên. Mỗi biến thể hợp với tình huống nào của chương trình? Với một quyền lợi mở mà mọi người đủ điều kiện đều được hưởng, biến thể nào dùng được? Vì sao trong biến thể ấy không ai bị từ chối quyền lợi? (mục 5.1.2)
+
+**Câu 5.3.** Vì sao tác động nhỏ nhất phát hiện được (*minimum detectable effect*, MDE) phải được chọn theo ý nghĩa chính sách chứ không theo ngân sách khảo sát? Giả sử một chương trình chỉ đáng mở rộng nếu làm doanh thu của hộ kinh doanh tăng ít nhất 10%. Với giả định minh họa của sách là độ lệch chuẩn của doanh thu bằng 1,5 lần trung bình, mức tăng ấy tương đương bao nhiêu độ lệch chuẩn? Con số ấy nói gì về cỡ mẫu cần có? (mục 5.2.1)
+
+**Câu 5.4.** Trong một thử nghiệm có tuân thủ không đầy đủ, tác động của ý định can thiệp (ITT) và tác động trung bình cục bộ (LATE) khác nhau thế nào? Muốn coi ước lượng biến công cụ là LATE trên nhóm tuân thủ, người phân tích cần thêm hai giả định nào mà bốc thăm không tự bảo đảm? Nếu chênh lệch tỷ lệ tham gia giữa hai nhóm chỉ còn một nửa so với dự kiến, số cụm cần có thay đổi thế nào? (mục 5.2.3)
+
+**Câu 5.5.** Trong thử nghiệm tẩy giun ở Kenya, lan tỏa làm chênh lệch giữa hai nhóm nhỏ hơn tác động thật. Với một chương trình hỗ trợ đào tạo nghề hay hỗ trợ doanh nghiệp, lan tỏa thường đi theo chiều nào và làm chênh lệch giữa hai nhóm lệch ra sao so với tác động thật? Vì sao hao hụt mẫu là mối đe dọa khó phòng nhất trong điều kiện Việt Nam? Ngoài khoảng giới hạn của Lee, giải pháp triệt để hơn là gì? (mục 5.2.4)
+
+**Câu 5.6.** Giả sử một tỉnh chỉ đủ ngân sách đưa một gói tư vấn cho doanh nghiệp về một nửa số xã trong năm đầu và định bốc thăm công khai thứ tự các xã được nhận. Theo lập luận của sách, cách làm này có trái nguyên tắc bình đẳng ở Điều 16 Hiến pháp không? Vì sao lập luận ấy không áp dụng được cho trợ cấp xã hội hằng tháng do luật định? Tiền lệ nào trong pháp luật hiện hành cho thấy bốc thăm giữa những người đủ điều kiện như nhau đã là một cách phân bổ hợp pháp? (mục 5.3.4)
+
+## Chương 6. Ba phương pháp giả thử nghiệm: so sánh và giới hạn
+
+**Câu 6.1.** Ghép cặp điểm xu hướng, hồi quy gián đoạn và khác biệt kép xử lý thiên lệch lựa chọn bằng ba cách lập luận nhận dạng khác nhau. Hãy nêu lập luận và giả định chính của từng phương pháp. Vì sao xét về nhận dạng, ghép cặp không hơn hồi quy tuyến tính có cùng bộ biến kiểm soát? (mục 6.1.1)
+
+**Câu 6.2.** Giả sử một chính sách được áp dụng ở tỉnh A từ năm 2018, ở tỉnh B từ năm 2020, rồi mở rộng ra mọi tỉnh. Khi tác động thay đổi theo thời gian, vì sao hồi quy hiệu ứng cố định hai chiều (*two-way fixed effects*) có thể cho kết quả lệch, thậm chí trái dấu với mọi tác động riêng? Các ước lượng mới ra đời từ năm 2020 tuân theo hai nguyên tắc nào? (mục 6.2.3)
+
+**Câu 6.3.** Danh sách hộ nghèo là căn cứ của nhiều chính sách cùng lúc, như hỗ trợ đóng bảo hiểm y tế, cho vay ưu đãi hay hỗ trợ chi phí học tập. Nếu dùng hồi quy gián đoạn tại ngưỡng nghèo để đánh giá riêng một chính sách, vì sao kiểm định mật độ và kiểm tra cân bằng tại ngưỡng vẫn không phát hiện được vấn đề? Người đánh giá phải làm gì trước khi chọn thiết kế này? Nếu ngưỡng được nhiều chính sách dùng chung, có ba hướng xử lý nào? (mục 6.3.2)
+
+**Câu 6.4.** Phép thử "hai hộ có cùng điểm xu hướng, vì sao hộ này vay vốn ưu đãi còn hộ kia thì không?" giúp người đánh giá xét giả định nào của ghép cặp điểm xu hướng? Nếu câu trả lời hợp lý nhất là "vì hộ này tháo vát hơn" thì rút ra kết luận gì? Từ tranh luận LaLonde, giới nghiên cứu thống nhất được ba bài học nào về điều kiện để ghép cặp đáng tin? (mục 6.4.1 và 6.4.3)
+
+**Câu 6.5.** Giả sử một chính sách có ngưỡng xét duyệt, có dữ liệu bảng trước và sau, có nhiều biến đặc điểm, nên cả ba phương pháp cùng dùng được nhưng cho ba con số khác nhau. Theo sách, cần xét ba khả năng nào và theo thứ tự nào? Khi ghép cặp mâu thuẫn với hai phương pháp kia, vì sao hiếm khi nên lấy nó làm chỗ dựa? (mục 6.5.4)
+
+**Câu 6.6.** Giả sử một chương trình bốc thăm gửi thư mời dự lớp tập huấn, kèm một khoản hỗ trợ đi lại bằng tiền mặt lớn hơn chi phí đi lại thực tế. Vì sao thiết kế này có thể vi phạm ràng buộc loại trừ? Khi đó, phép chia ITT cho mức tăng tỷ lệ tham gia gán nhầm điều gì cho tác động của việc học? Người thiết kế nên chọn biện pháp khuyến khích thế nào? Vì sao ITT phải được báo cáo trước tiên? (mục 6.6.2)
+
+## Chương 7. Cơ chế đánh giá: kinh nghiệm quốc tế và thực trạng Việt Nam
+
+**Câu 7.1.** Phân biệt ba cặp khái niệm: đánh giá trước (*ex ante*) và đánh giá sau; đánh giá để điều chỉnh (*formative*) và đánh giá để kết luận (*summative*); đánh giá lồng ghép từ đầu (*prospective evaluation*) và đánh giá làm về sau (*retrospective evaluation*). Vì sao một đánh giá lồng ghép từ đầu vẫn cho kết quả sau khi can thiệp đã thực hiện? Ba lý do nào khiến nó đáng tin hơn đánh giá làm về sau? (mục 7.1.4)
+
+**Câu 7.2.** Vì sao phần lớn đánh giá trong thực tế vẫn là đánh giá làm về sau, dù các sách hướng dẫn đều khuyên chuẩn bị từ đầu? Hãy nêu bốn lý do và hai hệ quả mà sách chỉ ra. Giả sử một chương trình 5 năm chỉ đặt hàng đánh giá vào năm cuối. Người đánh giá sẽ thiếu những điều kiện kỹ thuật nào? Kết quả có kịp cho quyết định về giai đoạn tiếp theo không? (mục 7.1.5)
+
+**Câu 7.3.** Từ năm trường hợp Mexico, Mỹ, Anh, Chile và Ngân hàng Thế giới cùng các quỹ đánh giá quốc tế, sách rút ra năm yếu tố của một hệ thống đánh giá. Hãy nêu năm yếu tố ấy. Vì sao cả Chile lẫn Anh đều gắn đầu mối đánh giá với cơ quan tài chính? Trường hợp Mỹ năm 2025 cho thấy một quy định buộc lập kế hoạch đánh giá còn cần đi kèm những gì? (mục 7.2.6)
+
+**Câu 7.4.** Luật Ban hành văn bản quy phạm pháp luật số 64/2025/QH15 định nghĩa "đánh giá tác động của chính sách" như thế nào? Theo cách phân loại ở mục 7.1.4, đó là loại đánh giá nào, khác đánh giá tác động mà sách bàn ở điểm gì? Luật số 32/2026/QH16 gọi việc nhìn lại văn bản sau ban hành bằng tên gì? Vì sao nghị định hướng dẫn điều luật ấy sẽ quyết định đánh giá sau ban hành có dựa trên nhóm so sánh hay không? (mục 7.3.1)
+
+**Câu 7.5.** Thí điểm chính sách theo pháp luật hiện hành và thử nghiệm đối chứng ngẫu nhiên giống nhau ở đâu, khác nhau ở đâu? Vì sao sách cho rằng thí điểm theo nghĩa pháp lý trả lời câu hỏi "cơ chế này có vận hành được không" nhiều hơn câu hỏi "cơ chế này làm thay đổi kết quả bao nhiêu"? Có thể ghi thêm gì vào nghị quyết thí điểm, mà không cần sửa luật, để kết quả tổng kết tách được tác động của chính sách khỏi đặc điểm của nơi được chọn? (mục 7.3.4 và 5.3.4)
+
+**Câu 7.6.** Theo sách, chưa cơ chế đánh giá nào trong pháp luật Việt Nam đòi hỏi ước lượng kịch bản phản thực, kể cả cơ chế mang tên "đánh giá tác động" trong pháp luật đầu tư công. Hãy nêu bốn nhóm nguyên nhân. Vì sao hai nhóm quy định và động lực lại quyết định hai nhóm còn lại? Kiểm toán hoạt động của Kiểm toán nhà nước có thể giúp tạo nhu cầu về đánh giá tác động bằng cách nào? (mục 7.3.6 và 7.3.5)
+
+## Chương 8. Khung tích hợp đánh giá tác động vào chu trình chính sách
+
+**Câu 8.1.** Nguyên tắc thứ nhất của khung là thiết kế đánh giá cùng lúc với can thiệp. Ba thứ nào quyết định chất lượng của một đánh giá tác động? Sau ngày can thiệp bắt đầu, thứ nào còn khôi phục được một phần và với điều kiện gì? Thứ nào không thể làm lại? Vì sao hỏi lại người trong mẫu về thu nhập 3 năm trước không thay được số liệu đầu kỳ? (mục 8.1.1)
+
+**Câu 8.2.** Trong ví dụ minh họa của sách, một chương trình nếu mở rộng toàn quốc sẽ chi 1.000 tỷ đồng mỗi năm trong 5 năm, có 20% khả năng không tạo ra tác động đáng kể, còn đánh giá ở giai đoạn chạy thử tốn 15 tỷ đồng; các con số đều là giả định. Hãy giải thích vì sao so với mở rộng ngay, đánh giá đem lại khoản lợi kỳ vọng 630 tỷ đồng. Khi nào quy tắc "không thấy tác động thì dừng" gây thiệt nhiều hơn lợi? Vì sao khung ưu tiên mở rộng theo đợt và đo tác động trong lúc mở rộng? (mục 8.1.1)
+
+**Câu 8.3.** Sách gọi một quy tắc hay sự kiện tạo ra khác biệt ai nhận can thiệp, ai không là căn cứ nhận dạng. Căn cứ ấy phải thỏa điều kiện gì? Hãy nêu ba dạng căn cứ nhận dạng thường gặp. Đánh giá làm về sau và đánh giá lồng ghép từ đầu khác nhau thế nào trong cách có được căn cứ nhận dạng? (mục 8.1.2, Cấu phần 2)
+
+**Câu 8.4.** Theo cấu phần thứ sáu của khung, bốn lựa chọn về số phận của chương trình và điều kiện dẫn tới mỗi lựa chọn phải được nêu sẵn ngay khi thiết kế. Việc nêu trước ấy ngăn được điều gì? Vì sao tác động đo được ở quy mô nhỏ có thể không giữ nguyên khi mở rộng? Thử nghiệm của Bold và cộng sự ở Kenya kiểm chứng trực tiếp lý do nào? (mục 8.1.2, Cấu phần 6)
+
+**Câu 8.5.** Theo Nghị định số 80/2021/NĐ-CP, tỷ lệ hỗ trợ chi phí tư vấn cho doanh nghiệp nhỏ và vừa nhảy từ 100% xuống 50% khi doanh nghiệp vượt ngưỡng siêu nhỏ. Vì sao sách khuyên không nên dựa vào ngưỡng này để dùng hồi quy gián đoạn? Ngay cả khi thiết kế ấy hợp lệ, phép so sánh quanh ngưỡng cho biết tác động của điều gì? Với quy mô thực tế khoảng 200 doanh nghiệp được hỗ trợ tư vấn mỗi năm trên cả nước, câu hỏi cấp bách nhất của chương trình là gì? (mục 8.2.1)
+
+**Câu 8.6.** Số người tham gia bảo hiểm xã hội tự nguyện tăng từ khoảng 224 nghìn năm 2017 lên khoảng 1,46 triệu năm 2022, sau khi có chính sách hỗ trợ tiền đóng. Vì sao không thể quy mức tăng này cho khoản hỗ trợ? Nếu một tỉnh bốc thăm thứ tự các xã được hưởng mức hỗ trợ thêm, phản ứng nào của người lao động ở các xã đợt sau có thể làm tác động bị thổi phồng, còn phản ứng nào của chính quyền các xã ấy có thể làm tác động bị thu nhỏ? (mục 8.2.2)

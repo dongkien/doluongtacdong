@@ -1,9 +1,9 @@
 """Hình 6.5. Đồ thị điểm theo biến chạy và tần suất biến chạy quanh ngưỡng, một lần lặp của mô phỏng ở mục 6.5.3.
 Quá trình sinh dữ liệu chép nguyên hàm sinh_du_lieu của mophong_nd05.py cùng thư mục
-(N = 2.000, ngưỡng S <= −0,5, tác động thật 2, hạt giống 20261203, SeedSequence.spawn như hàm main với 1.000 lần lặp).
+(N = 2.000, ngưỡng S <= −0,5, tác động thật 2, hạt giống 20261203, SeedSequence.spawn như hàm main với 5.000 lần lặp).
 Lần lặp được vẽ: lần thứ nhất (lan = 0) của K1 và K4a. Kiểm khớp với ketqua_tunglan.csv.gz cùng thư mục:
-tỷ lệ được can thiệp 0,3560 (K1) và 0,3885 (K4a), tỷ lệ hộ khai lại điểm 0,0215 (K4a); ước lượng rdrobust của
-lần lặp ấy là 2,07 (K1) và 2,80 (K4a), kiểm định mật độ p = 0,59 (K1) và 0,0006 (K4a).
+tỷ lệ được can thiệp 0,3560 (K1) và 0,4020 (K4a), tỷ lệ hộ khai lại điểm 0,0280 (K4a); ước lượng rdrobust của
+lần lặp ấy là 2,07 (K1) và 2,89 (K4a), kiểm định mật độ p = 0,59 (K1) và 6,5e-9 (K4a).
 Điểm: trung bình kết quả kỳ sau trong từng ô rộng 0,1 của S; đường: hồi quy tuyến tính riêng mỗi bên ngưỡng
 trên các quan sát cách ngưỡng không quá 1. Cột: số hộ trong từng ô rộng 0,05 của S.
 Chạy: python3 h6_5_rddmophong.py  (cần numpy, pandas, matplotlib; ghi h6_5_rddmophong.png cạnh tệp này)
@@ -11,7 +11,7 @@ Chạy: python3 h6_5_rddmophong.py  (cần numpy, pandas, matplotlib; ghi h6_5_r
 import numpy as np
 from sachfig import *
 
-N, C, TAU, SEED, R = 2000, -0.5, 2.0, 20261203, 1000
+N, C, TAU, SEED, R = 2000, -0.5, 2.0, 20261203, 5000
 KB = {"K1": dict(gamma=0.0, theta_x=0.0, theta_a=0.0, thaotung=False, kappa=0.0),
       "K4a": dict(gamma=0.0, theta_x=0.0, theta_a=0.0, thaotung=True, kappa=0.0)}
 VITRI = {"K1": 0, "K4a": 4}     # thứ tự của kịch bản trong KICHBAN của mophong_nd05.py
@@ -68,7 +68,7 @@ for j, kb in enumerate(["K1", "K4a"]):
     cnt, _ = np.histogram(s, bins=hb)
     ax2.bar(hb[:-1] + 0.025, cnt, width=0.05, color=[D if x < C else L for x in hb[:-1]], edgecolor="white", lw=0.3)
     ax2.axvline(C, color=M, lw=0.8, ls=":")
-    ax2.set_ylim(0, 55)
+    ax2.set_ylim(0, 65)
     if j == 0:
         ax2.set_ylabel("Số hộ trong ô")
     ax2.set_xlabel("Điểm xét duyệt S (ngưỡng −0,5)")
