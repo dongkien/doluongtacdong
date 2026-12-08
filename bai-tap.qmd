@@ -3,7 +3,7 @@ title: "Bài tập"
 subtitle: "Dựng trên mã của sách, dùng cho học phần đánh giá chính sách"
 ---
 
-Sách không có bài tập cuối chương, vì đây là sách chuyên khảo chứ không phải giáo trình. Trang này bù vào chỗ ấy cho giảng viên dùng sách ở bậc thạc sĩ. Phần lớn bài chạy hoặc sửa một chỗ trong mã đã đăng ở trang [Mã và dữ liệu](ma.qmd) rồi hỏi người học giải thích con số mới, nên người học vừa luyện tính vừa phải quay lại lập luận của chương tương ứng. Bài 4.1 là bài đọc phê phán, còn Bài PL.1 yêu cầu người học tự viết mã. Đáp số để đối chiếu nằm ở cuối trang; riêng Bài 4.1 và Bài 6.3 tùy lựa chọn của người học nên chỉ có gợi ý chấm.
+Sách không có bài tập cuối chương, vì đây là sách chuyên khảo chứ không phải giáo trình. Trang này bù vào chỗ ấy cho giảng viên dùng sách ở bậc thạc sĩ. Phần lớn bài chạy hoặc sửa một chỗ trong mã đã đăng ở trang [Mã và dữ liệu](ma.qmd) rồi hỏi người học giải thích con số mới, nên người học vừa luyện tính vừa phải quay lại lập luận của chương tương ứng. Hai bài của Chương 3 tính tay từ số liệu trong chương. Bài 4.1 là bài đọc phê phán, còn Bài PL.1 yêu cầu người học tự viết mã. Đáp số để đối chiếu nằm ở cuối trang; riêng Bài 4.1 và Bài 6.3 tùy lựa chọn của người học nên chỉ có gợi ý chấm.
 
 ## Chương 1. Ví dụ 10 hộ
 
@@ -14,6 +14,14 @@ Tệp dùng: [`ma/comau/vidu_10ho.py`](ma/comau/vidu_10ho.py).
 **Bài 1.2.** Mã đã liệt kê đủ 210 cách bốc thăm 4 trong 10 hộ. Hãy tính tỷ lệ cách bốc thăm cho ước lượng lệch khỏi tác động trung bình thật (2,7) quá 2 đơn vị, rồi viết hai câu giải thích cho một cán bộ không học thống kê vì sao bốc thăm "đúng trung bình" mà một lần bốc vẫn có thể sai nhiều.
 
 **Bài 1.3.** Ở kịch bản thư mời ngẫu nhiên, đổi loại của hộ 5 từ C (tuân thủ) sang N (không bao giờ tham gia). Tính lại tác động của việc được mời (ITT), tỷ lệ tuân thủ và tác động trên nhóm tuân thủ (LATE). Con số nào thay đổi, con số nào vẫn là tác động trên cùng một nhóm người?
+
+## Chương 3. Đọc con số trong bằng chứng quốc tế
+
+Hai bài dưới đây tính tay từ số liệu của mục 3.2 và 3.3, không cần chạy mã.
+
+**Bài 3.1.** Trong thử nghiệm tín dụng vi mô ở Hyderabad (mục 3.3), tỷ lệ hộ vay tín dụng vi mô ở khu can thiệp chỉ cao hơn khu đối chứng 8,4 điểm phần trăm. Giả sử chi tiêu bình quân của mọi hộ ở khu can thiệp cao hơn khu đối chứng 1,5%, và toàn bộ chênh lệch ấy đến từ những hộ vay thêm vì có chi nhánh. (a) Tác động trên mỗi hộ vay thêm là bao nhiêu? (b) Muốn chi tiêu bình quân của cả khu tăng 5% thì tác động trên mỗi hộ vay thêm phải lớn tới mức nào? Con số ấy có hợp lý với một khoản vay nhóm nhỏ không? (c) Từ hai phép tính, giải thích vì sao một thử nghiệm mở chi nhánh khó tìm thấy tác động lớn trên chi tiêu bình quân của khu, kể cả khi khoản vay có ích thật cho người vay.
+
+**Bài 3.2.** Trong chương trình tẩy giun ở Kenya (mục 3.2), Miguel và Kremer (2004) phân bổ can thiệp theo trường chứ không theo học sinh. Khi Aiken và cộng sự (2015) phân tích lại, tổng mức tăng chuyên cần ở trẻ uống thuốc giảm từ 7,5 xuống 3,9 điểm phần trăm, còn tác động trực tiếp trong chính các trường can thiệp thì giữ nguyên. (a) Nếu bốc thăm từng học sinh trong mỗi trường, ước lượng tác động sẽ lệch theo chiều nào, và vì sao? (b) Vì sao tổng mức tăng có thể giảm nhiều trong khi tác động trực tiếp không đổi? Phần nào của tổng đã thay đổi? (c) Với một chương trình tẩy giun ở Việt Nam, bạn sẽ chọn đơn vị phân bổ là học sinh, lớp, trường hay xã? Nêu một lý do về lan tỏa và một lý do về cỡ mẫu.
 
 ## Chương 4. Đọc phê phán một nghiên cứu về Việt Nam
 
@@ -64,6 +72,8 @@ Tệp dùng: [`ma/comau/tinh_minh_hoa.py`](ma/comau/tinh_minh_hoa.py), phần (2
 | 1.1 | So sánh thô −1,33; ATT 1,5; thiên lệch lựa chọn −2,83. So sánh thô âm dù chương trình có tác động dương, vì hộ tham gia vốn nghèo hơn hẳn. |
 | 1.2 | 46 trong 210 cách bốc thăm, khoảng 22%. |
 | 1.3 | ITT giảm từ 1,2 xuống 1,0; tỷ lệ tuân thủ giảm từ 40% xuống 30%; LATE tăng từ 3,0 lên khoảng 3,33. LATE vẫn là tác động trung bình trên những hộ thuộc loại C, nhưng nhóm ấy nay thiếu hộ 5 (tác động 2), nên con số đổi theo thành phần của nhóm chứ không phải vì chương trình đổi. |
+| 3.1 | (a) 1,5 / 0,084 ≈ 17,9% chi tiêu của mỗi hộ vay thêm. (b) 5 / 0,084 ≈ 59,5%, tức chi tiêu của hộ vay thêm phải tăng gần 60%, khó xảy ra với một khoản vay nhóm nhỏ. (c) Tác động trên cả khu bằng tác động trên hộ vay thêm nhân với tỷ lệ vay thêm; tỷ lệ ấy chỉ 8,4 điểm phần trăm nên tác động bình quân của khu bị pha loãng gần 12 lần (chia ITT cho 0,084 là phép tính biến công cụ ở mục 3.2 và 5.2.3). |
+| 3.2 | Gợi ý chấm. (a) Lệch về phía thấp: trẻ trong nhóm đối chứng học cùng trường với trẻ uống thuốc nên cũng ít bị nhiễm hơn, phép so sánh trừ mất một phần lợi ích. (b) Tổng gồm tác động trực tiếp cộng phần lan tỏa; khi phân tích lại, phần lan tỏa (nhất là sang trường lân cận) nhỏ đi và mất ý nghĩa thống kê, nên tổng giảm dù tác động trực tiếp không đổi. Con số 3,9 chỉ gồm tác động trực tiếp và lan tỏa trong cùng trường. (c) Người học chọn trường hoặc xã là hợp lý; cần nêu rằng đơn vị lớn giữ lan tỏa bên trong đơn vị nhưng làm giảm số cụm, nên phải tính lại cỡ mẫu theo cụm như mục 5.2.2. |
 | 5.1 | MDE khoảng 0,31 với hệ số 2,80 và 0,32 với phân vị $t$ (58 bậc tự do), tức chỉ tốt hơn một chút so với thiết kế 40 xã, $\rho = 0{,}10$ (0,33 và 0,34). Nếu tương quan nội cụm vẫn là 0,10 thì 60 xã cho MDE 0,27, nên phần lớn lợi ích của 20 xã thêm đã bị tương quan nội cụm cao hơn lấy mất. |
 | 5.2 | 190 xã với hệ số 2,80 (192 xã với phân vị $t$), tức gần gấp đôi số xã của một tỉnh bình quân. |
 | 5.3 | Với phân vị $t$ (32 bậc tự do): khoảng 0,32 với 500 quan sát và 0,31 với 2.000 hay 10.000 quan sát mỗi tỉnh; với hệ số 2,80: 0,31 và 0,30. Khi số quan sát mỗi tỉnh tăng mãi, MDE chỉ giảm tới khoảng 0,30 với hệ số 2,80 và 0,31 với phân vị $t$, vì phần do tương quan nội tỉnh $\rho$ trong công thức không giảm khi thêm quan sát. |
