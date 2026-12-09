@@ -4,3 +4,4 @@ K3a: tac dong gia binh quan -0.000 (do lech chuan 0.126); ty le bac bo o muc 5%:
 K3b: tac dong gia binh quan -1.048 (do lech chuan 0.103); ty le bac bo o muc 5%: 1.000
 K4a: tac dong gia binh quan 0.132 (do lech chuan 0.124); ty le bac bo o muc 5%: 0.199
 K4b: tac dong gia binh quan -0.000 (do lech chuan 0.126); ty le bac bo o muc 5%: 0.057
+K5: tac dong gia binh quan -1.048 (do lech chuan 0.104); ty le bac bo o muc 5%: 1.000

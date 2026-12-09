@@ -19,11 +19,11 @@ Mã R cần các gói `did`, `fixest` và `bacondecomp`. Mã Stata cần các g�
 
 ## Mô phỏng so sánh phương pháp (Bảng 6.8, Hình 6.4 và Hình 6.5)
 
-Thư mục [`ma/mophong`](https://github.com/dongkien/doluongtacdong/tree/main/ma/mophong). Mô phỏng sinh 2.000 hộ có tác động thật đã biết, rồi so sánh năm cách ước lượng (so sánh thô, ghép cặp điểm xu hướng, khác biệt kép, kết hợp hai cách ấy, hồi quy gián đoạn) qua sáu kịch bản vi phạm giả định, mỗi kịch bản 5.000 lần lặp.
+Thư mục [`ma/mophong`](https://github.com/dongkien/doluongtacdong/tree/main/ma/mophong). Mô phỏng sinh 2.000 hộ có tác động thật đã biết, rồi so sánh năm cách ước lượng (so sánh thô, ghép cặp điểm xu hướng, khác biệt kép, kết hợp hai cách ấy, hồi quy gián đoạn) qua bảy kịch bản vi phạm giả định, mỗi kịch bản 5.000 lần lặp.
 
 | Tệp | Nội dung |
 |:--|:--|
-| `mophong_nd05.py` | Mã mô phỏng chính; `python mophong_nd05.py` chạy 5.000 lần lặp mỗi kịch bản như trong sách (khoảng 4 phút trên máy 16 luồng, lâu hơn trên máy tính thông thường) |
+| `mophong_nd05.py` | Mã mô phỏng chính; `python mophong_nd05.py` chạy 5.000 lần lặp mỗi kịch bản như trong sách (khoảng 5 phút trên máy 16 luồng, lâu hơn trên máy tính thông thường) |
 | `ketqua_tomtat.csv`, `ketqua_bang.md` | Kết quả tóm tắt dùng cho Bảng 6.8 |
 | `ketqua_tunglan.csv.gz` | Kết quả từng lần lặp, dùng vẽ Hình 6.4 |
 | `h6_4_mophong.py` | Vẽ Hình 6.4 từ `ketqua_tunglan.csv.gz` |
