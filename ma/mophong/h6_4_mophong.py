@@ -1,6 +1,6 @@
 """Hình 6.4 của sách. Phân phối sai số ước lượng theo kịch bản và phương pháp (bảy kịch bản, thêm K5 ngày 9/12/2026).
-Dữ liệu: ketqua_tunglan.csv.gz cùng thư mục (5.000 lần lặp mỗi kịch bản, do mophong_nd05.py sinh), cùng nguồn với Bảng 6.8;
-trung bình sai số khớp cột thiên lệch của Bảng 6.8. Sai số = ước lượng - ATT thật; thanh mảnh: phân vị 2,5 tới 97,5; thanh đậm: phân vị 25 tới 75; điểm: trung bình sai số.
+Dữ liệu: ketqua_tunglan.csv.gz cùng thư mục (5.000 lần lặp mỗi kịch bản, do mophong_nd05.py sinh), cùng nguồn với Bảng 6.9;
+trung bình sai số khớp cột thiên lệch của Bảng 6.9. Sai số = ước lượng - ATT thật; thanh mảnh: phân vị 2,5 tới 97,5; thanh đậm: phân vị 25 tới 75; điểm: trung bình sai số.
 Chạy: python3 h6_4_mophong.py  (cần numpy, pandas, matplotlib; ghi h6_4_mophong.png cạnh tệp này)
 """
 import os

@@ -4,7 +4,7 @@ Tài liệu đi kèm sách *Đo lường tác động của chính sách, chươ
 
 Trang web: https://dongkien.github.io/doluongtacdong/
 
-- `ma/mophong`: mô phỏng so sánh phương pháp (Bảng 6.8, Hình 6.4)
+- `ma/mophong`: mô phỏng so sánh phương pháp (Bảng 6.9, Hình 6.4)
 - `ma/bang6_3`: Bảng 6.3 và Hình 6.3 (Stata và R)
 - `ma/comau`: cỡ mẫu và ví dụ minh họa (Chương 1, 5, 8)
 - `ma/tongquan`: đếm thư mục và sàng lọc nghiên cứu về Việt Nam (Chương 4)
