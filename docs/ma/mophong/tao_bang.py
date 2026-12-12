@@ -12,7 +12,8 @@ def sua(x):
     s = vn(x); return "0,00" if s in ("−0,00",) else s
 ten = {"K1": "K1. Mọi giả định đều đúng", "K2": "K2. Chọn theo biến không quan sát được, cố định",
        "K3a": "K3a. Xu hướng lệch theo biến quan sát được", "K3b": "K3b. Xu hướng lệch theo biến không quan sát được",
-       "K4a": "K4a. Thao túng quanh ngưỡng", "K4b": "K4b. Tác động lớn dần khi xa ngưỡng"}
+       "K4a": "K4a. Thao túng quanh ngưỡng", "K4b": "K4b. Tác động lớn dần khi xa ngưỡng",
+       "K5": "K5. Chọn đúng lúc kết quả xuống thấp tạm thời"}
 pp = ["Tho", "PSM", "DiD", "PSM-DiD", "RDD"]
 print("| Kịch bản | So sánh thô | PSM | DiD | PSM-DiD | RDD |"); print("|:---|:---:|:---:|:---:|:---:|:---:|")
 for kb in ten:

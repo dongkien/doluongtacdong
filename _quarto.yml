@@ -8,6 +8,7 @@ project:
     - thu-tra-loi.qmd
     - bai-tap.qmd
     - cau-hoi-on-tap.qmd
+    - phu-luc-mo-rong.qmd
   resources:
     - "ma/**"
     - "dulieu/**"
@@ -26,6 +27,8 @@ website:
         text: Bài tập
       - href: cau-hoi-on-tap.qmd
         text: Câu hỏi ôn tập
+      - href: phu-luc-mo-rong.qmd
+        text: Phụ lục mở rộng
       - href: thu-tra-loi.qmd
         text: Thư trả lời của nhóm tác giả
   page-footer:

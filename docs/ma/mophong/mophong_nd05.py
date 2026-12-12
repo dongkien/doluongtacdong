@@ -26,15 +26,18 @@ KICHBAN = {
     # theta_x: xu hướng của Y(0) phụ thuộc X1 (quan sát được)
     # theta_a: xu hướng của Y(0) phụ thuộc A (không quan sát được)
     # thaotung: có sắp xếp quanh ngưỡng; kappa: tác động tăng theo khoảng cách dưới ngưỡng
-    "K1":  dict(gamma=0.0, theta_x=0.0, theta_a=0.0, thaotung=False, kappa=0.0),
-    "K2":  dict(gamma=0.8, theta_x=0.0, theta_a=0.0, thaotung=False, kappa=0.0),
-    "K3a": dict(gamma=0.0, theta_x=0.5, theta_a=0.0, thaotung=False, kappa=0.0),
-    "K3b": dict(gamma=0.8, theta_x=0.0, theta_a=0.5, thaotung=False, kappa=0.0),
-    "K4a": dict(gamma=0.0, theta_x=0.0, theta_a=0.0, thaotung=True,  kappa=0.0),
-    "K4b": dict(gamma=0.0, theta_x=0.0, theta_a=0.0, thaotung=False, kappa=1.0),
+    # eta: hệ số của cú sốc tạm thời kỳ trước (e0, chính là eta_0 trong sách) trong điểm S;
+    #      eta > 0 nghĩa là hộ được xét duyệt ngay sau một năm xấu (hồi quy về trung bình). Thêm 9/12/2026.
+    "K1":  dict(gamma=0.0, theta_x=0.0, theta_a=0.0, thaotung=False, kappa=0.0, eta=0.0),
+    "K2":  dict(gamma=0.8, theta_x=0.0, theta_a=0.0, thaotung=False, kappa=0.0, eta=0.0),
+    "K3a": dict(gamma=0.0, theta_x=0.5, theta_a=0.0, thaotung=False, kappa=0.0, eta=0.0),
+    "K3b": dict(gamma=0.8, theta_x=0.0, theta_a=0.5, thaotung=False, kappa=0.0, eta=0.0),
+    "K4a": dict(gamma=0.0, theta_x=0.0, theta_a=0.0, thaotung=True,  kappa=0.0, eta=0.0),
+    "K4b": dict(gamma=0.0, theta_x=0.0, theta_a=0.0, thaotung=False, kappa=1.0, eta=0.0),
+    "K5":  dict(gamma=0.0, theta_x=0.0, theta_a=0.0, thaotung=False, kappa=0.0, eta=0.8),
 }
 
-def sinh_du_lieu(rng, gamma, theta_x, theta_a, thaotung, kappa):
+def sinh_du_lieu(rng, gamma, theta_x, theta_a, thaotung, kappa, eta=0.0):
     x1 = rng.standard_normal(N); x2 = rng.standard_normal(N)
     a = rng.standard_normal(N)               # đặc điểm không quan sát, cố định theo thời gian
     v = rng.standard_normal(N)               # nhiễu trong điểm xét duyệt
@@ -45,8 +48,12 @@ def sinh_du_lieu(rng, gamma, theta_x, theta_a, thaotung, kappa):
         ungvien = (s > C) & (s <= C + 0.3) & (a > 0.3)
         mani = ungvien & (rng.random(N) < 0.7)
         s = np.where(mani, C - rng.random(N) * 0.1, s)
-    d = (s <= C).astype(float)
+    # e0 (cú sốc tạm thời kỳ trước) và e1 rút cùng thứ tự như bản trước 9/12/2026, nên các kịch bản
+    # có eta = 0 cho đúng số cũ với cùng hạt giống
     e0 = rng.standard_normal(N); e1 = rng.standard_normal(N)
+    if eta != 0.0:
+        s = s + eta * e0                     # K5: điểm xét duyệt chấm ngay sau kỳ trước, nhận cú sốc e0
+    d = (s <= C).astype(float)
     y_pre = 10 + 1.0 * x1 + 0.5 * x2 + 0.3 * x1**2 + a + e0
     y0_post = 10 + 1.0 + 1.0 * x1 + 0.5 * x2 + 0.3 * x1**2 + a + theta_x * x1 + theta_a * a + e1
     tau_i = TAU + kappa * np.clip(C - s, 0, None)

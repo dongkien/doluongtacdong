@@ -141,6 +141,10 @@ window.Quarto = {
 <span class="menu-text">Câu hỏi ôn tập</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./phu-luc-mo-rong.html"> 
+<span class="menu-text">Phụ lục mở rộng</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./thu-tra-loi.html"> 
 <span class="menu-text">Thư trả lời của nhóm tác giả</span></a>
   </li>  
@@ -223,7 +227,7 @@ window.Quarto = {
 <section id="chương-6.-mô-phỏng-so-sánh-phương-pháp" class="level2">
 <h2 class="anchored" data-anchor-id="chương-6.-mô-phỏng-so-sánh-phương-pháp">Chương 6. Mô phỏng so sánh phương pháp</h2>
 <p>Tệp dùng: thư mục <a href="https://github.com/dongkien/doluongtacdong/tree/main/ma/mophong"><code>ma/mophong</code></a>. Chạy đủ 5.000 lần lặp như trong sách mất từ vài phút tới vài chục phút tùy máy; khi thử nghiệm có thể chạy 200 lần lặp (<code>python mophong_nd05.py 200</code>).</p>
-<p><strong>Bài 6.1.</strong> Từ <code>ketqua_tunglan.csv.gz</code>, tính lại thiên lệch, RMSE và tỷ lệ phủ của năm cách ước lượng ở kịch bản K2, rồi đối chiếu với Bảng 6.8. Vì sao ghép cặp kết hợp khác biệt kép xử lý được K2 còn ghép cặp đơn thuần thì không, dù các biến quan sát được đã cân bằng sau khi ghép?</p>
+<p><strong>Bài 6.1.</strong> Từ <code>ketqua_tunglan.csv.gz</code>, tính lại thiên lệch, RMSE và tỷ lệ phủ của năm cách ước lượng ở kịch bản K2, rồi đối chiếu với Bảng 6.10. Vì sao ghép cặp kết hợp khác biệt kép xử lý được K2 còn ghép cặp đơn thuần thì không, dù các biến quan sát được đã cân bằng sau khi ghép?</p>
 <p><strong>Bài 6.2.</strong> Trong hàm <code>sinh_du_lieu</code> của <code>mophong_nd05.py</code>, hộ ở sát trên ngưỡng khai lại điểm với xác suất 0,7. Hạ xác suất ấy xuống 0,3 rồi 0,1 ở kịch bản K4a và ghi lại hai con số: thiên lệch của hồi quy gián đoạn và tỷ lệ lần lặp mà kiểm định mật độ bác bỏ ở mức 5%. Thao túng nhẹ tới mức nào thì kiểm định mật độ không còn phát hiện được, trong khi ước lượng vẫn lệch? Đối chiếu với hai câu “RDD hỏng nhưng dữ liệu để lộ chỗ hỏng” và “thao túng tinh vi hơn có thể lọt qua kiểm định mật độ” ở mục 6.5.3.</p>
 <p><strong>Bài 6.3.</strong> Vẽ lại Hình 6.5 bằng <a href="ma/mophong/h6_5_rddmophong.py"><code>h6_5_rddmophong.py</code></a> với một lần lặp khác (đổi biến <code>LAN</code> ở đầu tệp). Trên đồ thị tần suất, người đọc có nhận ra thao túng bằng mắt ở mọi lần lặp không?</p>
 <p><strong>Bài 6.4.</strong> Chạy <a href="ma/bang6_3/kiem_bacon.py"><code>ma/bang6_3/kiem_bacon.py</code></a> trên dữ liệu <code>mpdta.dta</code> cùng thư mục. Ghi tỷ trọng của các phép so sánh lấy đợt đã can thiệp làm đối chứng khi giữ và khi bỏ 309 hạt chưa bao giờ tăng lương, rồi đối chiếu với dòng đầu Bảng 6.3. Vì sao tỷ trọng ấy tăng khi bỏ nhóm này? Từ hệ số và trọng số của từng phép so sánh trong kết quả in ra, tính lại hệ số TWFE ở mẫu 191 hạt nếu chỉ giữ các phép so sánh sạch. Trong mức co từ −0,037 xuống −0,010, phần nào do các phép so sánh lấy đợt đã can thiệp làm đối chứng, phần nào do mất các phép so sánh với hạt chưa bao giờ tăng lương? Vì sao ước lượng của Callaway và Sant’Anna gần như không đổi?</p>
@@ -287,7 +291,7 @@ window.Quarto = {
 </tr>
 <tr class="odd">
 <td style="text-align: left;">6.1</td>
-<td style="text-align: left;">Đối chiếu trực tiếp với dòng K2 của Bảng 6.8.</td>
+<td style="text-align: left;">Đối chiếu trực tiếp với dòng K2 của Bảng 6.10.</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">6.2</td>

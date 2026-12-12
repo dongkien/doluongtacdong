@@ -141,6 +141,10 @@ window.Quarto = {
 <span class="menu-text">Câu hỏi ôn tập</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./phu-luc-mo-rong.html"> 
+<span class="menu-text">Phụ lục mở rộng</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./thu-tra-loi.html"> 
 <span class="menu-text">Thư trả lời của nhóm tác giả</span></a>
   </li>  
@@ -161,7 +165,7 @@ window.Quarto = {
    
   <ul>
   <li><a href="#cài-đặt" id="toc-cài-đặt" class="nav-link active" data-scroll-target="#cài-đặt">Cài đặt</a></li>
-  <li><a href="#mô-phỏng-so-sánh-phương-pháp-bảng-6.8-hình-6.4-và-hình-6.5" id="toc-mô-phỏng-so-sánh-phương-pháp-bảng-6.8-hình-6.4-và-hình-6.5" class="nav-link" data-scroll-target="#mô-phỏng-so-sánh-phương-pháp-bảng-6.8-hình-6.4-và-hình-6.5">Mô phỏng so sánh phương pháp (Bảng 6.8, Hình 6.4 và Hình 6.5)</a></li>
+  <li><a href="#mô-phỏng-so-sánh-phương-pháp-bảng-6.10-hình-6.4-và-hình-6.5" id="toc-mô-phỏng-so-sánh-phương-pháp-bảng-6.10-hình-6.4-và-hình-6.5" class="nav-link" data-scroll-target="#mô-phỏng-so-sánh-phương-pháp-bảng-6.10-hình-6.4-và-hình-6.5">Mô phỏng so sánh phương pháp (Bảng 6.10, Hình 6.4 và Hình 6.5)</a></li>
   <li><a href="#bảng-6.3-và-hình-6.3" id="toc-bảng-6.3-và-hình-6.3" class="nav-link" data-scroll-target="#bảng-6.3-và-hình-6.3">Bảng 6.3 và Hình 6.3</a></li>
   <li><a href="#cỡ-mẫu-và-ví-dụ-minh-họa" id="toc-cỡ-mẫu-và-ví-dụ-minh-họa" class="nav-link" data-scroll-target="#cỡ-mẫu-và-ví-dụ-minh-họa">Cỡ mẫu và ví dụ minh họa</a></li>
   <li><a href="#tổng-quan-nghiên-cứu-về-việt-nam-chương-4" id="toc-tổng-quan-nghiên-cứu-về-việt-nam-chương-4" class="nav-link" data-scroll-target="#tổng-quan-nghiên-cứu-về-việt-nam-chương-4">Tổng quan nghiên cứu về Việt Nam (Chương 4)</a></li>
@@ -200,9 +204,9 @@ window.Quarto = {
 <pre><code>uv run --with numpy --with pandas --with scipy --with statsmodels --with scikit-learn --with rdrobust python mophong_nd05.py</code></pre>
 <p>Mã R cần các gói <code>did</code>, <code>fixest</code> và <code>bacondecomp</code>. Mã Stata cần các gói <code>reghdfe</code>, <code>ftools</code>, <code>csdid</code>, <code>drdid</code>, <code>bacondecomp</code> và <code>did_imputation</code>, cài bằng lệnh <code>ssc install</code>.</p>
 </section>
-<section id="mô-phỏng-so-sánh-phương-pháp-bảng-6.8-hình-6.4-và-hình-6.5" class="level2">
-<h2 class="anchored" data-anchor-id="mô-phỏng-so-sánh-phương-pháp-bảng-6.8-hình-6.4-và-hình-6.5">Mô phỏng so sánh phương pháp (Bảng 6.8, Hình 6.4 và Hình 6.5)</h2>
-<p>Thư mục <a href="https://github.com/dongkien/doluongtacdong/tree/main/ma/mophong"><code>ma/mophong</code></a>. Mô phỏng sinh 2.000 hộ có tác động thật đã biết, rồi so sánh năm cách ước lượng (so sánh thô, ghép cặp điểm xu hướng, khác biệt kép, kết hợp hai cách ấy, hồi quy gián đoạn) qua sáu kịch bản vi phạm giả định, mỗi kịch bản 5.000 lần lặp.</p>
+<section id="mô-phỏng-so-sánh-phương-pháp-bảng-6.10-hình-6.4-và-hình-6.5" class="level2">
+<h2 class="anchored" data-anchor-id="mô-phỏng-so-sánh-phương-pháp-bảng-6.10-hình-6.4-và-hình-6.5">Mô phỏng so sánh phương pháp (Bảng 6.10, Hình 6.4 và Hình 6.5)</h2>
+<p>Thư mục <a href="https://github.com/dongkien/doluongtacdong/tree/main/ma/mophong"><code>ma/mophong</code></a>. Mô phỏng sinh 2.000 hộ có tác động thật đã biết, rồi so sánh năm cách ước lượng (so sánh thô, ghép cặp điểm xu hướng, khác biệt kép, kết hợp hai cách ấy, hồi quy gián đoạn) qua bảy kịch bản vi phạm giả định, mỗi kịch bản 5.000 lần lặp.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -217,11 +221,11 @@ window.Quarto = {
 <tbody>
 <tr class="odd">
 <td style="text-align: left;"><code>mophong_nd05.py</code></td>
-<td style="text-align: left;">Mã mô phỏng chính; <code>python mophong_nd05.py</code> chạy 5.000 lần lặp mỗi kịch bản như trong sách (khoảng 4 phút trên máy 16 luồng, lâu hơn trên máy tính thông thường)</td>
+<td style="text-align: left;">Mã mô phỏng chính; <code>python mophong_nd05.py</code> chạy 5.000 lần lặp mỗi kịch bản như trong sách (khoảng 5 phút trên máy 16 luồng, lâu hơn trên máy tính thông thường)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><code>ketqua_tomtat.csv</code>, <code>ketqua_bang.md</code></td>
-<td style="text-align: left;">Kết quả tóm tắt dùng cho Bảng 6.8</td>
+<td style="text-align: left;">Kết quả tóm tắt dùng cho Bảng 6.10</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><code>ketqua_tunglan.csv.gz</code></td>

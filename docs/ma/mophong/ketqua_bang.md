@@ -31,6 +31,11 @@ kichban      pp  att_that  tb_uocluong  do_chech  do_lech_chuan  rmse  ty_le_phu
     K4b     DiD     2.934        2.933    -0.000          0.072 0.066      0.966       0.281    5000
     K4b PSM-DiD     2.934        2.896    -0.037          0.125 0.128      0.938       0.490    5000
     K4b     RDD     2.934        1.996    -0.938          0.245 0.970      0.078       1.049    5000
+     K5     Tho     2.000        0.972    -1.028          0.080 1.031      0.000       0.312    5000
+     K5     PSM     2.000        2.000    -0.000          0.112 0.112      0.943       0.435    5000
+     K5     DiD     2.000        2.814     0.814          0.062 0.817      0.000       0.245    5000
+     K5 PSM-DiD     2.000        3.046     1.046          0.101 1.051      0.000       0.397    5000
+     K5     RDD     2.000        2.003     0.003          0.249 0.249      0.939       1.069    5000
 
 kichban  chech_tai_nguong  rmse_tai_nguong  phu_tai_nguong  bang_thong  n_trong_bang_thong  bac_bo_mat_do_5pt  ty_le_can_thiep  ty_le_thao_tung  psm_ty_le_trong_ho_tro
      K1            -0.002            0.247           0.940       0.941             952.280              0.045            0.358            0.000                   0.965
@@ -39,5 +44,6 @@ kichban  chech_tai_nguong  rmse_tai_nguong  phu_tai_nguong  bang_thong  n_trong_
     K3b             0.001            0.239           0.943       1.097             972.080              0.043            0.377            0.000                   0.981
     K4a             0.872            0.918           0.074       0.757             783.193              0.997            0.381            0.022                   0.964
     K4b            -0.004            0.245           0.942       0.943             953.515              0.050            0.358            0.000                   0.965
+     K5             0.003            0.249           0.939       1.101             975.033              0.041            0.377            0.000                   0.980
 
-Thời gian chạy: 249 giây
+Thời gian chạy: 680 giây
