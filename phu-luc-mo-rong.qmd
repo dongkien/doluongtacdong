@@ -2,22 +2,22 @@
 title: "Phụ lục mở rộng"
 ---
 
-Trang này đăng phần mở rộng của hai mục Phụ lục trong bản in. Số bảng, số mục và số dòng dẫn ở đây đều là số trong sách in.
+Trang này đăng phần mở rộng của hai phần cuối bản in: Công cụ 3 trong Bộ công cụ thực hành và bảng thuật ngữ ở Phụ lục. Số bảng, số mục và số dòng dẫn ở đây đều là số trong sách in.
 
-## Lịch và rủi ro của ví dụ tỉnh X (mở rộng Phụ lục E)
+## Lịch và rủi ro của ví dụ tỉnh X (mở rộng Công cụ 3)
 
-Hai bảng dưới đây hoàn chỉnh kế hoạch đánh giá điền sẵn cho tỉnh X ở Bảng PL.4 của sách. Tỉnh X là tỉnh giả định, dùng để minh họa trường hợp đã phân tích ở mục 8.2.2.
+Hai bảng dưới đây hoàn chỉnh kế hoạch đánh giá điền sẵn cho tỉnh X ở Bảng CC.3 của sách. Tỉnh X là tỉnh giả định, dùng để minh họa trường hợp đã phân tích ở mục 8.2.2.
 
-Ở Bảng W.1, các việc của đánh giá được xếp theo các mốc của Bảng 8.8, với cùng cách đánh số năm. Số người tham gia ở đầu kỳ có sẵn trong hồ sơ bảo hiểm xã hội, nên khi nguồn mẫu số đã được xác định (Bảng PL.4, dòng 3), tỉnh bốc thăm được ngay trong quý I năm N+1.
+Ở Bảng W.1, các việc của đánh giá được xếp theo các mốc của Bảng 8.8, với cùng cách đánh số năm. Số người tham gia ở đầu kỳ có sẵn trong hồ sơ bảo hiểm xã hội, nên khi nguồn mẫu số đã được xác định (Bảng CC.3, dòng 3), tỉnh bốc thăm được ngay trong quý I năm N+1.
 
 | Thời điểm | Mốc ngân sách và chính sách | Việc của đánh giá |
 |:---------------------|:---------------------------------------------|:---------------------------------------------|
 | Trước ngày 15/5 năm N | Mốc lập dự toán năm N+1 (khoản 1 Điều 54) | Sở chủ trì dự kiến kinh phí đợt 1 trong dự toán của mình, để bố trí chính thức sau khi có nghị quyết; Sở Khoa học và Công nghệ đưa kinh phí đánh giá vào dự toán chi khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số; bắt đầu thủ tục đặt hàng; bắt đầu đàm phán thỏa thuận dữ liệu |
 | Kỳ họp thường lệ giữa năm N | Hội đồng nhân dân tỉnh thông qua nghị quyết hỗ trợ thêm, ghi lộ trình hai đợt và nguyên tắc bốc thăm (Bảng 8.6) | Nghị quyết là căn cứ để bố trí khoản hỗ trợ thêm đợt 1 trong dự toán năm N+1 |
-| Trước ngày 30/11 năm N | | Ký thỏa thuận dữ liệu; nhận đợt số liệu thứ nhất (Bảng PL.4, dòng 5) |
-| Trước ngày 10/12 năm N | Hội đồng nhân dân tỉnh quyết định dự toán năm N+1, có khoản hỗ trợ thêm đợt 1 (khoản 5 Điều 54) | Sở Khoa học và Công nghệ (cơ quan đặt hàng) mời chuyên gia tính sơ bộ tương quan nội cụm, ghép cặp theo quy tắc ở Bảng PL.4, dòng 4, rồi tính sơ bộ MDE |
+| Trước ngày 30/11 năm N | | Ký thỏa thuận dữ liệu; nhận đợt số liệu thứ nhất (Bảng CC.3, dòng 5) |
+| Trước ngày 10/12 năm N | Hội đồng nhân dân tỉnh quyết định dự toán năm N+1, có khoản hỗ trợ thêm đợt 1 (khoản 5 Điều 54) | Sở Khoa học và Công nghệ (cơ quan đặt hàng) mời chuyên gia tính sơ bộ tương quan nội cụm, ghép cặp theo quy tắc ở Bảng CC.3, dòng 4, rồi tính sơ bộ MDE |
 | Trước ngày 31/12 năm N | Hoàn thành giao dự toán (khoản 7 Điều 54) | Chốt danh sách xã; chọn tổ chức đánh giá |
-| Quý I năm N+1 | Bắt đầu thực hiện dự toán | Ký hợp đồng trong tháng 01 năm N+1; tổ chức đánh giá kiểm tra lại việc ghép cặp và MDE; sau đó, trước ngày 31/01 năm N+1, công bố mã băm của tệp danh sách và tệp mã lệnh cùng văn bản quy tắc bốc thăm ghi kỳ quay xổ số dùng làm giá trị khởi tạo (Bảng PL.2, bước 1b và bước 2); công khai kế hoạch phân tích; bốc thăm ngày 15/02 năm N+1; nhận đợt số liệu thứ hai trước ngày 15/3 năm N+1 và kiểm tra cân bằng |
+| Quý I năm N+1 | Bắt đầu thực hiện dự toán | Ký hợp đồng trong tháng 01 năm N+1; tổ chức đánh giá kiểm tra lại việc ghép cặp và MDE; sau đó, trước ngày 31/01 năm N+1, công bố mã băm của tệp danh sách và tệp mã lệnh cùng văn bản quy tắc bốc thăm ghi kỳ quay xổ số dùng làm giá trị khởi tạo (Bảng CC.4, bước 1b và bước 2); công khai kế hoạch phân tích; bốc thăm ngày 15/02 năm N+1; nhận đợt số liệu thứ hai trước ngày 15/3 năm N+1 và kiểm tra cân bằng |
 | 01/4 năm N+1 đến 31/3 năm N+2 | Đợt 1 thực hiện; đợt 2 bắt đầu ngày 01/4 năm N+2 | Giám sát hằng tháng; nộp báo cáo kết quả 6 tháng đầu trước ngày 15/11 năm N+1; đo chỉ báo ở tháng 3 năm N+2 |
 | Trước ngày 15/5 năm N+2 | Mốc lập dự toán năm N+3 | Công khai báo cáo cuối kỳ |
 | Trước ngày 10/12 năm N+2 | Hội đồng nhân dân tỉnh quyết định dự toán năm N+3 | Ủy ban nhân dân tỉnh trả lời bằng văn bản về việc dùng kết quả |
@@ -26,7 +26,7 @@ Hai bảng dưới đây hoàn chỉnh kế hoạch đánh giá điền sẵn ch
 
 *Nguồn: Nhóm tác giả minh họa theo Bảng 8.8; mốc ngân sách theo Điều 54 Luật Ngân sách nhà nước số 59/2026/QH16.*
 
-Mẫu ở Bảng PL.1 không có dòng riêng cho rủi ro, nhưng thiết kế theo đợt có những rủi ro đã biết trước (mục 8.2.2), nên tỉnh X ghi thêm Bảng W.2 vào kế hoạch. Rủi ro lớn nhất là phản ứng đón trước: người ở xã đợt 2 biết rằng chờ tới ngày 01/4 năm N+2 thì sẽ được hỗ trợ nhiều hơn, nên có thể hoãn đăng ký.
+Mẫu ở Bảng CC.2 không có dòng riêng cho rủi ro, nhưng thiết kế theo đợt có những rủi ro đã biết trước (mục 8.2.2), nên tỉnh X ghi thêm Bảng W.2 vào kế hoạch. Rủi ro lớn nhất là phản ứng đón trước: người ở xã đợt 2 biết rằng chờ tới ngày 01/4 năm N+2 thì sẽ được hỗ trợ nhiều hơn, nên có thể hoãn đăng ký.
 
 | Rủi ro | Hệ quả | Cách xử lý |
 |:--------------------|:--------------------|:----------------------------------------------|
@@ -39,14 +39,14 @@ Mẫu ở Bảng PL.1 không có dòng riêng cho rủi ro, nhưng thiết kế 
 
 *Nguồn: Nhóm tác giả đề xuất, dựa trên mục 8.2.2 và Bảng 5.3.*
 
-## Bảng thuật ngữ, bản giải nghĩa đầy đủ (mở rộng Phụ lục D)
+## Bảng thuật ngữ, bản giải nghĩa đầy đủ (mở rộng Phụ lục)
 
-Bảng PL.3 trong sách giải nghĩa mỗi thuật ngữ trong một câu. Bảng dưới đây giữ bản giải nghĩa dài hơn, kèm ví dụ và điều kiện dùng của từng phương pháp.
+Bảng PL.1 trong sách giải nghĩa mỗi thuật ngữ trong một câu. Bảng dưới đây giữ bản giải nghĩa dài hơn, kèm ví dụ và điều kiện dùng của từng phương pháp.
 
 | Thuật ngữ | Tiếng Anh | Giải nghĩa bằng lời thường | Mục sách |
 |:-------------------|:-----------------|:----------------------------------------------|:--------------|
 | Kịch bản phản thực | *counterfactual* | Tình huống giả định rằng chính những người, những nơi đã nhận can thiệp lại không được can thiệp, xét đúng vào lúc đo kết quả, tức điều lẽ ra đã xảy ra nếu không có chính sách. | 1.3; 6.1 |
-| Nhóm so sánh, nhóm đối chứng | *comparison group*, *control group* | Nhóm không nhận can thiệp, dùng làm mốc thay cho kịch bản phản thực. Sách gọi chung là "nhóm so sánh", kể cả trong điều khoản mẫu ở Phụ lục B, vì ở đó nhóm ấy có thể do bốc thăm hoặc do một thiết kế giả thử nghiệm xác định. Chữ "nhóm đối chứng" chỉ dùng khi nhóm ấy do bốc thăm mà có, vì chỉ khi ấy hai nhóm mới giống nhau nếu tính trung bình qua mọi lần bốc thăm. Với cách chọn khác, nhóm so sánh chỉ đáng tin khi giả định của thiết kế đúng với thực tế. Trong các cụm như "đơn vị đối chứng", "hộ đối chứng" hay "làm đối chứng", chữ "đối chứng" chỉ vai trò trong phép so sánh, không hàm ý có bốc thăm. | 1.3; 6.1 |
+| Nhóm so sánh, nhóm đối chứng | *comparison group*, *control group* | Nhóm không nhận can thiệp, dùng làm mốc thay cho kịch bản phản thực. Sách gọi chung là "nhóm so sánh", kể cả trong điều khoản mẫu ở Công cụ 4, vì ở đó nhóm ấy có thể do bốc thăm hoặc do một thiết kế giả thử nghiệm xác định. Chữ "nhóm đối chứng" chỉ dùng khi nhóm ấy do bốc thăm mà có, vì chỉ khi ấy hai nhóm mới giống nhau nếu tính trung bình qua mọi lần bốc thăm. Với cách chọn khác, nhóm so sánh chỉ đáng tin khi giả định của thiết kế đúng với thực tế. Trong các cụm như "đơn vị đối chứng", "hộ đối chứng" hay "làm đối chứng", chữ "đối chứng" chỉ vai trò trong phép so sánh, không hàm ý có bốc thăm. | 1.3; 6.1 |
 | Thiên lệch lựa chọn | *selection bias* | Phần chênh lệch về kết quả giữa người tham gia và người không tham gia mà lẽ ra vẫn có dù không có chính sách, nên so sánh thô hai nhóm này dễ thổi phồng hoặc che mất tác động. | 1.2.5; 1.3 |
 | Đại lượng cần ước lượng, cách ước lượng, giá trị ước lượng | *estimand*, *estimator*, *estimate* | Đại lượng cần ước lượng là tác động mà người đánh giá muốn biết, xác định trên một tổng thể cụ thể trước khi có dữ liệu; cách ước lượng là quy tắc biến dữ liệu thành con số; giá trị ước lượng là con số thu được trên một mẫu. Một báo cáo tốt nói rõ cả ba. | 1.2.4 |
 | Lý thuyết thay đổi | *theory of change* | Chuỗi suy luận viết ra giấy, đi từ hoạt động của can thiệp đến kết quả cuối cùng, kèm các giả định ở từng mắt xích mà đánh giá sẽ kiểm tra. Cách trình bày thông dụng nhất là chuỗi kết quả, gồm năm mắt xích nối nhau: đầu vào, hoạt động, đầu ra, kết quả và tác động cuối cùng. | 1.1; 8.1 |
