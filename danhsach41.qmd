@@ -117,7 +117,7 @@ Mỗi mục dưới đây ghi lại đúng những gì sách viết về nghiên
 - Chính sách được đánh giá: Mô hình trường học mới (VNEN)
 - Thiết kế: Ghép cặp
 - Kết quả chính: Tác động lên kỹ năng nhận thức nhỏ trong ngắn hạn và mờ dần sau 5 tới 7 năm.
-- Tài liệu: Dang, H.-A. H., Glewwe, P., Lee, J., & Vu, K. (2022a). *The impact evaluation of Vietnam's Escuela Nueva (New School) program on students' cognitive and non-cognitive skills*. SSRN. https://doi.org/10.2139/ssrn.4114534
+- Tài liệu: Dang, H.-A. H., Glewwe, P., Lee, J., & Vu, K. (2022a). *The impact evaluation of Vietnam's Escuela Nueva (New School) program on students' cognitive and non-cognitive skills* (IZA Discussion Paper No. 15005). Institute of Labor Economics (IZA). https://hdl.handle.net/10419/250666
 
 **Le và cộng sự (2025)**
 
