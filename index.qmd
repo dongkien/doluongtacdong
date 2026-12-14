@@ -16,4 +16,4 @@ Trang này đăng những tài liệu đi kèm sách để người đọc có t
 - [Câu hỏi ôn tập](cau-hoi-on-tap.qmd): 48 câu hỏi khái niệm và vận dụng, 6 câu cho mỗi chương từ Chương 1 tới Chương 8.
 - [Thư trả lời của nhóm tác giả](thu-tra-loi.qmd) về bốn điểm tranh luận trong một bài bình luận chuyên môn về cuốn sách.
 
-Các văn bản pháp luật trong sách được cập nhật đến ngày 07/12/2026.
+Các văn bản pháp luật trong sách được cập nhật đến ngày 13/12/2026.
