@@ -17,21 +17,21 @@ uv run --with numpy --with pandas --with scipy --with statsmodels --with scikit-
 
 Mã R cần các gói `did`, `fixest` và `bacondecomp`. Mã Stata cần các gói `reghdfe`, `ftools`, `csdid`, `drdid`, `bacondecomp` và `did_imputation`, cài bằng lệnh `ssc install`.
 
-## Mô phỏng so sánh phương pháp (Bảng 6.10, Hình 6.4 và Hình 6.5)
+## Mô phỏng so sánh phương pháp (Bảng 6.10 đến Bảng 6.12, Hình 6.4 và Hình 6.5)
 
-Thư mục [`ma/mophong`](https://github.com/dongkien/doluongtacdong/tree/main/ma/mophong). Mô phỏng sinh 2.000 hộ có tác động thật đã biết, rồi so sánh năm cách ước lượng (so sánh thô, ghép cặp điểm xu hướng, khác biệt kép, kết hợp hai cách ấy, hồi quy gián đoạn) qua bảy kịch bản vi phạm giả định, mỗi kịch bản 5.000 lần lặp.
+Thư mục [`ma/mophong`](https://github.com/dongkien/doluongtacdong/tree/main/ma/mophong). Mô phỏng sinh 2.000 hộ có tác động thật đã biết, rồi so sánh năm cách ước lượng (so sánh thô, ghép cặp điểm xu hướng, khác biệt kép, kết hợp hai cách ấy, hồi quy gián đoạn) qua bảy tình huống mô phỏng (Bảng 6.10), gồm tình huống gốc K1 thỏa mọi giả định và các tình huống lần lượt làm hỏng từng giả định, mỗi tình huống 5.000 lần lặp.
 
 | Tệp | Nội dung |
 |:--|:--|
-| `mophong_nd05.py` | Mã mô phỏng chính; `python mophong_nd05.py` chạy 5.000 lần lặp mỗi kịch bản như trong sách (khoảng 5 phút trên máy 16 luồng, lâu hơn trên máy tính thông thường) |
-| `ketqua_tomtat.csv`, `ketqua_bang.md` | Kết quả tóm tắt dùng cho Bảng 6.10 |
+| `mophong_nd05.py` | Mã mô phỏng chính; `python mophong_nd05.py` chạy 5.000 lần lặp mỗi tình huống như trong sách (khoảng 5 phút trên máy 16 luồng, lâu hơn trên máy tính thông thường) |
+| `ketqua_tomtat.csv`, `ketqua_bang.md` | Kết quả tóm tắt dùng cho Bảng 6.11 và Bảng 6.12 |
 | `ketqua_tunglan.csv.gz` | Kết quả từng lần lặp, dùng vẽ Hình 6.4 |
 | `h6_4_mophong.py` | Vẽ Hình 6.4 từ `ketqua_tunglan.csv.gz` |
 | `h6_5_rddmophong.py` | Sinh lại lần lặp đầu của K1 và K4a, vẽ Hình 6.5 và in các con số ghi dưới hình (ước lượng 2,07 và 2,80; giá trị p của kiểm định mật độ 0,59 và 0,0006) |
 | `sachfig.py` | Khuôn hình dùng chung khi vẽ |
 | `ketqua_rdd_phu.csv` | Kết quả phụ của hồi quy gián đoạn |
 | `tao_bang.py` | Tạo bảng tóm tắt từ `ketqua_tomtat.csv` |
-| `kiem_bang_thong.py`, `kiem_can_bang.py` | Hai phép kiểm phụ nêu ở mục 6.5 (thu hẹp độ rộng cửa sổ ở kịch bản K4b, cân bằng biến sau khi ghép) |
+| `kiem_bang_thong.py`, `kiem_can_bang.py` | Hai phép kiểm phụ nêu ở mục 6.5 (thu hẹp độ rộng cửa sổ ở tình huống K4b, cân bằng biến sau khi ghép) |
 | `chay_5000.log` | Nhật ký của lần chạy dùng trong sách |
 
 ## Bảng 6.3 và Hình 6.3
@@ -42,7 +42,7 @@ Thư mục [`ma/bang6_3`](https://github.com/dongkien/doluongtacdong/tree/main/m
 |:--|:--|
 | `bang6_3.do`, `bang6_3_stata.log` | Do-file Stata và nhật ký chạy dùng cho sách |
 | `bang6_3.R`, `bang6_3_R.log` | Tính lại toàn bộ Bảng 6.3 bằng R |
-| `kiem_bacon.R`, `kiem_bacon.py`, `kiem_bacon.do` và các tệp kết quả | Tỷ trọng của các so sánh lấy nhóm đã can thiệp làm đối chứng (dòng đầu Bảng 6.3), tính theo công thức của Goodman-Bacon (2021) bằng ba phần mềm |
+| `kiem_bacon.R`, `kiem_bacon.py`, `kiem_bacon.do` và các tệp kết quả | Tỷ trọng của các so sánh lấy nhóm đã can thiệp làm nhóm so sánh (dòng đầu Bảng 6.3) và phép tách mức giảm của hệ số hồi quy hai chiều (Bảng 6.4), tính theo công thức của Goodman-Bacon (2021) bằng ba phần mềm |
 | `h6_3_nghiencuusukien_tinh.R`, `h6_3_nghiencuusukien.csv` | Số liệu của Hình 6.3 (nghiên cứu sự kiện) |
 | `mpdta.dta` | Bộ dữ liệu `mpdta` đi kèm gói `did` của R, lưu ở dạng Stata |
 

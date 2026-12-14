@@ -45,13 +45,13 @@ Sách là chuyên khảo nên không in câu hỏi cuối chương, vì vậy tr
 
 **Câu 3.5.** Giả sử một nhóm nghiên cứu muốn đánh giá tác động của việc cắt giảm thuế quan theo một hiệp định thương mại tự do lên việc làm ở các tỉnh Việt Nam, bằng cách so sánh tỉnh có cơ cấu ngành chịu cắt thuế mạnh với tỉnh chịu cắt thuế nhẹ. Thiết kế này ước lượng được tác động tương đối giữa các tỉnh nhưng không ước lượng được tác động lên cả nền kinh tế. Vì sao? Nghiên cứu của Dix-Carneiro và Kovak về Brazil gợi ý gì về thời gian theo dõi cần có? (mục 3.5)
 
-**Câu 3.6.** Khi sắp các nghiên cứu của Chương 3 theo cấp ra quyết định của can thiệp, sách thấy thiết kế đánh giá phụ thuộc vào cấp ấy nhiều hơn vào lĩnh vực. Hãy giải thích nhận xét này. Giả sử có hai can thiệp ở Việt Nam, một là cấp học bổng cho từng học sinh nghèo ở một số trường, hai là thay đổi mức ưu đãi đầu tư cho cả một vùng. Mỗi can thiệp hợp với loại thiết kế nào và có thể dựa vào loại dữ liệu nào? (mục 3.8)
+**Câu 3.6.** Khi sắp các nghiên cứu của Bảng 3.2 theo cấp phân bổ của can thiệp, sách thấy thiết kế được chọn thường đi theo cấp ấy, nhưng cũng lưu ý rằng cấp phân bổ không nhất thiết trùng với cấp ra quyết định. Hãy giải thích nhận xét này, rồi cho biết ca khu bảo tồn ở Costa Rica cho thấy điều gì ngoài cấp phân bổ. Giả sử có hai can thiệp ở Việt Nam, một là cấp học bổng cho từng học sinh nghèo ở một số trường, hai là thay đổi mức ưu đãi đầu tư cho cả một vùng. Mỗi can thiệp hợp với loại thiết kế nào và có thể dựa vào loại dữ liệu nào? (mục 3.8)
 
 ## Chương 4. Nghiên cứu đánh giá tác động về Việt Nam
 
 **Câu 4.1.** Khuôn mẫu chủ đạo trong các nghiên cứu về Việt Nam là kết hợp ghép cặp điểm xu hướng với khác biệt kép trên hai vòng Khảo sát mức sống dân cư (VHLSS). Vì sao khuôn mẫu này hợp với điều kiện Việt Nam? Nó có hai giới hạn nào? Đưa thêm các vòng VHLSS trước đó vào phân tích giúp được gì và chỉ dùng được khi nào? (mục 4.3.1)
 
-**Câu 4.2.** Sách không tìm thấy trường hợp nào ở Việt Nam mà người hưởng một chính sách quốc gia được chọn bằng bốc thăm trước khi chính sách được áp dụng rộng. Hãy nêu bốn lý do mà sách đưa ra. Hai ngoại lệ, thí điểm không tổ chức Hội đồng nhân dân cấp huyện và khảo sát PAPI, cho thấy điều gì? (mục 4.3.3)
+**Câu 4.2.** Sách không tìm thấy trường hợp nào ở Việt Nam mà khi một chính sách quốc gia được mở rộng, địa bàn nhận trước và địa bàn nhận sau được chọn bằng bốc thăm. Hãy nêu bốn nguyên nhân mà sách đưa ra. Thí điểm không tổ chức Hội đồng nhân dân huyện, quận, phường ở 10 tỉnh và khảo sát PAPI cho thấy điều gì về khoảng cách giữa cách chọn địa bàn hiện nay với bốc thăm? (mục 4.3.3)
 
 **Câu 4.3.** Chính sách ở Việt Nam có nhiều ngưỡng, như chuẩn nghèo, quy mô doanh nghiệp hay điểm chuẩn tuyển sinh, nhưng thiết kế hồi quy gián đoạn vẫn hiếm trong các nghiên cứu về Việt Nam. Vì sao? Riêng với chuẩn nghèo, ba vấn đề nào khiến thiết kế này khó dùng? (mục 4.4.2)
 

@@ -53,7 +53,7 @@ Mỗi mục dưới đây ghi lại đúng những gì sách viết về nghiên
 - Chính sách được đánh giá: Tờ thông tin và phiếu giảm 25% phí BHYT tự nguyện
 - Thiết kế: Thử nghiệm đối chứng ngẫu nhiên (RCT): bốc thăm chia 3.000 hộ ở 20 xã thành bốn nhóm
 - Dữ liệu: Khảo sát riêng (3.000 hộ ở 20 xã)
-- Kết quả chính: Tỷ lệ tham gia gần như không đổi; chỉ tăng ở người từng ốm, nên có thể làm trầm trọng thêm lựa chọn ngược.
+- Kết quả chính: Tỷ lệ tham gia gần như không đổi; ở người từng ốm, nhánh kết hợp có tác động có ý nghĩa thống kê, nhưng chênh lệch với người không ốm chưa có ý nghĩa thống kê, nên mới chỉ gợi ý khả năng có lựa chọn bất lợi.
 - Tài liệu: Wagstaff, A., Nguyen, H. T. H., Dao, H., & Bales, S. (2016). Encouraging health insurance for the informal sector: A cluster randomized experiment in Vietnam. *Health Economics, 25*(6), 663-674. https://doi.org/10.1002/hec.3293
 
 **Nguyen và Phung (2024)**
