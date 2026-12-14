@@ -38,5 +38,6 @@ format:
     theme: cosmo
     toc: true
     toc-title: "Trên trang này"
-    mainfont: "Georgia, serif"
+    mainfont: "'Noto Serif', 'Times New Roman', serif"
+    include-in-header: phong.html
     fontsize: 1.05em
