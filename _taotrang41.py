@@ -6,8 +6,8 @@ for r in sorted(R, key=lambda r: (r["linh_vuc"], int(r["stt"]))):
     nhom.setdefault(r["linh_vuc"], []).append(r)
 out = ["---", 'title: "Danh sách 41 nghiên cứu về Việt Nam"', 'subtitle: "Các nghiên cứu được tổng hợp ở mục 4.2 của sách"', "---", "",
        "Chương 4 của sách tổng hợp định tính 41 nghiên cứu đánh giá tác động của chính sách, chương trình và dự án ở Việt Nam. "
-       "Trong số đó, 33 nghiên cứu đến từ quá trình tìm kiếm trên hai cơ sở dữ liệu mở (OpenAlex và Semantic Scholar); "
-       "8 nghiên cứu còn lại do nhóm tác giả đã biết từ trước hoặc tìm được qua tài liệu tham khảo của các bài đã đọc. "
+       "Trong số đó, 32 nghiên cứu đến từ quá trình tìm kiếm trên cơ sở dữ liệu mở Semantic Scholar; "
+       "9 nghiên cứu còn lại do nhóm tác giả đã biết từ trước hoặc tìm được qua tài liệu tham khảo của các bài đã đọc. "
        "Cách tìm kiếm, sàng lọc và các giới hạn của danh sách được trình bày ở mục 4.1 của sách; mã và dữ liệu sàng lọc có ở trang "
        "[Mã và dữ liệu](ma.qmd).", "",
        "Mỗi mục dưới đây ghi lại đúng những gì sách viết về nghiên cứu ấy. Ô nào sách không nêu thì để trống. "
