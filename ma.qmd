@@ -27,14 +27,14 @@ Thư mục [`ma/mophong`](https://github.com/dongkien/doluongtacdong/tree/main/m
 | `ketqua_tomtat.csv`, `ketqua_bang.md` | Kết quả tóm tắt dùng cho Bảng 6.11 và Bảng 6.12 |
 | `ketqua_tunglan.csv.gz` | Kết quả từng lần lặp, dùng vẽ Hình 6.4 |
 | `h6_4_mophong.py` | Vẽ Hình 6.4 từ `ketqua_tunglan.csv.gz` |
-| `h6_5_rddmophong.py` | Sinh lại lần lặp đầu của K1 và K4a, vẽ Hình 6.5 và in các con số ghi dưới hình (ước lượng 2,07 và 2,80; giá trị p của kiểm định mật độ 0,59 và 0,0006) |
+| `h6_5_rddmophong.py` | Sinh lại lần lặp đầu của K1 và K4a, vẽ Hình 6.5 và in các con số ghi dưới hình (ước lượng 2,07 và 2,89; giá trị p của kiểm định mật độ 0,59 và nhỏ hơn 0,0001) |
 | `sachfig.py` | Khuôn hình dùng chung khi vẽ |
 | `ketqua_rdd_phu.csv` | Kết quả phụ của hồi quy gián đoạn |
 | `tao_bang.py` | Tạo bảng tóm tắt từ `ketqua_tomtat.csv` |
 | `kiem_bang_thong.py`, `kiem_can_bang.py` | Hai phép kiểm phụ nêu ở mục 6.5 (thu hẹp độ rộng cửa sổ ở tình huống K4b, cân bằng biến sau khi ghép) |
 | `chay_5000.log` | Nhật ký của lần chạy dùng trong sách |
 
-## Bảng 6.3 và Hình 6.3
+## Bảng 6.3, Bảng 6.4 và Hình 6.3
 
 Thư mục [`ma/bang6_3`](https://github.com/dongkien/doluongtacdong/tree/main/ma/bang6_3). Bảng 6.3 so sánh hồi quy hiệu ứng cố định hai chiều với các ước lượng mới trên bộ dữ liệu `mpdta` của Callaway và Sant'Anna (2021). Các hệ số và sai số chuẩn trong sách được tính bằng Stata, riêng dòng ước lượng theo đợt được tính bằng R; tệp R dưới đây tính lại toàn bộ bảng và cho cùng kết quả.
 
@@ -42,7 +42,7 @@ Thư mục [`ma/bang6_3`](https://github.com/dongkien/doluongtacdong/tree/main/m
 |:--|:--|
 | `bang6_3.do`, `bang6_3_stata.log` | Do-file Stata và nhật ký chạy dùng cho sách |
 | `bang6_3.R`, `bang6_3_R.log` | Tính lại toàn bộ Bảng 6.3 bằng R |
-| `kiem_bacon.R`, `kiem_bacon.py`, `kiem_bacon.do` và các tệp kết quả | Tỷ trọng của các so sánh lấy nhóm đã can thiệp làm nhóm so sánh (dòng đầu Bảng 6.3) và phép tách mức giảm của hệ số hồi quy hai chiều (Bảng 6.4), tính theo công thức của Goodman-Bacon (2021) bằng ba phần mềm |
+| `kiem_bacon.R`, `kiem_bacon.py`, `kiem_bacon.do` và các tệp kết quả | Tỷ trọng của các phép so sánh lấy nhóm đã can thiệp làm nhóm so sánh (dòng đầu Bảng 6.3) và phép tách mức giảm của hệ số hồi quy hai chiều (Bảng 6.4), tính theo công thức của Goodman-Bacon (2021) bằng ba phần mềm |
 | `h6_3_nghiencuusukien_tinh.R`, `h6_3_nghiencuusukien.csv` | Số liệu của Hình 6.3 (nghiên cứu sự kiện) |
 | `mpdta.dta` | Bộ dữ liệu `mpdta` đi kèm gói `did` của R, lưu ở dạng Stata |
 
@@ -75,6 +75,6 @@ Danh sách 41 nghiên cứu được tổng hợp có ở [trang riêng](danhsac
 
 ## Ghi chú
 
-Kết quả từ các cơ sở dữ liệu thư mục thay đổi theo thời gian, nên chạy lại các truy vấn hôm nay sẽ cho số khác đôi chút so với sách; dữ liệu thô đã tải được lưu lại để người đọc kiểm tra đúng những gì nhóm tác giả đã dùng. Mô phỏng dùng giá trị khởi tạo ngẫu nhiên cố định nên chạy lại sẽ cho đúng các con số trong sách, trừ khi phiên bản của các gói thay đổi cách tính. Ngày 05/12/2026, nhóm tác giả chạy lại `tinh_mde.py`, `h6_4_mophong.py` và `h6_5_rddmophong.py` với Python 3.14.4, numpy 2.3.5, pandas 3.0.3, scipy 1.17.1 và matplotlib 3.10.9: các con số trùng với sách, hai hình trùng từng điểm ảnh với hình in.
+Kết quả từ các cơ sở dữ liệu thư mục thay đổi theo thời gian, nên chạy lại các truy vấn hôm nay sẽ cho số khác đôi chút so với sách; dữ liệu thô đã tải được lưu lại để người đọc kiểm tra đúng những gì nhóm tác giả đã dùng. Mô phỏng dùng giá trị khởi tạo ngẫu nhiên cố định nên chạy lại sẽ cho đúng các con số trong sách, trừ khi phiên bản của các gói thay đổi cách tính. Ngày 26/12/2026, nhóm tác giả chạy lại `tinh_mde.py`, `h6_4_mophong.py` và `h6_5_rddmophong.py` với Python 3.14.4, numpy 2.3.5, pandas 3.0.3, scipy 1.17.1 và matplotlib 3.10.9: các con số trùng với sách, hai hình chỉ lệch hình trong sách khoảng một điểm ảnh ở một số nét vẽ và chữ.
 
-Kho mã được gắn nhãn phiên bản `ban-in-20261205` ứng với bản in của sách. Nếu sau này mã được sửa, người đọc có thể tải đúng phiên bản ấy từ mục Tags của kho trên GitHub.
+Kho mã được gắn nhãn phiên bản `ban-sach-20261225` ứng với bản sách ngày 25/12/2026. Nếu sau này mã được sửa, người đọc có thể tải đúng phiên bản này từ mục Tags của kho trên GitHub.

@@ -60,7 +60,7 @@ for j, kb in enumerate(["K1", "K4a"]):
     ax.set_title(ten[kb], fontsize=9, loc="left")
     ax.set_ylim(9.5, 15.5)
     if j == 0:
-        ax.set_ylabel("Kết quả kỳ sau\n(trung bình theo ô)")
+        ax.set_ylabel("Kết quả kỳ sau\n(trung bình theo khoảng điểm)")
     ax.text(C - 0.05, 15.3, "Được hỗ trợ", ha="right", va="top", fontsize=8.5, color=D, style="italic")
     ax.text(C + 0.05, 15.3, "Không được hỗ trợ", ha="left", va="top", fontsize=8.5, color=D, style="italic")
     ax2 = axs[1, j]
@@ -70,7 +70,7 @@ for j, kb in enumerate(["K1", "K4a"]):
     ax2.axvline(C, color=M, lw=0.8, ls=":")
     ax2.set_ylim(0, 65)
     if j == 0:
-        ax2.set_ylabel("Số hộ trong ô")
+        ax2.set_ylabel("Số hộ trong khoảng điểm")
     ax2.set_xlabel("Điểm xét duyệt S (ngưỡng −0,5)")
     xt = [-2, -1, 0, 1]
     ax2.set_xticks(xt)
